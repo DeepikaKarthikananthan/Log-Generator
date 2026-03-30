@@ -1,0 +1,8 @@
+2026-03-20T11:53:00+00:00 | 66.228.135.202 | Attack:Brute Force | port=443 | status=SUCCESSFUL | severity=medium | src=66.228.135.202 attack=Brute Force port=443 action=SUCCESSFUL sev=medium noise:pd35
+2026-03-20T08:06:21+00:00 | 5.163.74.174 | Attack:Brute Force | port=3389 | status=SUCCESSFUL | severity=medium | src=5.163.74.174 attack=Brute Force port=3389 action=SUCCESSFUL sev=medium noise:of48
+2026-03-20T19:37:43+00:00 | 79.90.87.163 | Attack:DDoS | port=23 | status=SUCCESSFUL | severity=low | src=79.90.87.163 attack=DDoS port=23 action=SUCCESSFUL sev=low peak_rps=20268
+2026-03-20T01:50:42+00:00 | 213.111.166.154 | Attack:DDoS | port=3306 | status=MITIGATED | severity=medium | src=213.111.166.154 attack=DDoS port=3306 action=MITIGATED sev=medium peak_rps=91737
+2026-03-19T02:07:34+00:00 | 199.68.182.204 | Attack:Brute Force | port=80 | status=SUCCESSFUL | severity=medium | src=199.68.182.204 attack=Brute Force port=80 action=SUCCESSFUL sev=medium noise:lo35
+2026-03-20T04:11:39+00:00 | 88.236.242.233 | Attack:DDoS | port=80 | status=DETECTED | severity=medium | src=88.236.242.233 attack=DDoS port=80 action=DETECTED sev=medium peak_rps=34415
+2026-03-19T15:49:07+00:00 | 47.228.223.27 | Attack:DDoS | port=22 | status=DETECTED | severity=low | src=47.228.223.27 attack=DDoS port=22 action=DETECTED sev=low peak_rps=81406
+2026-03-19T14:48:40+00:00 | 177.10.215.56 | Attack:DDoS | port=23 | status=SUCCESSFUL | severity=medium | src=177.10.215.56 attack=DDoS port=23 action=SUCCESSFUL sev=medium peak_rps=28278

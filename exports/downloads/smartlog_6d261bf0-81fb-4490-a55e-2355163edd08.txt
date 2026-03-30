@@ -1,0 +1,300 @@
+2026-03-25T22:58:01+00:00 | 26.106.126.143 | DeviceConnected | port=5683 | status=OK | severity=medium | dev-ulv-617 event=DeviceConnected protocol=CoAP status=OK sev=medium
+2026-03-26T10:24:48+00:00 | 55.214.235.255 | FirmwareUpdate | port=80 | status=WARN | severity=low | dev-asq-244 model=Tasmota sensor=motion value=27 protocol=HTTP status=WARN sev=low
+2026-03-25T19:44:38+00:00 | 198.209.123.104 | DeviceDisconnected | port=5683 | status=WARN | severity=low | dev-iqg-968 event=DeviceDisconnected protocol=CoAP status=WARN sev=low
+2026-03-25T16:21:22+00:00 | 6.157.233.202 | SensorAnomaly | port=80 | status=WARN | severity=medium | dev-krl-899 model=Zigbee-GW sensor=humidity value=15 protocol=HTTP status=WARN sev=medium
+2026-03-25T12:45:47+00:00 | 18.215.127.91 | DeviceDisconnected | port=5683 | status=ERROR | severity=low | dev-xwg-403 event=DeviceDisconnected protocol=CoAP status=ERROR sev=low noise:ub45
+2026-03-26T09:11:27+00:00 | 141.170.180.71 | FirmwareUpdate | port=1883 | status=WARN | severity=medium | dev-wjl-914 model=ESP32 sensor=temperature value=506 protocol=MQTT status=WARN sev=medium
+2026-03-25T18:23:01+00:00 | 202.161.66.224 | FirmwareUpdate | port=80 | status=ERROR | severity=low | dev-hji-167 event=FirmwareUpdate protocol=HTTP status=ERROR sev=low
+2026-03-26T10:11:15+00:00 | 209.145.210.195 | FirmwareUpdate | port=80 | status=WARN | severity=low | dev-vow-555 event=FirmwareUpdate protocol=HTTP status=WARN sev=low noise:rw28
+2026-03-26T08:19:10+00:00 | 200.96.19.38 | TelemetryPublished | port=80 | status=WARN | severity=low | dev-led-639 sensor=pressure value=8 protocol=HTTP status=OK sev=low noise:vp80
+2026-03-25T10:24:15+00:00 | 181.200.101.237 | SensorAnomaly | port=1883 | status=WARN | severity=low | dev-ffx-442 model=RaspberryPi sensor=temperature value=474 protocol=MQTT status=WARN sev=low
+2026-03-25T09:28:35+00:00 | 204.254.211.176 | DeviceDisconnected | port=5683 | status=OK | severity=low | dev-iuw-063 event=DeviceDisconnected protocol=CoAP status=OK sev=low noise:fc45
+2026-03-25T16:01:21+00:00 | 132.135.76.84 | DeviceConnected | port=80 | status=ERROR | severity=low | dev-pix-884 event=DeviceConnected protocol=HTTP status=ERROR sev=low
+2026-03-25T22:21:36+00:00 | 218.63.135.155 | SensorAnomaly | port=80 | status=WARN | severity=medium | dev-hjz-627 model=STM32 sensor=light value=18 protocol=HTTP status=WARN sev=medium noise:ho33
+2026-03-25T04:42:16+00:00 | 169.47.117.31 | SensorAnomaly | port=80 | status=WARN | severity=low | dev-rkq-181 model=RaspberryPi sensor=light value=16 protocol=HTTP status=WARN sev=low
+2026-03-26T07:04:35+00:00 | 54.188.41.0 | DeviceConnected | port=5683 | status=ERROR | severity=low | dev-vet-213 event=DeviceConnected protocol=CoAP status=ERROR sev=low
+2026-03-25T07:09:44+00:00 | 124.31.193.123 | TelemetryPublished | port=80 | status=ERROR | severity=medium | dev-btv-658 sensor=light value=49 protocol=HTTP status=OK sev=medium
+2026-03-26T21:33:01+00:00 | 222.101.122.17 | SensorAnomaly | port=1883 | status=WARN | severity=low | dev-bnq-468 model=RaspberryPi sensor=temperature value=469 protocol=MQTT status=WARN sev=low
+2026-03-25T11:15:42+00:00 | 5.255.215.165 | SensorAnomaly | port=5683 | status=WARN | severity=low | dev-afm-961 model=Tasmota sensor=light value=58 protocol=CoAP status=WARN sev=low
+2026-03-26T03:05:49+00:00 | 181.159.64.113 | TelemetryPublished | port=5683 | status=WARN | severity=low | dev-fbt-503 model=Zigbee-GW sensor=light value=27 protocol=CoAP status=WARN sev=low
+2026-03-26T11:49:28+00:00 | 85.17.182.151 | SensorAnomaly | port=80 | status=WARN | severity=low | dev-fhe-856 model=Tasmota sensor=light value=18 protocol=HTTP status=WARN sev=low noise:bk69
+2026-03-25T12:55:34+00:00 | 212.104.242.6 | DeviceDisconnected | port=80 | status=WARN | severity=low | dev-fcx-179 model=Zigbee-GW sensor=humidity value=86 protocol=HTTP status=WARN sev=low noise:oh83
+2026-03-25T02:02:44+00:00 | 82.20.14.196 | SensorAnomaly | port=1883 | status=WARN | severity=low | dev-uzg-621 model=Zigbee-GW sensor=light value=16 protocol=MQTT status=WARN sev=low noise:jf69
+2026-03-25T03:19:06+00:00 | 90.173.77.58 | TelemetryPublished | port=1883 | status=ERROR | severity=low | dev-mby-930 sensor=humidity value=17 protocol=MQTT status=OK sev=low noise:ii45
+2026-03-26T19:20:34+00:00 | 202.31.34.102 | SensorAnomaly | port=80 | status=WARN | severity=low | dev-usx-204 model=Zigbee-GW sensor=temperature value=339 protocol=HTTP status=WARN sev=low
+2026-03-25T04:39:45+00:00 | 193.210.199.39 | DeviceDisconnected | port=5683 | status=ERROR | severity=medium | dev-lxg-637 event=DeviceDisconnected protocol=CoAP status=ERROR sev=medium
+2026-03-25T00:17:04+00:00 | 193.223.151.71 | DeviceDisconnected | port=80 | status=ERROR | severity=high | dev-lkx-024 event=DeviceDisconnected protocol=HTTP status=ERROR sev=high noise:hx33
+2026-03-25T08:42:42+00:00 | 219.120.168.138 | SensorAnomaly | port=1883 | status=WARN | severity=medium | dev-flr-561 model=STM32 sensor=pressure value=521 protocol=MQTT status=WARN sev=medium
+2026-03-25T20:09:43+00:00 | 176.216.109.124 | SensorAnomaly | port=5683 | status=WARN | severity=low | dev-qhn-996 model=ESP32 sensor=pressure value=378 protocol=CoAP status=WARN sev=low
+2026-03-26T12:10:34+00:00 | 223.69.50.171 | FirmwareUpdate | port=5683 | status=WARN | severity=low | dev-fkh-943 event=FirmwareUpdate protocol=CoAP status=WARN sev=low
+2026-03-25T04:53:39+00:00 | 215.21.199.194 | DeviceDisconnected | port=1883 | status=WARN | severity=low | dev-xih-137 model=Zigbee-GW sensor=light value=56 protocol=MQTT status=WARN sev=low
+2026-03-25T01:29:42+00:00 | 200.132.164.146 | DeviceDisconnected | port=1883 | status=ERROR | severity=low | dev-pps-515 event=DeviceDisconnected protocol=MQTT status=ERROR sev=low
+2026-03-26T23:09:53+00:00 | 98.234.119.233 | SensorAnomaly | port=1883 | status=WARN | severity=low | dev-svq-511 model=Tasmota sensor=humidity value=90 protocol=MQTT status=WARN sev=low noise:wc80
+2026-03-25T23:34:07+00:00 | 218.220.112.218 | TelemetryPublished | port=1883 | status=WARN | severity=low | dev-rcd-091 model=Zigbee-GW sensor=temperature value=587 protocol=MQTT status=WARN sev=low
+2026-03-25T21:13:13+00:00 | 76.211.114.254 | SensorAnomaly | port=80 | status=WARN | severity=low | dev-ixr-531 model=STM32 sensor=humidity value=53 protocol=HTTP status=WARN sev=low noise:rm97
+2026-03-26T01:03:41+00:00 | 223.217.223.239 | FirmwareUpdate | port=1883 | status=WARN | severity=low | dev-kfa-237 model=ESP32 sensor=pressure value=122 protocol=MQTT status=WARN sev=low noise:tk69
+2026-03-26T21:08:33+00:00 | 185.49.137.32 | DeviceDisconnected | port=5683 | status=WARN | severity=low | dev-llc-717 event=DeviceDisconnected protocol=CoAP status=WARN sev=low
+2026-03-26T10:15:07+00:00 | 22.141.236.231 | SensorAnomaly | port=80 | status=WARN | severity=low | dev-rdn-583 model=RaspberryPi sensor=light value=33 protocol=HTTP status=WARN sev=low noise:jh84
+2026-03-25T22:58:31+00:00 | 125.241.116.254 | SensorAnomaly | port=5683 | status=WARN | severity=low | dev-zrl-189 model=RaspberryPi sensor=temperature value=461 protocol=CoAP status=WARN sev=low
+2026-03-25T14:39:14+00:00 | 182.66.55.55 | TelemetryPublished | port=80 | status=ERROR | severity=low | dev-mfd-000 sensor=motion value=22 protocol=HTTP status=OK sev=low
+2026-03-26T06:34:49+00:00 | 220.65.60.212 | SensorAnomaly | port=5683 | status=WARN | severity=low | dev-aof-998 model=Tasmota sensor=pressure value=354 protocol=CoAP status=WARN sev=low
+2026-03-26T05:23:30+00:00 | 109.204.117.168 | DeviceConnected | port=80 | status=ERROR | severity=medium | dev-fcg-562 event=DeviceConnected protocol=HTTP status=ERROR sev=medium
+2026-03-26T08:14:12+00:00 | 193.188.82.87 | SensorAnomaly | port=1883 | status=WARN | severity=low | dev-acb-092 model=ESP32 sensor=temperature value=197 protocol=MQTT status=WARN sev=low
+2026-03-26T09:47:44+00:00 | 66.22.19.20 | TelemetryPublished | port=5683 | status=OK | severity=low | dev-ioj-370 sensor=humidity value=53 protocol=CoAP status=OK sev=low
+2026-03-25T06:43:13+00:00 | 198.206.229.129 | FirmwareUpdate | port=1883 | status=ERROR | severity=low | dev-tow-308 event=FirmwareUpdate protocol=MQTT status=ERROR sev=low
+2026-03-25T11:23:03+00:00 | 15.48.251.13 | FirmwareUpdate | port=80 | status=ERROR | severity=medium | dev-lov-164 event=FirmwareUpdate protocol=HTTP status=ERROR sev=medium
+2026-03-26T13:17:18+00:00 | 132.151.185.24 | DeviceConnected | port=80 | status=WARN | severity=low | dev-hzq-816 event=DeviceConnected protocol=HTTP status=WARN sev=low
+2026-03-26T03:56:53+00:00 | 56.46.213.6 | FirmwareUpdate | port=80 | status=OK | severity=low | dev-ecf-073 event=FirmwareUpdate protocol=HTTP status=OK sev=low
+2026-03-26T06:25:49+00:00 | 193.204.208.248 | DeviceConnected | port=5683 | status=ERROR | severity=low | dev-pnv-309 event=DeviceConnected protocol=CoAP status=ERROR sev=low
+2026-03-25T00:58:54+00:00 | 196.106.49.167 | DeviceDisconnected | port=1883 | status=OK | severity=low | dev-lgt-055 event=DeviceDisconnected protocol=MQTT status=OK sev=low noise:wl68
+2026-03-26T02:05:09+00:00 | 107.190.127.17 | TelemetryPublished | port=1883 | status=ERROR | severity=medium | dev-zhg-221 sensor=motion value=84 protocol=MQTT status=OK sev=medium noise:cc13
+2026-03-25T21:51:35+00:00 | 163.225.225.124 | DeviceDisconnected | port=1883 | status=WARN | severity=low | dev-cgt-592 event=DeviceDisconnected protocol=MQTT status=WARN sev=low
+2026-03-26T23:38:47+00:00 | 158.144.82.2 | DeviceDisconnected | port=5683 | status=OK | severity=low | dev-pqa-986 event=DeviceDisconnected protocol=CoAP status=OK sev=low
+2026-03-25T05:01:56+00:00 | 156.106.142.62 | TelemetryPublished | port=5683 | status=ERROR | severity=medium | dev-zhc-318 sensor=humidity value=7 protocol=CoAP status=OK sev=medium
+2026-03-25T22:24:31+00:00 | 195.147.207.125 | DeviceDisconnected | port=5683 | status=WARN | severity=low | dev-vwk-139 event=DeviceDisconnected protocol=CoAP status=WARN sev=low
+2026-03-26T00:39:01+00:00 | 221.140.222.253 | DeviceConnected | port=1883 | status=WARN | severity=low | dev-gkx-494 model=Zigbee-GW sensor=pressure value=201 protocol=MQTT status=WARN sev=low
+2026-03-25T14:55:03+00:00 | 161.176.202.185 | DeviceConnected | port=5683 | status=WARN | severity=low | dev-bzi-348 model=ESP32 sensor=pressure value=480 protocol=CoAP status=WARN sev=low
+2026-03-26T09:26:51+00:00 | 128.92.234.150 | DeviceDisconnected | port=80 | status=WARN | severity=low | dev-qdb-747 event=DeviceDisconnected protocol=HTTP status=WARN sev=low
+2026-03-26T17:41:00+00:00 | 132.138.182.10 | TelemetryPublished | port=80 | status=WARN | severity=low | dev-jvo-082 model=Zigbee-GW sensor=light value=26 protocol=HTTP status=WARN sev=low noise:sx06
+2026-03-26T10:10:43+00:00 | 193.47.247.55 | DeviceConnected | port=80 | status=WARN | severity=low | dev-kgw-944 event=DeviceConnected protocol=HTTP status=WARN sev=low
+2026-03-26T05:08:32+00:00 | 205.54.51.109 | DeviceDisconnected | port=80 | status=ERROR | severity=low | dev-eaf-212 event=DeviceDisconnected protocol=HTTP status=ERROR sev=low noise:is07
+2026-03-25T09:45:28+00:00 | 153.196.67.92 | SensorAnomaly | port=1883 | status=WARN | severity=low | dev-lfs-980 model=Tasmota sensor=motion value=40 protocol=MQTT status=WARN sev=low noise:vy13
+2026-03-25T16:15:26+00:00 | 142.234.226.105 | FirmwareUpdate | port=80 | status=WARN | severity=low | dev-ycg-042 model=RaspberryPi sensor=temperature value=344 protocol=HTTP status=WARN sev=low noise:sc74
+2026-03-25T16:53:49+00:00 | 120.173.194.187 | SensorAnomaly | port=80 | status=ERROR | severity=high | dev-byp-035 model=ESP32 sensor=pressure value=102 protocol=HTTP status=ERROR sev=high
+2026-03-25T15:04:00+00:00 | 52.58.97.194 | SensorAnomaly | port=5683 | status=WARN | severity=low | dev-pva-232 model=RaspberryPi sensor=motion value=31 protocol=CoAP status=WARN sev=low
+2026-03-25T18:16:05+00:00 | 195.3.44.175 | SensorAnomaly | port=1883 | status=WARN | severity=low | dev-ptp-366 model=ESP32 sensor=motion value=42 protocol=MQTT status=WARN sev=low
+2026-03-25T12:59:55+00:00 | 142.27.51.120 | FirmwareUpdate | port=5683 | status=WARN | severity=low | dev-gce-015 event=FirmwareUpdate protocol=CoAP status=WARN sev=low
+2026-03-25T18:06:25+00:00 | 210.199.183.53 | TelemetryPublished | port=1883 | status=OK | severity=low | dev-rdd-571 sensor=motion value=92 protocol=MQTT status=OK sev=low
+2026-03-25T04:11:50+00:00 | 32.239.26.155 | SensorAnomaly | port=5683 | status=WARN | severity=low | dev-vcr-852 model=Tasmota sensor=motion value=29 protocol=CoAP status=WARN sev=low noise:oj14
+2026-03-26T02:17:41+00:00 | 192.172.65.66 | FirmwareUpdate | port=80 | status=WARN | severity=medium | dev-ors-605 event=FirmwareUpdate protocol=HTTP status=WARN sev=medium
+2026-03-26T01:47:20+00:00 | 137.170.167.56 | DeviceDisconnected | port=5683 | status=WARN | severity=low | dev-qek-561 model=STM32 sensor=temperature value=141 protocol=CoAP status=WARN sev=low
+2026-03-26T18:24:35+00:00 | 209.243.254.126 | DeviceDisconnected | port=1883 | status=WARN | severity=medium | dev-zqx-319 event=DeviceDisconnected protocol=MQTT status=WARN sev=medium noise:qu78
+2026-03-26T13:11:18+00:00 | 197.159.14.158 | SensorAnomaly | port=5683 | status=WARN | severity=medium | dev-yih-787 model=Tasmota sensor=temperature value=572 protocol=CoAP status=WARN sev=medium
+2026-03-26T14:21:59+00:00 | 91.231.139.21 | TelemetryPublished | port=1883 | status=WARN | severity=low | dev-xvh-792 model=ESP32 sensor=pressure value=101 protocol=MQTT status=WARN sev=low
+2026-03-25T23:45:03+00:00 | 51.167.76.73 | SensorAnomaly | port=80 | status=WARN | severity=low | dev-zhq-778 model=STM32 sensor=motion value=88 protocol=HTTP status=WARN sev=low
+2026-03-25T10:46:11+00:00 | 140.127.190.215 | DeviceConnected | port=80 | status=WARN | severity=medium | dev-fbv-327 model=STM32 sensor=temperature value=231 protocol=HTTP status=WARN sev=medium
+2026-03-26T20:06:14+00:00 | 219.160.12.50 | TelemetryPublished | port=1883 | status=WARN | severity=medium | dev-ebd-691 sensor=motion value=71 protocol=MQTT status=OK sev=medium
+2026-03-25T08:47:19+00:00 | 137.85.187.236 | SensorAnomaly | port=80 | status=WARN | severity=low | dev-pqo-512 model=Tasmota sensor=light value=76 protocol=HTTP status=WARN sev=low
+2026-03-26T03:51:16+00:00 | 194.173.50.71 | FirmwareUpdate | port=1883 | status=ERROR | severity=low | dev-iui-383 event=FirmwareUpdate protocol=MQTT status=ERROR sev=low noise:xa73
+2026-03-25T23:13:31+00:00 | 114.174.211.106 | TelemetryPublished | port=1883 | status=WARN | severity=low | dev-vxo-141 model=RaspberryPi sensor=temperature value=348 protocol=MQTT status=WARN sev=low
+2026-03-25T14:13:07+00:00 | 223.69.181.102 | SensorAnomaly | port=1883 | status=WARN | severity=medium | dev-arx-839 model=RaspberryPi sensor=humidity value=31 protocol=MQTT status=WARN sev=medium
+2026-03-26T21:09:25+00:00 | 65.57.7.32 | DeviceConnected | port=1883 | status=WARN | severity=medium | dev-mtu-367 event=DeviceConnected protocol=MQTT status=WARN sev=medium
+2026-03-26T04:31:47+00:00 | 32.119.127.149 | TelemetryPublished | port=1883 | status=ERROR | severity=low | dev-bju-618 sensor=motion value=34 protocol=MQTT status=OK sev=low noise:cg49
+2026-03-26T16:13:24+00:00 | 96.32.236.114 | TelemetryPublished | port=1883 | status=WARN | severity=low | dev-tfd-488 model=STM32 sensor=light value=40 protocol=MQTT status=WARN sev=low
+2026-03-26T13:20:14+00:00 | 195.24.28.32 | FirmwareUpdate | port=1883 | status=ERROR | severity=low | dev-fcd-200 event=FirmwareUpdate protocol=MQTT status=ERROR sev=low
+2026-03-26T23:33:04+00:00 | 190.232.233.73 | DeviceConnected | port=5683 | status=OK | severity=low | dev-wps-578 event=DeviceConnected protocol=CoAP status=OK sev=low
+2026-03-25T00:11:28+00:00 | 206.251.8.166 | DeviceConnected | port=1883 | status=WARN | severity=low | dev-opc-253 model=STM32 sensor=light value=18 protocol=MQTT status=WARN sev=low
+2026-03-26T02:35:32+00:00 | 220.218.156.57 | DeviceDisconnected | port=80 | status=WARN | severity=low | dev-gfk-667 model=STM32 sensor=motion value=89 protocol=HTTP status=WARN sev=low
+2026-03-25T19:59:53+00:00 | 201.49.60.157 | FirmwareUpdate | port=1883 | status=WARN | severity=medium | dev-bbn-870 model=RaspberryPi sensor=humidity value=51 protocol=MQTT status=WARN sev=medium
+2026-03-25T13:20:53+00:00 | 217.50.178.57 | DeviceDisconnected | port=5683 | status=ERROR | severity=low | dev-loy-521 event=DeviceDisconnected protocol=CoAP status=ERROR sev=low
+2026-03-26T05:50:36+00:00 | 28.235.19.244 | DeviceDisconnected | port=5683 | status=OK | severity=high | dev-eit-899 event=DeviceDisconnected protocol=CoAP status=OK sev=high
+2026-03-25T17:35:59+00:00 | 222.244.174.46 | SensorAnomaly | port=1883 | status=WARN | severity=low | dev-qxt-209 model=ESP32 sensor=pressure value=223 protocol=MQTT status=WARN sev=low noise:az13
+2026-03-26T17:23:59+00:00 | 138.207.46.245 | SensorAnomaly | port=1883 | status=WARN | severity=low | dev-dsy-802 model=STM32 sensor=humidity value=53 protocol=MQTT status=WARN sev=low
+2026-03-26T18:37:22+00:00 | 205.5.177.192 | DeviceConnected | port=5683 | status=WARN | severity=low | dev-mws-288 model=Tasmota sensor=light value=19 protocol=CoAP status=WARN sev=low noise:iu13
+2026-03-25T13:23:23+00:00 | 84.87.132.126 | DeviceConnected | port=1883 | status=ERROR | severity=medium | dev-njh-874 event=DeviceConnected protocol=MQTT status=ERROR sev=medium
+2026-03-26T04:04:54+00:00 | 23.98.131.49 | DeviceConnected | port=5683 | status=WARN | severity=low | dev-kze-065 model=ESP32 sensor=pressure value=250 protocol=CoAP status=WARN sev=low
+2026-03-26T10:39:24+00:00 | 105.77.237.59 | DeviceConnected | port=80 | status=WARN | severity=low | dev-hng-004 model=ESP32 sensor=light value=80 protocol=HTTP status=WARN sev=low
+2026-03-25T05:06:44+00:00 | 151.45.215.252 | DeviceDisconnected | port=5683 | status=WARN | severity=low | dev-mkp-593 event=DeviceDisconnected protocol=CoAP status=WARN sev=low
+2026-03-26T19:24:27+00:00 | 159.47.229.184 | DeviceDisconnected | port=80 | status=OK | severity=medium | dev-gbt-505 event=DeviceDisconnected protocol=HTTP status=OK sev=medium
+2026-03-26T09:19:30+00:00 | 148.174.252.124 | DeviceDisconnected | port=5683 | status=ERROR | severity=high | dev-vvm-926 event=DeviceDisconnected protocol=CoAP status=ERROR sev=high
+2026-03-25T20:33:16+00:00 | 202.120.249.41 | SensorAnomaly | port=80 | status=WARN | severity=low | dev-qur-556 model=STM32 sensor=light value=77 protocol=HTTP status=WARN sev=low noise:bu15
+2026-03-26T08:47:19+00:00 | 116.106.217.144 | SensorAnomaly | port=1883 | status=WARN | severity=low | dev-dqu-532 model=ESP32 sensor=humidity value=51 protocol=MQTT status=WARN sev=low
+2026-03-26T20:22:45+00:00 | 115.236.33.115 | SensorAnomaly | port=1883 | status=WARN | severity=low | dev-xgl-255 model=Zigbee-GW sensor=light value=83 protocol=MQTT status=WARN sev=low noise:go80
+2026-03-25T20:57:14+00:00 | 219.96.119.90 | SensorAnomaly | port=1883 | status=WARN | severity=low | dev-ldv-354 model=Tasmota sensor=motion value=78 protocol=MQTT status=WARN sev=low noise:qx04
+2026-03-26T21:30:08+00:00 | 73.199.196.189 | FirmwareUpdate | port=1883 | status=OK | severity=medium | dev-omz-107 event=FirmwareUpdate protocol=MQTT status=OK sev=medium
+2026-03-26T12:11:28+00:00 | 185.234.128.216 | TelemetryPublished | port=80 | status=OK | severity=low | dev-xxd-710 sensor=humidity value=48 protocol=HTTP status=OK sev=low
+2026-03-25T10:44:35+00:00 | 77.165.159.64 | TelemetryPublished | port=1883 | status=OK | severity=low | dev-rfg-472 sensor=pressure value=20 protocol=MQTT status=OK sev=low noise:qf72
+2026-03-25T08:22:55+00:00 | 216.74.189.25 | TelemetryPublished | port=80 | status=WARN | severity=medium | dev-orr-420 model=STM32 sensor=pressure value=188 protocol=HTTP status=WARN sev=medium
+2026-03-26T20:51:14+00:00 | 173.124.3.76 | FirmwareUpdate | port=1883 | status=OK | severity=medium | dev-nvm-301 event=FirmwareUpdate protocol=MQTT status=OK sev=medium noise:ej63
+2026-03-25T20:35:17+00:00 | 138.114.140.251 | SensorAnomaly | port=1883 | status=WARN | severity=low | dev-jmd-831 model=Zigbee-GW sensor=motion value=70 protocol=MQTT status=WARN sev=low
+2026-03-25T22:26:31+00:00 | 12.21.68.46 | FirmwareUpdate | port=1883 | status=OK | severity=low | dev-hlb-793 event=FirmwareUpdate protocol=MQTT status=OK sev=low
+2026-03-26T14:03:41+00:00 | 176.231.148.97 | FirmwareUpdate | port=5683 | status=WARN | severity=low | dev-dap-324 event=FirmwareUpdate protocol=CoAP status=WARN sev=low
+2026-03-25T04:56:14+00:00 | 134.239.166.181 | TelemetryPublished | port=5683 | status=ERROR | severity=low | dev-qqj-225 sensor=motion value=42 protocol=CoAP status=OK sev=low
+2026-03-26T20:26:23+00:00 | 208.195.100.131 | SensorAnomaly | port=80 | status=WARN | severity=low | dev-eor-369 model=Zigbee-GW sensor=light value=43 protocol=HTTP status=WARN sev=low noise:vv19
+2026-03-25T17:54:01+00:00 | 194.70.96.218 | FirmwareUpdate | port=80 | status=OK | severity=low | dev-puc-277 event=FirmwareUpdate protocol=HTTP status=OK sev=low
+2026-03-25T15:02:24+00:00 | 141.30.213.131 | FirmwareUpdate | port=80 | status=ERROR | severity=low | dev-ftk-278 event=FirmwareUpdate protocol=HTTP status=ERROR sev=low
+2026-03-26T17:17:46+00:00 | 186.189.73.61 | TelemetryPublished | port=1883 | status=ERROR | severity=medium | dev-nba-015 sensor=light value=29 protocol=MQTT status=OK sev=medium
+2026-03-26T09:41:16+00:00 | 48.49.74.176 | FirmwareUpdate | port=80 | status=ERROR | severity=low | dev-ovq-886 event=FirmwareUpdate protocol=HTTP status=ERROR sev=low
+2026-03-25T10:43:26+00:00 | 94.198.185.188 | DeviceDisconnected | port=80 | status=WARN | severity=medium | dev-cnp-986 model=Zigbee-GW sensor=motion value=52 protocol=HTTP status=WARN sev=medium noise:kv76
+2026-03-25T18:32:46+00:00 | 63.87.191.80 | DeviceConnected | port=80 | status=OK | severity=low | dev-yoi-716 event=DeviceConnected protocol=HTTP status=OK sev=low
+2026-03-25T22:39:02+00:00 | 196.223.229.59 | SensorAnomaly | port=80 | status=WARN | severity=low | dev-dsa-714 model=RaspberryPi sensor=motion value=65 protocol=HTTP status=WARN sev=low noise:py69
+2026-03-26T13:00:02+00:00 | 93.184.79.226 | TelemetryPublished | port=5683 | status=WARN | severity=low | dev-eyr-869 sensor=humidity value=34 protocol=CoAP status=OK sev=low
+2026-03-26T20:19:31+00:00 | 74.161.185.245 | FirmwareUpdate | port=80 | status=OK | severity=low | dev-apl-261 event=FirmwareUpdate protocol=HTTP status=OK sev=low noise:il29
+2026-03-26T00:14:14+00:00 | 99.3.209.56 | TelemetryPublished | port=5683 | status=WARN | severity=low | dev-hjv-693 sensor=humidity value=96 protocol=CoAP status=OK sev=low
+2026-03-25T17:34:53+00:00 | 48.44.74.227 | DeviceDisconnected | port=80 | status=ERROR | severity=low | dev-fnw-313 event=DeviceDisconnected protocol=HTTP status=ERROR sev=low noise:mn50
+2026-03-26T02:34:25+00:00 | 201.245.179.8 | TelemetryPublished | port=5683 | status=WARN | severity=low | dev-eqy-543 model=RaspberryPi sensor=pressure value=130 protocol=CoAP status=WARN sev=low
+2026-03-25T08:37:31+00:00 | 144.248.32.51 | DeviceDisconnected | port=80 | status=WARN | severity=low | dev-qcb-884 event=DeviceDisconnected protocol=HTTP status=WARN sev=low
+2026-03-26T01:37:24+00:00 | 195.195.204.188 | SensorAnomaly | port=80 | status=WARN | severity=low | dev-wig-555 model=Zigbee-GW sensor=motion value=40 protocol=HTTP status=WARN sev=low noise:ur98
+2026-03-26T17:44:49+00:00 | 214.72.210.94 | SensorAnomaly | port=5683 | status=WARN | severity=low | dev-jar-888 model=Tasmota sensor=humidity value=61 protocol=CoAP status=WARN sev=low noise:dc00
+2026-03-25T12:35:02+00:00 | 145.73.217.220 | TelemetryPublished | port=5683 | status=WARN | severity=low | dev-fon-891 model=STM32 sensor=pressure value=526 protocol=CoAP status=WARN sev=low noise:cf69
+2026-03-25T06:58:57+00:00 | 165.191.186.186 | FirmwareUpdate | port=1883 | status=WARN | severity=low | dev-hat-539 model=Tasmota sensor=motion value=19 protocol=MQTT status=WARN sev=low
+2026-03-26T03:53:38+00:00 | 59.110.119.70 | SensorAnomaly | port=1883 | status=WARN | severity=low | dev-akc-842 model=Zigbee-GW sensor=pressure value=166 protocol=MQTT status=WARN sev=low
+2026-03-25T16:14:35+00:00 | 125.112.118.165 | DeviceDisconnected | port=5683 | status=WARN | severity=low | dev-wac-346 event=DeviceDisconnected protocol=CoAP status=WARN sev=low
+2026-03-25T16:20:43+00:00 | 168.160.214.43 | DeviceDisconnected | port=5683 | status=ERROR | severity=low | dev-nso-807 event=DeviceDisconnected protocol=CoAP status=ERROR sev=low
+2026-03-25T03:03:54+00:00 | 200.108.82.8 | DeviceDisconnected | port=5683 | status=ERROR | severity=low | dev-vxh-955 event=DeviceDisconnected protocol=CoAP status=ERROR sev=low
+2026-03-26T08:07:34+00:00 | 200.105.221.15 | DeviceConnected | port=5683 | status=OK | severity=low | dev-hqq-318 event=DeviceConnected protocol=CoAP status=OK sev=low
+2026-03-25T02:36:46+00:00 | 169.87.153.246 | FirmwareUpdate | port=5683 | status=WARN | severity=low | dev-nrw-237 event=FirmwareUpdate protocol=CoAP status=WARN sev=low noise:oe94
+2026-03-25T01:51:10+00:00 | 197.74.37.71 | FirmwareUpdate | port=1883 | status=ERROR | severity=low | dev-eyk-833 event=FirmwareUpdate protocol=MQTT status=ERROR sev=low
+2026-03-25T17:28:52+00:00 | 142.64.65.117 | TelemetryPublished | port=1883 | status=WARN | severity=low | dev-juv-623 model=ESP32 sensor=humidity value=99 protocol=MQTT status=WARN sev=low
+2026-03-25T12:40:16+00:00 | 137.59.51.29 | SensorAnomaly | port=1883 | status=WARN | severity=low | dev-txk-896 model=Zigbee-GW sensor=motion value=35 protocol=MQTT status=WARN sev=low noise:xi46
+2026-03-26T13:05:38+00:00 | 194.69.42.45 | DeviceDisconnected | port=80 | status=ERROR | severity=low | dev-xxt-854 event=DeviceDisconnected protocol=HTTP status=ERROR sev=low noise:fe38
+2026-03-25T01:30:51+00:00 | 17.177.53.128 | FirmwareUpdate | port=5683 | status=ERROR | severity=low | dev-bsm-589 event=FirmwareUpdate protocol=CoAP status=ERROR sev=low
+2026-03-26T22:22:46+00:00 | 214.90.107.72 | DeviceConnected | port=1883 | status=OK | severity=low | dev-mmr-648 event=DeviceConnected protocol=MQTT status=OK sev=low
+2026-03-25T14:17:05+00:00 | 172.195.39.78 | DeviceDisconnected | port=5683 | status=ERROR | severity=low | dev-clo-633 event=DeviceDisconnected protocol=CoAP status=ERROR sev=low
+2026-03-25T07:11:32+00:00 | 215.252.124.130 | TelemetryPublished | port=1883 | status=WARN | severity=low | dev-bwt-600 sensor=pressure value=43 protocol=MQTT status=OK sev=low noise:hr61
+2026-03-25T04:27:29+00:00 | 151.133.154.201 | DeviceConnected | port=80 | status=WARN | severity=low | dev-ppc-529 model=STM32 sensor=light value=51 protocol=HTTP status=WARN sev=low noise:hu87
+2026-03-26T11:03:23+00:00 | 207.185.198.183 | TelemetryPublished | port=1883 | status=ERROR | severity=low | dev-mgg-021 sensor=temperature value=56 protocol=MQTT status=OK sev=low noise:ry23
+2026-03-25T18:46:50+00:00 | 203.131.115.112 | FirmwareUpdate | port=80 | status=ERROR | severity=high | dev-nsh-440 event=FirmwareUpdate protocol=HTTP status=ERROR sev=high noise:cz99
+2026-03-26T02:45:16+00:00 | 195.165.34.203 | TelemetryPublished | port=1883 | status=ERROR | severity=medium | dev-abp-310 sensor=temperature value=54 protocol=MQTT status=OK sev=medium
+2026-03-26T01:13:44+00:00 | 134.92.220.191 | FirmwareUpdate | port=1883 | status=WARN | severity=low | dev-rey-518 model=RaspberryPi sensor=humidity value=45 protocol=MQTT status=WARN sev=low noise:qi09
+2026-03-26T14:38:44+00:00 | 157.214.121.135 | SensorAnomaly | port=80 | status=WARN | severity=low | dev-ntp-242 model=Zigbee-GW sensor=humidity value=80 protocol=HTTP status=WARN sev=low
+2026-03-25T21:08:14+00:00 | 139.224.75.69 | DeviceConnected | port=80 | status=ERROR | severity=low | dev-rnv-309 event=DeviceConnected protocol=HTTP status=ERROR sev=low
+2026-03-26T23:08:53+00:00 | 89.139.106.247 | TelemetryPublished | port=80 | status=ERROR | severity=low | dev-gqw-627 sensor=humidity value=78 protocol=HTTP status=OK sev=low
+2026-03-25T22:26:51+00:00 | 187.247.219.108 | DeviceConnected | port=80 | status=WARN | severity=low | dev-qoy-713 event=DeviceConnected protocol=HTTP status=WARN sev=low noise:hy97
+2026-03-25T06:34:41+00:00 | 74.150.91.134 | FirmwareUpdate | port=80 | status=WARN | severity=low | dev-abo-322 event=FirmwareUpdate protocol=HTTP status=WARN sev=low noise:gi77
+2026-03-26T14:55:27+00:00 | 212.75.74.70 | DeviceDisconnected | port=5683 | status=OK | severity=medium | dev-vwa-172 event=DeviceDisconnected protocol=CoAP status=OK sev=medium
+2026-03-25T01:05:33+00:00 | 139.24.115.152 | FirmwareUpdate | port=1883 | status=WARN | severity=low | dev-yyj-191 event=FirmwareUpdate protocol=MQTT status=WARN sev=low
+2026-03-25T12:13:36+00:00 | 200.200.12.19 | FirmwareUpdate | port=5683 | status=WARN | severity=medium | dev-kci-189 event=FirmwareUpdate protocol=CoAP status=WARN sev=medium
+2026-03-26T17:41:11+00:00 | 48.243.195.18 | DeviceConnected | port=1883 | status=WARN | severity=low | dev-nfs-424 event=DeviceConnected protocol=MQTT status=WARN sev=low noise:it30
+2026-03-25T19:00:51+00:00 | 106.129.253.139 | TelemetryPublished | port=5683 | status=ERROR | severity=medium | dev-znt-141 sensor=pressure value=82 protocol=CoAP status=OK sev=medium
+2026-03-25T16:53:36+00:00 | 13.85.37.250 | SensorAnomaly | port=80 | status=WARN | severity=low | dev-ozc-314 model=Tasmota sensor=light value=63 protocol=HTTP status=WARN sev=low
+2026-03-25T17:15:47+00:00 | 15.110.41.45 | DeviceDisconnected | port=80 | status=OK | severity=low | dev-ufd-714 event=DeviceDisconnected protocol=HTTP status=OK sev=low
+2026-03-26T04:07:41+00:00 | 210.222.5.107 | DeviceConnected | port=5683 | status=OK | severity=low | dev-mfx-310 event=DeviceConnected protocol=CoAP status=OK sev=low
+2026-03-25T01:40:20+00:00 | 185.175.112.222 | DeviceConnected | port=80 | status=OK | severity=low | dev-utt-032 event=DeviceConnected protocol=HTTP status=OK sev=low noise:mq08
+2026-03-25T21:54:02+00:00 | 199.10.21.169 | DeviceDisconnected | port=5683 | status=WARN | severity=medium | dev-abz-632 model=Zigbee-GW sensor=light value=32 protocol=CoAP status=WARN sev=medium
+2026-03-25T04:24:41+00:00 | 48.204.179.244 | TelemetryPublished | port=80 | status=ERROR | severity=low | dev-odj-538 sensor=temperature value=86 protocol=HTTP status=OK sev=low
+2026-03-26T07:46:28+00:00 | 218.255.26.179 | DeviceConnected | port=80 | status=ERROR | severity=high | dev-hyl-143 event=DeviceConnected protocol=HTTP status=ERROR sev=high
+2026-03-25T10:51:13+00:00 | 121.173.148.88 | TelemetryPublished | port=5683 | status=ERROR | severity=low | dev-yfz-200 sensor=motion value=44 protocol=CoAP status=OK sev=low
+2026-03-25T17:27:58+00:00 | 213.150.124.149 | DeviceConnected | port=5683 | status=OK | severity=low | dev-dpe-850 event=DeviceConnected protocol=CoAP status=OK sev=low noise:ew39
+2026-03-25T20:57:06+00:00 | 213.215.157.166 | TelemetryPublished | port=80 | status=ERROR | severity=low | dev-bzb-208 sensor=pressure value=87 protocol=HTTP status=OK sev=low
+2026-03-25T06:20:14+00:00 | 157.68.190.75 | TelemetryPublished | port=80 | status=WARN | severity=medium | dev-vvn-707 sensor=temperature value=38 protocol=HTTP status=OK sev=medium
+2026-03-25T03:48:41+00:00 | 109.87.4.240 | DeviceDisconnected | port=1883 | status=ERROR | severity=low | dev-gmr-860 event=DeviceDisconnected protocol=MQTT status=ERROR sev=low
+2026-03-25T22:33:34+00:00 | 72.169.122.242 | DeviceDisconnected | port=1883 | status=WARN | severity=low | dev-sxx-299 model=RaspberryPi sensor=light value=66 protocol=MQTT status=WARN sev=low
+2026-03-26T09:18:56+00:00 | 143.182.13.216 | SensorAnomaly | port=1883 | status=WARN | severity=low | dev-mte-639 model=STM32 sensor=humidity value=77 protocol=MQTT status=WARN sev=low
+2026-03-26T23:08:16+00:00 | 100.46.98.140 | TelemetryPublished | port=5683 | status=WARN | severity=low | dev-vts-880 sensor=temperature value=94 protocol=CoAP status=OK sev=low noise:hq60
+2026-03-25T03:59:45+00:00 | 110.157.242.183 | DeviceDisconnected | port=80 | status=WARN | severity=low | dev-hlh-346 event=DeviceDisconnected protocol=HTTP status=WARN sev=low
+2026-03-25T00:54:30+00:00 | 148.52.139.142 | DeviceDisconnected | port=80 | status=ERROR | severity=low | dev-zsk-855 event=DeviceDisconnected protocol=HTTP status=ERROR sev=low
+2026-03-25T04:01:13+00:00 | 45.106.65.118 | DeviceConnected | port=80 | status=WARN | severity=low | dev-dbd-689 event=DeviceConnected protocol=HTTP status=WARN sev=low noise:cl47
+2026-03-26T23:09:32+00:00 | 137.249.91.209 | DeviceDisconnected | port=1883 | status=ERROR | severity=medium | dev-mfd-977 event=DeviceDisconnected protocol=MQTT status=ERROR sev=medium
+2026-03-26T01:20:10+00:00 | 186.14.161.255 | FirmwareUpdate | port=1883 | status=ERROR | severity=medium | dev-zhf-766 event=FirmwareUpdate protocol=MQTT status=ERROR sev=medium noise:je43
+2026-03-25T02:58:55+00:00 | 178.141.115.22 | FirmwareUpdate | port=5683 | status=ERROR | severity=low | dev-jvs-899 event=FirmwareUpdate protocol=CoAP status=ERROR sev=low
+2026-03-25T07:03:56+00:00 | 161.112.9.149 | DeviceConnected | port=80 | status=ERROR | severity=low | dev-jqh-352 event=DeviceConnected protocol=HTTP status=ERROR sev=low
+2026-03-26T15:55:56+00:00 | 186.76.18.153 | TelemetryPublished | port=1883 | status=OK | severity=low | dev-lwf-715 sensor=temperature value=60 protocol=MQTT status=OK sev=low
+2026-03-25T18:35:12+00:00 | 197.246.115.121 | TelemetryPublished | port=5683 | status=ERROR | severity=low | dev-aqb-612 sensor=light value=85 protocol=CoAP status=OK sev=low
+2026-03-26T08:47:57+00:00 | 177.214.166.87 | SensorAnomaly | port=5683 | status=WARN | severity=low | dev-uqr-007 model=Zigbee-GW sensor=temperature value=356 protocol=CoAP status=WARN sev=low
+2026-03-26T16:21:16+00:00 | 154.230.51.153 | DeviceConnected | port=1883 | status=WARN | severity=low | dev-yee-652 event=DeviceConnected protocol=MQTT status=WARN sev=low
+2026-03-25T10:09:25+00:00 | 205.43.139.182 | SensorAnomaly | port=80 | status=WARN | severity=low | dev-bvq-018 model=Tasmota sensor=temperature value=319 protocol=HTTP status=WARN sev=low
+2026-03-26T17:01:50+00:00 | 29.173.195.38 | SensorAnomaly | port=5683 | status=WARN | severity=low | dev-jyv-556 model=Zigbee-GW sensor=humidity value=40 protocol=CoAP status=WARN sev=low noise:qx52
+2026-03-26T05:20:02+00:00 | 212.168.35.131 | SensorAnomaly | port=5683 | status=WARN | severity=low | dev-won-446 model=RaspberryPi sensor=light value=51 protocol=CoAP status=WARN sev=low
+2026-03-25T00:47:32+00:00 | 205.89.52.49 | FirmwareUpdate | port=80 | status=WARN | severity=low | dev-jpx-074 event=FirmwareUpdate protocol=HTTP status=WARN sev=low
+2026-03-26T13:30:27+00:00 | 209.4.159.180 | TelemetryPublished | port=5683 | status=WARN | severity=low | dev-wsz-727 sensor=light value=9 protocol=CoAP status=OK sev=low noise:bl71
+2026-03-26T00:09:56+00:00 | 143.76.246.194 | SensorAnomaly | port=5683 | status=WARN | severity=low | dev-mrh-058 model=RaspberryPi sensor=pressure value=570 protocol=CoAP status=WARN sev=low noise:uf03
+2026-03-25T19:24:45+00:00 | 187.225.19.202 | DeviceConnected | port=1883 | status=WARN | severity=low | dev-ujv-179 event=DeviceConnected protocol=MQTT status=WARN sev=low
+2026-03-25T21:46:07+00:00 | 157.246.236.159 | FirmwareUpdate | port=1883 | status=WARN | severity=low | dev-mqs-477 model=Tasmota sensor=temperature value=117 protocol=MQTT status=WARN sev=low
+2026-03-26T10:06:11+00:00 | 219.83.198.156 | SensorAnomaly | port=80 | status=WARN | severity=medium | dev-egp-016 model=STM32 sensor=motion value=70 protocol=HTTP status=WARN sev=medium
+2026-03-25T03:26:31+00:00 | 86.237.111.218 | TelemetryPublished | port=5683 | status=ERROR | severity=low | dev-ljf-645 sensor=motion value=45 protocol=CoAP status=OK sev=low noise:ce80
+2026-03-26T00:08:51+00:00 | 196.127.48.246 | FirmwareUpdate | port=5683 | status=ERROR | severity=low | dev-uvm-006 event=FirmwareUpdate protocol=CoAP status=ERROR sev=low
+2026-03-25T17:26:48+00:00 | 6.172.90.117 | DeviceDisconnected | port=80 | status=WARN | severity=medium | dev-vnf-605 event=DeviceDisconnected protocol=HTTP status=WARN sev=medium
+2026-03-26T19:59:45+00:00 | 215.173.38.77 | DeviceConnected | port=1883 | status=WARN | severity=low | dev-fwu-884 event=DeviceConnected protocol=MQTT status=WARN sev=low
+2026-03-25T01:01:41+00:00 | 142.74.247.222 | DeviceConnected | port=5683 | status=WARN | severity=low | dev-bug-279 event=DeviceConnected protocol=CoAP status=WARN sev=low
+2026-03-26T18:16:31+00:00 | 28.211.120.30 | DeviceDisconnected | port=5683 | status=WARN | severity=medium | dev-wne-507 event=DeviceDisconnected protocol=CoAP status=WARN sev=medium noise:zu33
+2026-03-26T09:22:20+00:00 | 185.92.49.35 | SensorAnomaly | port=80 | status=WARN | severity=low | dev-fhv-666 model=ESP32 sensor=light value=17 protocol=HTTP status=WARN sev=low noise:gc20
+2026-03-25T18:45:45+00:00 | 98.125.152.178 | TelemetryPublished | port=5683 | status=OK | severity=low | dev-ylu-202 sensor=motion value=47 protocol=CoAP status=OK sev=low
+2026-03-25T02:14:38+00:00 | 194.246.84.185 | SensorAnomaly | port=1883 | status=WARN | severity=medium | dev-auq-322 model=Zigbee-GW sensor=pressure value=199 protocol=MQTT status=WARN sev=medium
+2026-03-25T10:00:55+00:00 | 199.37.238.74 | DeviceConnected | port=80 | status=ERROR | severity=medium | dev-xma-574 event=DeviceConnected protocol=HTTP status=ERROR sev=medium
+2026-03-25T03:09:46+00:00 | 90.112.151.72 | TelemetryPublished | port=5683 | status=ERROR | severity=low | dev-cgz-706 sensor=temperature value=25 protocol=CoAP status=OK sev=low
+2026-03-25T15:37:11+00:00 | 193.197.157.123 | SensorAnomaly | port=5683 | status=WARN | severity=medium | dev-cei-817 model=Zigbee-GW sensor=motion value=95 protocol=CoAP status=WARN sev=medium
+2026-03-26T20:10:20+00:00 | 202.103.155.36 | DeviceConnected | port=1883 | status=WARN | severity=medium | dev-nyg-839 event=DeviceConnected protocol=MQTT status=WARN sev=medium
+2026-03-25T05:16:31+00:00 | 200.187.194.169 | DeviceConnected | port=80 | status=WARN | severity=low | dev-bxz-181 event=DeviceConnected protocol=HTTP status=WARN sev=low
+2026-03-25T04:08:28+00:00 | 223.206.16.247 | FirmwareUpdate | port=1883 | status=ERROR | severity=low | dev-eum-406 event=FirmwareUpdate protocol=MQTT status=ERROR sev=low
+2026-03-25T14:50:53+00:00 | 219.174.232.246 | FirmwareUpdate | port=1883 | status=WARN | severity=low | dev-wvx-173 event=FirmwareUpdate protocol=MQTT status=WARN sev=low noise:uj38
+2026-03-25T18:35:24+00:00 | 221.147.60.39 | TelemetryPublished | port=1883 | status=WARN | severity=medium | dev-xgk-704 sensor=pressure value=30 protocol=MQTT status=OK sev=medium noise:gv14
+2026-03-25T23:25:53+00:00 | 84.55.23.212 | FirmwareUpdate | port=1883 | status=WARN | severity=low | dev-pnk-855 model=ESP32 sensor=motion value=9 protocol=MQTT status=WARN sev=low
+2026-03-26T02:21:48+00:00 | 89.229.144.49 | DeviceConnected | port=1883 | status=OK | severity=low | dev-vmi-212 event=DeviceConnected protocol=MQTT status=OK sev=low
+2026-03-25T12:30:44+00:00 | 82.3.72.16 | TelemetryPublished | port=5683 | status=ERROR | severity=medium | dev-vso-507 sensor=temperature value=16 protocol=CoAP status=OK sev=medium
+2026-03-25T20:03:45+00:00 | 133.46.117.232 | TelemetryPublished | port=80 | status=OK | severity=low | dev-fle-867 sensor=light value=99 protocol=HTTP status=OK sev=low
+2026-03-25T13:26:54+00:00 | 67.1.96.63 | DeviceConnected | port=5683 | status=OK | severity=low | dev-gba-635 event=DeviceConnected protocol=CoAP status=OK sev=low
+2026-03-26T09:56:01+00:00 | 201.222.38.80 | FirmwareUpdate | port=80 | status=WARN | severity=low | dev-xrn-476 model=ESP32 sensor=temperature value=148 protocol=HTTP status=WARN sev=low noise:vf36
+2026-03-26T23:23:06+00:00 | 206.154.66.52 | TelemetryPublished | port=1883 | status=OK | severity=low | dev-jjz-011 sensor=light value=58 protocol=MQTT status=OK sev=low
+2026-03-26T23:09:07+00:00 | 38.24.201.51 | FirmwareUpdate | port=80 | status=OK | severity=low | dev-qra-167 event=FirmwareUpdate protocol=HTTP status=OK sev=low noise:di81
+2026-03-26T04:44:37+00:00 | 203.43.212.129 | FirmwareUpdate | port=80 | status=ERROR | severity=medium | dev-tig-781 event=FirmwareUpdate protocol=HTTP status=ERROR sev=medium noise:cg53
+2026-03-26T06:08:01+00:00 | 211.67.54.246 | DeviceConnected | port=1883 | status=OK | severity=low | dev-qxr-977 event=DeviceConnected protocol=MQTT status=OK sev=low
+2026-03-25T22:05:29+00:00 | 173.153.186.144 | DeviceConnected | port=1883 | status=OK | severity=low | dev-ghq-103 event=DeviceConnected protocol=MQTT status=OK sev=low noise:ck83
+2026-03-25T08:17:06+00:00 | 134.137.112.19 | SensorAnomaly | port=80 | status=WARN | severity=low | dev-yoq-109 model=Tasmota sensor=pressure value=212 protocol=HTTP status=WARN sev=low
+2026-03-26T09:16:32+00:00 | 157.54.8.189 | FirmwareUpdate | port=5683 | status=OK | severity=low | dev-qob-873 event=FirmwareUpdate protocol=CoAP status=OK sev=low
+2026-03-25T11:05:18+00:00 | 208.132.107.27 | FirmwareUpdate | port=5683 | status=OK | severity=low | dev-bjx-507 event=FirmwareUpdate protocol=CoAP status=OK sev=low
+2026-03-26T03:13:18+00:00 | 39.127.122.40 | DeviceConnected | port=5683 | status=OK | severity=low | dev-grq-868 event=DeviceConnected protocol=CoAP status=OK sev=low
+2026-03-25T11:36:22+00:00 | 217.50.188.86 | DeviceConnected | port=5683 | status=WARN | severity=low | dev-fwy-144 model=Tasmota sensor=humidity value=84 protocol=CoAP status=WARN sev=low
+2026-03-26T01:50:18+00:00 | 179.221.252.197 | DeviceConnected | port=80 | status=OK | severity=low | dev-fmu-723 event=DeviceConnected protocol=HTTP status=OK sev=low
+2026-03-25T22:08:33+00:00 | 180.97.11.129 | FirmwareUpdate | port=5683 | status=OK | severity=low | dev-ech-841 event=FirmwareUpdate protocol=CoAP status=OK sev=low noise:fo83
+2026-03-26T07:17:39+00:00 | 120.249.244.149 | FirmwareUpdate | port=1883 | status=ERROR | severity=low | dev-vop-424 event=FirmwareUpdate protocol=MQTT status=ERROR sev=low
+2026-03-25T12:19:30+00:00 | 20.52.64.69 | SensorAnomaly | port=5683 | status=WARN | severity=low | dev-vcg-425 model=Tasmota sensor=motion value=41 protocol=CoAP status=WARN sev=low
+2026-03-26T14:50:02+00:00 | 196.101.207.151 | TelemetryPublished | port=80 | status=OK | severity=low | dev-hps-241 sensor=humidity value=67 protocol=HTTP status=OK sev=low noise:nv66
+2026-03-26T11:15:13+00:00 | 220.214.75.193 | DeviceConnected | port=80 | status=WARN | severity=low | dev-nox-952 model=ESP32 sensor=temperature value=495 protocol=HTTP status=WARN sev=low noise:ir49
+2026-03-26T20:43:44+00:00 | 104.85.28.116 | TelemetryPublished | port=80 | status=WARN | severity=low | dev-blu-272 model=ESP32 sensor=pressure value=525 protocol=HTTP status=WARN sev=low
+2026-03-26T15:12:45+00:00 | 12.128.8.194 | DeviceConnected | port=80 | status=OK | severity=low | dev-ttw-099 event=DeviceConnected protocol=HTTP status=OK sev=low noise:dh26
+2026-03-26T04:01:28+00:00 | 188.245.126.195 | DeviceDisconnected | port=1883 | status=WARN | severity=low | dev-suh-202 event=DeviceDisconnected protocol=MQTT status=WARN sev=low noise:nn68
+2026-03-25T17:12:50+00:00 | 169.74.162.212 | DeviceDisconnected | port=5683 | status=OK | severity=high | dev-vww-361 event=DeviceDisconnected protocol=CoAP status=OK sev=high
+2026-03-26T14:19:51+00:00 | 14.41.165.45 | SensorAnomaly | port=80 | status=WARN | severity=low | dev-fsw-929 model=Tasmota sensor=light value=95 protocol=HTTP status=WARN sev=low noise:zx05
+2026-03-25T03:31:32+00:00 | 190.254.54.228 | TelemetryPublished | port=1883 | status=WARN | severity=low | dev-ckh-343 sensor=humidity value=45 protocol=MQTT status=OK sev=low
+2026-03-25T12:43:23+00:00 | 159.90.31.85 | FirmwareUpdate | port=80 | status=OK | severity=low | dev-nky-235 event=FirmwareUpdate protocol=HTTP status=OK sev=low
+2026-03-25T05:11:05+00:00 | 216.168.188.106 | SensorAnomaly | port=80 | status=WARN | severity=low | dev-oxj-640 model=ESP32 sensor=pressure value=309 protocol=HTTP status=WARN sev=low
+2026-03-25T19:27:49+00:00 | 184.78.36.188 | DeviceDisconnected | port=1883 | status=WARN | severity=medium | dev-wdg-331 model=Zigbee-GW sensor=light value=66 protocol=MQTT status=WARN sev=medium
+2026-03-25T18:53:18+00:00 | 187.244.152.130 | FirmwareUpdate | port=5683 | status=WARN | severity=low | dev-xcb-831 model=Zigbee-GW sensor=light value=36 protocol=CoAP status=WARN sev=low noise:io64
+2026-03-25T10:17:07+00:00 | 133.59.157.169 | TelemetryPublished | port=1883 | status=WARN | severity=low | dev-odm-346 sensor=pressure value=17 protocol=MQTT status=OK sev=low
+2026-03-25T11:50:13+00:00 | 217.32.157.146 | DeviceConnected | port=5683 | status=ERROR | severity=medium | dev-pts-168 event=DeviceConnected protocol=CoAP status=ERROR sev=medium
+2026-03-25T17:13:36+00:00 | 36.31.13.179 | DeviceConnected | port=5683 | status=WARN | severity=low | dev-mlp-284 event=DeviceConnected protocol=CoAP status=WARN sev=low
+2026-03-26T02:02:42+00:00 | 142.188.54.255 | DeviceConnected | port=1883 | status=WARN | severity=medium | dev-eiz-581 event=DeviceConnected protocol=MQTT status=WARN sev=medium
+2026-03-25T20:37:04+00:00 | 179.189.92.139 | SensorAnomaly | port=1883 | status=WARN | severity=medium | dev-pfg-833 model=Zigbee-GW sensor=light value=27 protocol=MQTT status=WARN sev=medium
+2026-03-25T23:19:17+00:00 | 23.71.190.207 | FirmwareUpdate | port=80 | status=ERROR | severity=low | dev-hdu-582 event=FirmwareUpdate protocol=HTTP status=ERROR sev=low
+2026-03-26T03:16:21+00:00 | 193.47.56.36 | SensorAnomaly | port=80 | status=WARN | severity=medium | dev-ukw-159 model=RaspberryPi sensor=pressure value=465 protocol=HTTP status=WARN sev=medium
+2026-03-26T01:41:16+00:00 | 194.17.152.97 | DeviceConnected | port=1883 | status=WARN | severity=low | dev-zpm-325 model=ESP32 sensor=pressure value=172 protocol=MQTT status=WARN sev=low noise:ue22
+2026-03-26T02:24:34+00:00 | 50.95.37.93 | SensorAnomaly | port=5683 | status=ERROR | severity=high | dev-mnu-828 model=STM32 sensor=pressure value=574 protocol=CoAP status=ERROR sev=high
+2026-03-26T17:57:40+00:00 | 24.43.178.48 | SensorAnomaly | port=1883 | status=WARN | severity=low | dev-kxc-847 model=ESP32 sensor=pressure value=442 protocol=MQTT status=WARN sev=low
+2026-03-25T03:14:30+00:00 | 6.2.226.235 | DeviceDisconnected | port=1883 | status=OK | severity=medium | dev-wnf-157 event=DeviceDisconnected protocol=MQTT status=OK sev=medium
+2026-03-26T02:28:33+00:00 | 20.56.252.204 | FirmwareUpdate | port=1883 | status=WARN | severity=low | dev-nnw-762 model=ESP32 sensor=pressure value=351 protocol=MQTT status=WARN sev=low
+2026-03-25T04:45:55+00:00 | 161.220.144.223 | DeviceDisconnected | port=80 | status=OK | severity=medium | dev-ouh-724 event=DeviceDisconnected protocol=HTTP status=OK sev=medium noise:nd21
+2026-03-25T11:43:11+00:00 | 199.54.151.230 | DeviceConnected | port=80 | status=WARN | severity=high | dev-jir-765 event=DeviceConnected protocol=HTTP status=WARN sev=high
+2026-03-25T05:07:21+00:00 | 169.92.7.10 | DeviceDisconnected | port=1883 | status=WARN | severity=low | dev-qmj-033 model=STM32 sensor=light value=41 protocol=MQTT status=WARN sev=low
+2026-03-25T22:13:34+00:00 | 203.239.206.13 | DeviceDisconnected | port=80 | status=ERROR | severity=medium | dev-zqw-444 event=DeviceDisconnected protocol=HTTP status=ERROR sev=medium
+2026-03-25T11:07:04+00:00 | 12.50.96.181 | DeviceConnected | port=80 | status=OK | severity=low | dev-iek-761 event=DeviceConnected protocol=HTTP status=OK sev=low noise:lg23
+2026-03-25T13:20:33+00:00 | 207.197.27.106 | TelemetryPublished | port=1883 | status=WARN | severity=low | dev-obk-711 sensor=temperature value=52 protocol=MQTT status=OK sev=low noise:re02
+2026-03-26T14:07:22+00:00 | 74.52.127.208 | FirmwareUpdate | port=1883 | status=OK | severity=low | dev-lwe-202 event=FirmwareUpdate protocol=MQTT status=OK sev=low
+2026-03-26T17:58:07+00:00 | 69.126.140.159 | DeviceDisconnected | port=80 | status=ERROR | severity=low | dev-xva-355 event=DeviceDisconnected protocol=HTTP status=ERROR sev=low
+2026-03-25T22:35:51+00:00 | 165.40.160.141 | DeviceDisconnected | port=1883 | status=OK | severity=medium | dev-oex-005 event=DeviceDisconnected protocol=MQTT status=OK sev=medium
+2026-03-25T15:42:33+00:00 | 220.48.109.95 | TelemetryPublished | port=1883 | status=ERROR | severity=low | dev-xgs-761 sensor=light value=18 protocol=MQTT status=OK sev=low
+2026-03-25T01:42:52+00:00 | 195.247.86.42 | DeviceConnected | port=5683 | status=ERROR | severity=low | dev-vcx-822 event=DeviceConnected protocol=CoAP status=ERROR sev=low
+2026-03-26T04:47:10+00:00 | 177.101.128.24 | FirmwareUpdate | port=5683 | status=WARN | severity=low | dev-lbx-353 model=Zigbee-GW sensor=humidity value=87 protocol=CoAP status=WARN sev=low
+2026-03-26T08:56:31+00:00 | 131.233.111.27 | DeviceDisconnected | port=1883 | status=WARN | severity=medium | dev-nrj-268 event=DeviceDisconnected protocol=MQTT status=WARN sev=medium
+2026-03-25T18:55:01+00:00 | 221.97.77.209 | DeviceConnected | port=80 | status=ERROR | severity=low | dev-tmb-795 event=DeviceConnected protocol=HTTP status=ERROR sev=low
+2026-03-25T03:03:59+00:00 | 220.40.26.125 | DeviceDisconnected | port=1883 | status=OK | severity=low | dev-mkj-651 event=DeviceDisconnected protocol=MQTT status=OK sev=low
+2026-03-25T16:58:31+00:00 | 173.58.20.189 | DeviceConnected | port=5683 | status=ERROR | severity=low | dev-srw-669 event=DeviceConnected protocol=CoAP status=ERROR sev=low
+2026-03-25T13:28:01+00:00 | 178.3.255.166 | DeviceDisconnected | port=5683 | status=ERROR | severity=low | dev-jcv-288 event=DeviceDisconnected protocol=CoAP status=ERROR sev=low
+2026-03-26T01:56:58+00:00 | 83.42.233.49 | FirmwareUpdate | port=80 | status=WARN | severity=low | dev-xgx-665 model=Zigbee-GW sensor=temperature value=508 protocol=HTTP status=WARN sev=low noise:iy63
+2026-03-25T18:29:13+00:00 | 199.55.100.72 | FirmwareUpdate | port=1883 | status=WARN | severity=low | dev-qxc-614 model=Tasmota sensor=humidity value=37 protocol=MQTT status=WARN sev=low noise:ia28
+2026-03-26T15:35:40+00:00 | 179.138.76.146 | DeviceConnected | port=80 | status=WARN | severity=low | dev-gxo-868 model=Tasmota sensor=motion value=66 protocol=HTTP status=WARN sev=low
+2026-03-25T07:31:07+00:00 | 139.135.190.61 | DeviceConnected | port=80 | status=ERROR | severity=low | dev-qsc-140 event=DeviceConnected protocol=HTTP status=ERROR sev=low
+2026-03-25T17:56:53+00:00 | 83.249.147.71 | SensorAnomaly | port=80 | status=WARN | severity=medium | dev-kay-260 model=RaspberryPi sensor=light value=61 protocol=HTTP status=WARN sev=medium noise:jq45
+2026-03-25T05:04:53+00:00 | 198.76.28.113 | SensorAnomaly | port=1883 | status=WARN | severity=low | dev-mhd-510 model=ESP32 sensor=humidity value=90 protocol=MQTT status=WARN sev=low
+2026-03-26T03:58:46+00:00 | 168.41.142.131 | DeviceDisconnected | port=5683 | status=ERROR | severity=high | dev-qbv-924 event=DeviceDisconnected protocol=CoAP status=ERROR sev=high
+2026-03-25T20:38:01+00:00 | 121.76.155.146 | DeviceConnected | port=5683 | status=WARN | severity=low | dev-dxj-746 event=DeviceConnected protocol=CoAP status=WARN sev=low
+2026-03-25T10:09:57+00:00 | 41.54.232.96 | TelemetryPublished | port=80 | status=ERROR | severity=low | dev-hew-814 sensor=light value=8 protocol=HTTP status=OK sev=low
+2026-03-25T13:25:41+00:00 | 37.231.227.14 | DeviceDisconnected | port=5683 | status=OK | severity=low | dev-czs-727 event=DeviceDisconnected protocol=CoAP status=OK sev=low
+2026-03-26T04:36:40+00:00 | 53.109.87.196 | FirmwareUpdate | port=80 | status=OK | severity=high | dev-cuc-749 event=FirmwareUpdate protocol=HTTP status=OK sev=high
+2026-03-26T12:05:53+00:00 | 167.23.103.25 | FirmwareUpdate | port=5683 | status=WARN | severity=low | dev-ibk-515 model=Tasmota sensor=light value=14 protocol=CoAP status=WARN sev=low
+2026-03-25T06:23:02+00:00 | 161.37.98.252 | TelemetryPublished | port=80 | status=WARN | severity=low | dev-gjg-285 model=Tasmota sensor=light value=0 protocol=HTTP status=WARN sev=low
+2026-03-26T10:30:06+00:00 | 152.141.230.215 | DeviceConnected | port=5683 | status=WARN | severity=medium | dev-mps-106 event=DeviceConnected protocol=CoAP status=WARN sev=medium
+2026-03-26T17:55:14+00:00 | 199.11.190.121 | DeviceDisconnected | port=80 | status=ERROR | severity=low | dev-zir-808 event=DeviceDisconnected protocol=HTTP status=ERROR sev=low
+2026-03-25T15:45:05+00:00 | 87.121.15.32 | SensorAnomaly | port=80 | status=WARN | severity=low | dev-dpe-788 model=Tasmota sensor=temperature value=252 protocol=HTTP status=WARN sev=low noise:xn10
+2026-03-25T14:16:48+00:00 | 98.149.33.28 | DeviceDisconnected | port=1883 | status=ERROR | severity=high | dev-rpi-392 event=DeviceDisconnected protocol=MQTT status=ERROR sev=high noise:qp05
+2026-03-26T19:18:29+00:00 | 160.87.153.16 | DeviceConnected | port=1883 | status=WARN | severity=high | dev-xuu-697 event=DeviceConnected protocol=MQTT status=WARN sev=high
+2026-03-25T19:49:18+00:00 | 80.121.41.151 | SensorAnomaly | port=5683 | status=WARN | severity=low | dev-tvq-755 model=RaspberryPi sensor=light value=87 protocol=CoAP status=WARN sev=low
+2026-03-26T22:17:22+00:00 | 199.140.168.208 | DeviceConnected | port=5683 | status=WARN | severity=low | dev-sbt-532 model=ESP32 sensor=light value=83 protocol=CoAP status=WARN sev=low noise:jq21
+2026-03-26T17:19:36+00:00 | 189.202.170.102 | FirmwareUpdate | port=80 | status=ERROR | severity=low | dev-qzd-269 event=FirmwareUpdate protocol=HTTP status=ERROR sev=low
+2026-03-25T05:54:15+00:00 | 209.203.48.183 | DeviceConnected | port=80 | status=OK | severity=low | dev-mlz-755 event=DeviceConnected protocol=HTTP status=OK sev=low noise:pm70
+2026-03-25T03:40:04+00:00 | 94.43.240.88 | DeviceDisconnected | port=5683 | status=WARN | severity=low | dev-zmo-060 model=Tasmota sensor=motion value=96 protocol=CoAP status=WARN sev=low
+2026-03-25T14:50:52+00:00 | 195.104.4.69 | TelemetryPublished | port=5683 | status=WARN | severity=low | dev-qad-198 sensor=temperature value=14 protocol=CoAP status=OK sev=low
+2026-03-26T12:57:44+00:00 | 223.104.21.193 | TelemetryPublished | port=1883 | status=OK | severity=low | dev-jei-573 sensor=pressure value=2 protocol=MQTT status=OK sev=low
+2026-03-26T19:44:26+00:00 | 176.222.186.118 | SensorAnomaly | port=5683 | status=WARN | severity=low | dev-kko-498 model=ESP32 sensor=humidity value=72 protocol=CoAP status=WARN sev=low
+2026-03-26T14:56:57+00:00 | 219.140.210.37 | SensorAnomaly | port=80 | status=WARN | severity=low | dev-hrt-555 model=Zigbee-GW sensor=light value=86 protocol=HTTP status=WARN sev=low
+2026-03-25T15:48:04+00:00 | 196.252.136.33 | DeviceConnected | port=80 | status=OK | severity=low | dev-gxe-332 event=DeviceConnected protocol=HTTP status=OK sev=low

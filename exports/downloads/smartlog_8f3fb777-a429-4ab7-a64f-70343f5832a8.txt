@@ -1,0 +1,300 @@
+2025-09-28T23:54:49+00:00 | 151.211.248.190 | ICMP(-1) | port=-1 | status=ECHO-REQUEST | severity=high | Packet ICMP from 151.211.248.190 on port -1 status=ECHO-REQUEST sev=high
+2025-08-14T20:58:59+00:00 | 28.151.48.253 | UDP(4500) | port=4500 | status=SENT | severity=medium | Packet UDP from 28.151.48.253 on port 4500 status=SENT sev=medium
+2025-09-29T03:10:16+00:00 | 215.231.78.120 | UDP(4500) | port=4500 | status=RST | severity=low | Packet UDP from 215.231.78.120 on port 4500 status=RST sev=low
+2025-08-05T05:56:57+00:00 | 70.154.240.114 | ICMP(-1) | port=-1 | status=ECHO-REPLY | severity=high | Packet ICMP from 70.154.240.114 on port -1 status=ECHO-REPLY sev=high
+2025-09-30T04:38:51+00:00 | 184.222.83.107 | TCP(443) | port=443 | status=SENT | severity=medium | Packet TCP from 184.222.83.107 on port 443 status=SENT sev=medium
+2025-09-25T16:50:22+00:00 | 138.191.59.222 | TCP(25) | port=25 | status=RST | severity=low | Packet TCP from 138.191.59.222 on port 25 status=RST sev=low
+2025-09-30T18:30:21+00:00 | 110.47.215.138 | TCP(53) | port=53 | status=RECEIVED | severity=medium | Packet TCP from 110.47.215.138 on port 53 status=RECEIVED sev=medium noise:dm62
+2025-08-24T08:59:58+00:00 | 217.118.233.99 | TCP(443) | port=443 | status=DROPPED | severity=low | Packet TCP from 217.118.233.99 on port 443 status=DROPPED sev=low
+2025-08-16T01:50:03+00:00 | 33.33.74.45 | UDP(500) | port=500 | status=RST | severity=low | Packet UDP from 33.33.74.45 on port 500 status=RST sev=low noise:tf25
+2025-09-05T01:28:10+00:00 | 215.198.222.224 | ICMP(-1) | port=-1 | status=ECHO-REPLY | severity=low | Packet ICMP from 215.198.222.224 on port -1 status=ECHO-REPLY sev=low
+2025-08-29T17:56:14+00:00 | 159.168.57.254 | TCP(80) | port=80 | status=RST | severity=low | Packet TCP from 159.168.57.254 on port 80 status=RST sev=low
+2025-08-06T18:50:30+00:00 | 122.234.225.237 | ICMP(-1) | port=-1 | status=ECHO-REQUEST | severity=high | Packet ICMP from 122.234.225.237 on port -1 status=ECHO-REQUEST sev=high
+2025-09-21T15:01:49+00:00 | 216.1.19.192 | ICMP(-1) | port=-1 | status=ECHO-REQUEST | severity=low | Packet ICMP from 216.1.19.192 on port -1 status=ECHO-REQUEST sev=low
+2025-09-06T08:22:12+00:00 | 170.181.33.51 | TCP(445) | port=445 | status=SENT | severity=low | Packet TCP from 170.181.33.51 on port 445 status=SENT sev=low
+2025-09-10T17:58:32+00:00 | 196.137.160.51 | TCP(23) | port=23 | status=SENT | severity=low | Packet TCP from 196.137.160.51 on port 23 status=SENT sev=low noise:dp07
+2025-08-22T23:32:57+00:00 | 12.161.172.43 | ICMP(-1) | port=-1 | status=ECHO-REPLY | severity=low | Packet ICMP from 12.161.172.43 on port -1 status=ECHO-REPLY sev=low
+2025-09-01T12:10:48+00:00 | 176.63.47.185 | ICMP(-1) | port=-1 | status=ECHO-REQUEST | severity=low | Packet ICMP from 176.63.47.185 on port -1 status=ECHO-REQUEST sev=low
+2025-08-30T23:25:41+00:00 | 57.142.170.65 | ICMP(-1) | port=-1 | status=ECHO-REQUEST | severity=low | Packet ICMP from 57.142.170.65 on port -1 status=ECHO-REQUEST sev=low
+2025-09-16T19:47:47+00:00 | 134.11.195.244 | TCP(1433) | port=1433 | status=RST | severity=low | Packet TCP from 134.11.195.244 on port 1433 status=RST sev=low
+2025-08-25T21:08:29+00:00 | 138.197.205.138 | UDP(161) | port=161 | status=RECEIVED | severity=low | Packet UDP from 138.197.205.138 on port 161 status=RECEIVED sev=low noise:yi31
+2025-08-26T17:02:51+00:00 | 175.177.74.59 | UDP(161) | port=161 | status=RECEIVED | severity=low | Packet UDP from 175.177.74.59 on port 161 status=RECEIVED sev=low
+2025-09-03T00:57:10+00:00 | 140.135.32.87 | TCP(25) | port=25 | status=RECEIVED | severity=low | Packet TCP from 140.135.32.87 on port 25 status=RECEIVED sev=low
+2025-09-26T03:01:51+00:00 | 8.136.141.68 | ICMP(-1) | port=-1 | status=ECHO-REPLY | severity=high | Packet ICMP from 8.136.141.68 on port -1 status=ECHO-REPLY sev=high noise:uy78
+2025-09-19T20:49:54+00:00 | 129.41.136.205 | UDP(161) | port=161 | status=ACKED | severity=low | Packet UDP from 129.41.136.205 on port 161 status=ACKED sev=low noise:hh02
+2025-08-26T23:24:27+00:00 | 52.97.171.58 | ICMP(-1) | port=-1 | status=ECHO-REPLY | severity=medium | Packet ICMP from 52.97.171.58 on port -1 status=ECHO-REPLY sev=medium
+2025-09-20T15:16:49+00:00 | 125.41.168.228 | UDP(161) | port=161 | status=ACKED | severity=low | Packet UDP from 125.41.168.228 on port 161 status=ACKED sev=low
+2025-09-17T18:50:54+00:00 | 155.40.223.227 | TCP(445) | port=445 | status=ACKED | severity=high | Packet TCP from 155.40.223.227 on port 445 status=ACKED sev=high
+2025-09-11T00:14:43+00:00 | 23.105.41.212 | UDP(500) | port=500 | status=RECEIVED | severity=low | Packet UDP from 23.105.41.212 on port 500 status=RECEIVED sev=low
+2025-08-11T03:04:28+00:00 | 203.9.146.134 | UDP(123) | port=123 | status=ACKED | severity=medium | Packet UDP from 203.9.146.134 on port 123 status=ACKED sev=medium
+2025-09-23T16:41:51+00:00 | 196.80.180.49 | UDP(4500) | port=4500 | status=DROPPED | severity=low | Packet UDP from 196.80.180.49 on port 4500 status=DROPPED sev=low
+2025-08-22T18:54:24+00:00 | 207.211.132.175 | TCP(23) | port=23 | status=ACKED | severity=low | Packet TCP from 207.211.132.175 on port 23 status=ACKED sev=low
+2025-08-20T03:22:30+00:00 | 106.117.9.100 | UDP(4500) | port=4500 | status=RECEIVED | severity=medium | Packet UDP from 106.117.9.100 on port 4500 status=RECEIVED sev=medium
+2025-09-09T02:21:48+00:00 | 82.102.118.123 | ICMP(-1) | port=-1 | status=ECHO-REPLY | severity=low | Packet ICMP from 82.102.118.123 on port -1 status=ECHO-REPLY sev=low
+2025-09-18T04:46:30+00:00 | 201.193.133.236 | UDP(500) | port=500 | status=SENT | severity=low | Packet UDP from 201.193.133.236 on port 500 status=SENT sev=low noise:mu79
+2025-08-11T00:09:14+00:00 | 110.161.44.203 | TCP(3389) | port=3389 | status=RST | severity=low | Packet TCP from 110.161.44.203 on port 3389 status=RST sev=low
+2025-08-21T04:02:00+00:00 | 200.145.192.117 | ICMP(-1) | port=-1 | status=ECHO-REQUEST | severity=low | Packet ICMP from 200.145.192.117 on port -1 status=ECHO-REQUEST sev=low
+2025-08-02T14:23:12+00:00 | 159.39.159.156 | UDP(4500) | port=4500 | status=SENT | severity=low | Packet UDP from 159.39.159.156 on port 4500 status=SENT sev=low noise:ha92
+2025-08-06T06:49:30+00:00 | 183.88.221.97 | UDP(161) | port=161 | status=ACKED | severity=low | Packet UDP from 183.88.221.97 on port 161 status=ACKED sev=low
+2025-09-17T10:24:02+00:00 | 137.105.9.200 | TCP(22) | port=22 | status=RECEIVED | severity=low | Packet TCP from 137.105.9.200 on port 22 status=RECEIVED sev=low
+2025-08-06T00:40:28+00:00 | 194.7.1.246 | TCP(53) | port=53 | status=RECEIVED | severity=low | Packet TCP from 194.7.1.246 on port 53 status=RECEIVED sev=low anomalous=protocol-port-mismatch
+2025-09-20T01:39:34+00:00 | 173.218.52.71 | TCP(53) | port=53 | status=SENT | severity=low | Packet TCP from 173.218.52.71 on port 53 status=SENT sev=low
+2025-09-12T02:06:18+00:00 | 213.154.243.226 | TCP(3389) | port=3389 | status=ACKED | severity=low | Packet TCP from 213.154.243.226 on port 3389 status=ACKED sev=low
+2025-09-14T03:01:57+00:00 | 182.151.193.94 | UDP(4500) | port=4500 | status=DROPPED | severity=low | Packet UDP from 182.151.193.94 on port 4500 status=DROPPED sev=low
+2025-08-29T14:20:58+00:00 | 129.157.214.133 | TCP(80) | port=80 | status=SENT | severity=low | Packet TCP from 129.157.214.133 on port 80 status=SENT sev=low noise:vs08
+2025-09-05T00:54:27+00:00 | 51.195.192.72 | UDP(123) | port=123 | status=DROPPED | severity=low | Packet UDP from 51.195.192.72 on port 123 status=DROPPED sev=low
+2025-08-10T14:54:35+00:00 | 137.23.252.11 | ICMP(-1) | port=-1 | status=ECHO-REQUEST | severity=medium | Packet ICMP from 137.23.252.11 on port -1 status=ECHO-REQUEST sev=medium
+2025-08-24T21:01:58+00:00 | 36.229.46.11 | UDP(53) | port=53 | status=ACKED | severity=medium | Packet UDP from 36.229.46.11 on port 53 status=ACKED sev=medium noise:xt49
+2025-09-09T04:24:02+00:00 | 221.141.36.198 | UDP(161) | port=161 | status=SENT | severity=low | Packet UDP from 221.141.36.198 on port 161 status=SENT sev=low
+2025-09-21T23:29:14+00:00 | 124.107.210.57 | UDP(4500) | port=4500 | status=ACKED | severity=low | Packet UDP from 124.107.210.57 on port 4500 status=ACKED sev=low
+2025-09-03T04:58:57+00:00 | 131.212.249.85 | TCP(3389) | port=3389 | status=SENT | severity=low | Packet TCP from 131.212.249.85 on port 3389 status=SENT sev=low
+2025-09-17T19:42:05+00:00 | 162.35.159.111 | TCP(1433) | port=1433 | status=RECEIVED | severity=low | Packet TCP from 162.35.159.111 on port 1433 status=RECEIVED sev=low noise:cu84
+2025-09-16T05:54:48+00:00 | 214.223.185.157 | UDP(123) | port=123 | status=SENT | severity=low | Packet UDP from 214.223.185.157 on port 123 status=SENT sev=low
+2025-08-08T06:48:19+00:00 | 18.6.45.16 | ICMP(-1) | port=-1 | status=ECHO-REPLY | severity=low | Packet ICMP from 18.6.45.16 on port -1 status=ECHO-REPLY sev=low
+2025-08-22T03:05:15+00:00 | 4.246.159.36 | UDP(500) | port=500 | status=DROPPED | severity=low | Packet UDP from 4.246.159.36 on port 500 status=DROPPED sev=low
+2025-08-27T09:11:38+00:00 | 36.180.142.200 | TCP(443) | port=443 | status=DROPPED | severity=high | Packet TCP from 36.180.142.200 on port 443 status=DROPPED sev=high
+2025-09-14T13:07:34+00:00 | 94.32.57.109 | ICMP(-1) | port=-1 | status=ECHO-REQUEST | severity=low | Packet ICMP from 94.32.57.109 on port -1 status=ECHO-REQUEST sev=low
+2025-09-01T16:55:27+00:00 | 56.3.9.205 | UDP(161) | port=161 | status=SENT | severity=low | Packet UDP from 56.3.9.205 on port 161 status=SENT sev=low
+2025-09-19T21:32:59+00:00 | 82.122.230.25 | UDP(500) | port=500 | status=SENT | severity=low | Packet UDP from 82.122.230.25 on port 500 status=SENT sev=low
+2025-09-04T15:27:10+00:00 | 40.83.66.2 | UDP(4500) | port=4500 | status=ACKED | severity=low | Packet UDP from 40.83.66.2 on port 4500 status=ACKED sev=low noise:og16
+2025-09-04T16:45:13+00:00 | 64.114.150.88 | ICMP(-1) | port=-1 | status=ECHO-REQUEST | severity=low | Packet ICMP from 64.114.150.88 on port -1 status=ECHO-REQUEST sev=low
+2025-09-18T21:22:26+00:00 | 109.113.144.176 | ICMP(-1) | port=-1 | status=ECHO-REQUEST | severity=low | Packet ICMP from 109.113.144.176 on port -1 status=ECHO-REQUEST sev=low
+2025-08-29T09:35:05+00:00 | 148.202.179.187 | TCP(25) | port=25 | status=DROPPED | severity=medium | Packet TCP from 148.202.179.187 on port 25 status=DROPPED sev=medium
+2025-09-30T11:48:59+00:00 | 103.228.96.224 | TCP(3389) | port=3389 | status=ACKED | severity=low | Packet TCP from 103.228.96.224 on port 3389 status=ACKED sev=low
+2025-09-12T04:21:54+00:00 | 179.55.233.195 | ICMP(-1) | port=-1 | status=ECHO-REQUEST | severity=low | Packet ICMP from 179.55.233.195 on port -1 status=ECHO-REQUEST sev=low
+2025-08-15T04:58:05+00:00 | 3.230.228.215 | ICMP(-1) | port=-1 | status=ECHO-REQUEST | severity=low | Packet ICMP from 3.230.228.215 on port -1 status=ECHO-REQUEST sev=low
+2025-08-27T14:00:46+00:00 | 57.217.209.122 | TCP(53) | port=53 | status=RECEIVED | severity=low | Packet TCP from 57.217.209.122 on port 53 status=RECEIVED sev=low noise:yl70
+2025-09-24T23:32:09+00:00 | 218.65.45.93 | UDP(53) | port=53 | status=ACKED | severity=low | Packet UDP from 218.65.45.93 on port 53 status=ACKED sev=low noise:mz28
+2025-08-09T14:19:49+00:00 | 103.226.5.232 | UDP(4500) | port=4500 | status=SENT | severity=high | Packet UDP from 103.226.5.232 on port 4500 status=SENT sev=high
+2025-08-21T15:36:21+00:00 | 39.245.79.33 | TCP(80) | port=80 | status=SENT | severity=low | Packet TCP from 39.245.79.33 on port 80 status=SENT sev=low
+2025-09-26T16:59:32+00:00 | 144.142.53.196 | ICMP(-1) | port=-1 | status=ECHO-REPLY | severity=low | Packet ICMP from 144.142.53.196 on port -1 status=ECHO-REPLY sev=low
+2025-09-01T11:55:54+00:00 | 204.93.43.151 | UDP(500) | port=500 | status=ACKED | severity=low | Packet UDP from 204.93.43.151 on port 500 status=ACKED sev=low noise:jb66
+2025-09-03T16:28:44+00:00 | 146.79.149.48 | UDP(53) | port=53 | status=SENT | severity=low | Packet UDP from 146.79.149.48 on port 53 status=SENT sev=low noise:vn14
+2025-08-01T10:06:45+00:00 | 183.181.122.48 | TCP(1433) | port=1433 | status=DROPPED | severity=low | Packet TCP from 183.181.122.48 on port 1433 status=DROPPED sev=low
+2025-09-07T02:26:32+00:00 | 206.86.156.99 | TCP(25) | port=25 | status=ACKED | severity=high | Packet TCP from 206.86.156.99 on port 25 status=ACKED sev=high
+2025-09-27T20:17:47+00:00 | 76.170.165.72 | ICMP(-1) | port=-1 | status=ECHO-REQUEST | severity=low | Packet ICMP from 76.170.165.72 on port -1 status=ECHO-REQUEST sev=low
+2025-08-13T00:33:12+00:00 | 203.75.98.198 | UDP(161) | port=161 | status=SENT | severity=low | Packet UDP from 203.75.98.198 on port 161 status=SENT sev=low
+2025-09-09T00:48:04+00:00 | 217.238.239.25 | TCP(25) | port=25 | status=SENT | severity=low | Packet TCP from 217.238.239.25 on port 25 status=SENT sev=low
+2025-08-09T01:59:00+00:00 | 27.202.178.158 | ICMP(-1) | port=-1 | status=ECHO-REPLY | severity=low | Packet ICMP from 27.202.178.158 on port -1 status=ECHO-REPLY sev=low noise:ql63
+2025-09-08T11:50:11+00:00 | 222.22.171.215 | TCP(443) | port=443 | status=ACKED | severity=low | Packet TCP from 222.22.171.215 on port 443 status=ACKED sev=low noise:ci10
+2025-08-26T13:07:31+00:00 | 182.220.57.242 | UDP(4500) | port=4500 | status=RECEIVED | severity=low | Packet UDP from 182.220.57.242 on port 4500 status=RECEIVED sev=low
+2025-08-12T16:49:00+00:00 | 135.30.70.116 | ICMP(-1) | port=-1 | status=ECHO-REPLY | severity=low | Packet ICMP from 135.30.70.116 on port -1 status=ECHO-REPLY sev=low noise:ca14
+2025-09-20T23:43:24+00:00 | 205.100.35.225 | ICMP(-1) | port=-1 | status=ECHO-REPLY | severity=low | Packet ICMP from 205.100.35.225 on port -1 status=ECHO-REPLY sev=low
+2025-08-16T15:24:52+00:00 | 186.223.53.173 | UDP(161) | port=161 | status=ACKED | severity=low | Packet UDP from 186.223.53.173 on port 161 status=ACKED sev=low
+2025-08-25T12:15:36+00:00 | 209.3.103.10 | ICMP(-1) | port=-1 | status=ECHO-REQUEST | severity=low | Packet ICMP from 209.3.103.10 on port -1 status=ECHO-REQUEST sev=low
+2025-08-18T05:38:37+00:00 | 207.56.252.98 | ICMP(-1) | port=-1 | status=ECHO-REPLY | severity=medium | Packet ICMP from 207.56.252.98 on port -1 status=ECHO-REPLY sev=medium noise:ue95
+2025-08-05T07:22:32+00:00 | 96.106.28.80 | TCP(3389) | port=3389 | status=DROPPED | severity=low | Packet TCP from 96.106.28.80 on port 3389 status=DROPPED sev=low noise:dt45
+2025-09-29T15:02:50+00:00 | 129.69.64.119 | UDP(161) | port=161 | status=SENT | severity=low | Packet UDP from 129.69.64.119 on port 161 status=SENT sev=low noise:bk44
+2025-09-02T19:46:01+00:00 | 153.138.5.73 | ICMP(-1) | port=-1 | status=ECHO-REPLY | severity=low | Packet ICMP from 153.138.5.73 on port -1 status=ECHO-REPLY sev=low noise:ko04
+2025-08-07T13:05:23+00:00 | 176.164.233.157 | TCP(23) | port=23 | status=ACKED | severity=medium | Packet TCP from 176.164.233.157 on port 23 status=ACKED sev=medium
+2025-08-03T16:30:23+00:00 | 204.243.185.238 | UDP(123) | port=123 | status=SENT | severity=medium | Packet UDP from 204.243.185.238 on port 123 status=SENT sev=medium noise:yk95
+2025-09-17T16:15:39+00:00 | 147.154.180.240 | TCP(80) | port=80 | status=RECEIVED | severity=low | Packet TCP from 147.154.180.240 on port 80 status=RECEIVED sev=low
+2025-09-22T19:46:26+00:00 | 206.114.198.143 | UDP(500) | port=500 | status=SENT | severity=low | Packet UDP from 206.114.198.143 on port 500 status=SENT sev=low noise:vc07
+2025-09-09T23:50:20+00:00 | 123.179.199.237 | UDP(4500) | port=4500 | status=SENT | severity=low | Packet UDP from 123.179.199.237 on port 4500 status=SENT sev=low
+2025-09-28T12:34:26+00:00 | 167.66.233.182 | ICMP(-1) | port=-1 | status=ECHO-REQUEST | severity=low | Packet ICMP from 167.66.233.182 on port -1 status=ECHO-REQUEST sev=low
+2025-09-29T23:18:19+00:00 | 143.60.196.150 | TCP(445) | port=445 | status=RECEIVED | severity=low | Packet TCP from 143.60.196.150 on port 445 status=RECEIVED sev=low
+2025-09-11T06:44:07+00:00 | 208.29.89.105 | UDP(161) | port=161 | status=SENT | severity=high | Packet UDP from 208.29.89.105 on port 161 status=SENT sev=high noise:ea49
+2025-09-21T05:58:33+00:00 | 57.106.145.5 | UDP(161) | port=161 | status=DROPPED | severity=low | Packet UDP from 57.106.145.5 on port 161 status=DROPPED sev=low noise:vb60
+2025-09-15T08:56:23+00:00 | 208.65.92.54 | TCP(53) | port=53 | status=RECEIVED | severity=low | Packet TCP from 208.65.92.54 on port 53 status=RECEIVED sev=low noise:pg44
+2025-08-19T02:42:15+00:00 | 7.239.255.171 | TCP(53) | port=53 | status=RECEIVED | severity=high | Packet TCP from 7.239.255.171 on port 53 status=RECEIVED sev=high anomalous=protocol-port-mismatch
+2025-09-10T19:39:38+00:00 | 216.13.40.198 | TCP(445) | port=445 | status=RECEIVED | severity=low | Packet TCP from 216.13.40.198 on port 445 status=RECEIVED sev=low
+2025-08-25T23:23:35+00:00 | 219.173.48.28 | UDP(4500) | port=4500 | status=RST | severity=low | Packet UDP from 219.173.48.28 on port 4500 status=RST sev=low
+2025-08-21T08:34:57+00:00 | 200.42.146.244 | ICMP(-1) | port=-1 | status=ECHO-REPLY | severity=low | Packet ICMP from 200.42.146.244 on port -1 status=ECHO-REPLY sev=low noise:vz88
+2025-09-03T03:53:47+00:00 | 194.189.53.114 | UDP(500) | port=500 | status=RST | severity=low | Packet UDP from 194.189.53.114 on port 500 status=RST sev=low
+2025-08-02T17:51:14+00:00 | 223.78.192.234 | ICMP(-1) | port=-1 | status=ECHO-REQUEST | severity=low | Packet ICMP from 223.78.192.234 on port -1 status=ECHO-REQUEST sev=low noise:md44
+2025-09-09T01:18:46+00:00 | 97.155.118.107 | UDP(53) | port=53 | status=RECEIVED | severity=low | Packet UDP from 97.155.118.107 on port 53 status=RECEIVED sev=low
+2025-08-19T21:45:00+00:00 | 124.38.161.254 | ICMP(-1) | port=-1 | status=ECHO-REPLY | severity=medium | Packet ICMP from 124.38.161.254 on port -1 status=ECHO-REPLY sev=medium
+2025-08-29T06:32:02+00:00 | 70.185.221.56 | TCP(23) | port=23 | status=SENT | severity=low | Packet TCP from 70.185.221.56 on port 23 status=SENT sev=low noise:pp20
+2025-09-19T04:41:44+00:00 | 86.103.167.153 | UDP(123) | port=123 | status=DROPPED | severity=low | Packet UDP from 86.103.167.153 on port 123 status=DROPPED sev=low
+2025-09-29T06:06:41+00:00 | 205.214.175.61 | TCP(443) | port=443 | status=RECEIVED | severity=low | Packet TCP from 205.214.175.61 on port 443 status=RECEIVED sev=low
+2025-08-30T15:30:19+00:00 | 203.7.203.48 | UDP(161) | port=161 | status=RECEIVED | severity=high | Packet UDP from 203.7.203.48 on port 161 status=RECEIVED sev=high
+2025-09-02T21:21:59+00:00 | 221.113.197.26 | TCP(22) | port=22 | status=RECEIVED | severity=high | Packet TCP from 221.113.197.26 on port 22 status=RECEIVED sev=high noise:pm39
+2025-09-13T01:00:04+00:00 | 207.175.42.232 | ICMP(-1) | port=-1 | status=ECHO-REQUEST | severity=medium | Packet ICMP from 207.175.42.232 on port -1 status=ECHO-REQUEST sev=medium
+2025-08-19T21:52:54+00:00 | 168.250.219.251 | TCP(1433) | port=1433 | status=RECEIVED | severity=low | Packet TCP from 168.250.219.251 on port 1433 status=RECEIVED sev=low noise:yo64
+2025-09-04T15:36:58+00:00 | 195.237.239.92 | TCP(22) | port=22 | status=RECEIVED | severity=high | Packet TCP from 195.237.239.92 on port 22 status=RECEIVED sev=high
+2025-08-31T06:18:52+00:00 | 206.104.190.128 | TCP(22) | port=22 | status=ACKED | severity=high | Packet TCP from 206.104.190.128 on port 22 status=ACKED sev=high
+2025-08-19T16:46:07+00:00 | 130.110.103.161 | ICMP(-1) | port=-1 | status=ECHO-REPLY | severity=medium | Packet ICMP from 130.110.103.161 on port -1 status=ECHO-REPLY sev=medium noise:tk80
+2025-09-11T01:02:08+00:00 | 38.17.1.85 | UDP(53) | port=53 | status=DROPPED | severity=low | Packet UDP from 38.17.1.85 on port 53 status=DROPPED sev=low
+2025-09-05T22:13:25+00:00 | 138.117.34.86 | ICMP(-1) | port=-1 | status=ECHO-REPLY | severity=low | Packet ICMP from 138.117.34.86 on port -1 status=ECHO-REPLY sev=low noise:bc06
+2025-08-28T14:37:25+00:00 | 30.182.187.162 | TCP(3389) | port=3389 | status=DROPPED | severity=low | Packet TCP from 30.182.187.162 on port 3389 status=DROPPED sev=low
+2025-09-24T14:24:39+00:00 | 110.18.129.112 | TCP(53) | port=53 | status=RECEIVED | severity=low | Packet TCP from 110.18.129.112 on port 53 status=RECEIVED sev=low noise:ke22
+2025-09-15T08:06:03+00:00 | 214.65.107.138 | TCP(445) | port=445 | status=RST | severity=low | Packet TCP from 214.65.107.138 on port 445 status=RST sev=low
+2025-08-28T13:36:54+00:00 | 185.235.168.237 | UDP(4500) | port=4500 | status=RECEIVED | severity=low | Packet UDP from 185.235.168.237 on port 4500 status=RECEIVED sev=low noise:az18
+2025-09-26T05:00:12+00:00 | 80.163.249.150 | UDP(123) | port=123 | status=SENT | severity=low | Packet UDP from 80.163.249.150 on port 123 status=SENT sev=low
+2025-08-13T06:29:12+00:00 | 12.56.92.178 | UDP(53) | port=53 | status=RECEIVED | severity=low | Packet UDP from 12.56.92.178 on port 53 status=RECEIVED sev=low noise:sc39
+2025-09-15T10:44:33+00:00 | 154.217.5.27 | ICMP(-1) | port=-1 | status=ECHO-REQUEST | severity=low | Packet ICMP from 154.217.5.27 on port -1 status=ECHO-REQUEST sev=low
+2025-08-22T20:31:11+00:00 | 98.29.129.93 | TCP(23) | port=23 | status=RST | severity=low | Packet TCP from 98.29.129.93 on port 23 status=RST sev=low noise:np57
+2025-08-23T08:23:17+00:00 | 221.33.85.12 | TCP(445) | port=445 | status=RECEIVED | severity=low | Packet TCP from 221.33.85.12 on port 445 status=RECEIVED sev=low
+2025-09-22T15:13:41+00:00 | 196.98.82.187 | TCP(53) | port=53 | status=RECEIVED | severity=low | Packet TCP from 196.98.82.187 on port 53 status=RECEIVED sev=low noise:wm30
+2025-09-24T12:02:49+00:00 | 147.207.95.242 | UDP(500) | port=500 | status=DROPPED | severity=medium | Packet UDP from 147.207.95.242 on port 500 status=DROPPED sev=medium noise:ve65
+2025-09-04T20:18:53+00:00 | 215.144.135.9 | ICMP(-1) | port=-1 | status=ECHO-REQUEST | severity=high | Packet ICMP from 215.144.135.9 on port -1 status=ECHO-REQUEST sev=high
+2025-09-30T04:54:40+00:00 | 148.201.252.225 | UDP(500) | port=500 | status=SENT | severity=low | Packet UDP from 148.201.252.225 on port 500 status=SENT sev=low noise:ey73
+2025-09-07T20:01:34+00:00 | 111.231.169.28 | UDP(53) | port=53 | status=SENT | severity=low | Packet UDP from 111.231.169.28 on port 53 status=SENT sev=low
+2025-08-27T19:10:42+00:00 | 210.165.55.170 | UDP(53) | port=53 | status=RST | severity=low | Packet UDP from 210.165.55.170 on port 53 status=RST sev=low noise:cy63
+2025-08-05T11:43:49+00:00 | 223.135.242.221 | ICMP(-1) | port=-1 | status=ECHO-REPLY | severity=medium | Packet ICMP from 223.135.242.221 on port -1 status=ECHO-REPLY sev=medium
+2025-08-13T06:36:16+00:00 | 161.205.166.53 | ICMP(-1) | port=-1 | status=ECHO-REPLY | severity=low | Packet ICMP from 161.205.166.53 on port -1 status=ECHO-REPLY sev=low
+2025-08-04T17:10:45+00:00 | 174.255.193.216 | UDP(53) | port=53 | status=SENT | severity=low | Packet UDP from 174.255.193.216 on port 53 status=SENT sev=low
+2025-08-10T05:25:16+00:00 | 5.247.29.187 | ICMP(-1) | port=-1 | status=ECHO-REPLY | severity=high | Packet ICMP from 5.247.29.187 on port -1 status=ECHO-REPLY sev=high noise:ns36
+2025-09-03T17:06:33+00:00 | 12.199.113.191 | UDP(53) | port=53 | status=RECEIVED | severity=low | Packet UDP from 12.199.113.191 on port 53 status=RECEIVED sev=low
+2025-08-30T22:27:02+00:00 | 47.140.200.171 | UDP(4500) | port=4500 | status=ACKED | severity=low | Packet UDP from 47.140.200.171 on port 4500 status=ACKED sev=low
+2025-09-25T10:54:55+00:00 | 158.37.63.82 | TCP(3389) | port=3389 | status=SENT | severity=low | Packet TCP from 158.37.63.82 on port 3389 status=SENT sev=low
+2025-08-08T04:23:38+00:00 | 109.52.131.68 | UDP(4500) | port=4500 | status=SENT | severity=low | Packet UDP from 109.52.131.68 on port 4500 status=SENT sev=low
+2025-08-12T22:00:53+00:00 | 185.172.0.23 | TCP(1433) | port=1433 | status=SENT | severity=low | Packet TCP from 185.172.0.23 on port 1433 status=SENT sev=low
+2025-08-24T20:31:46+00:00 | 191.167.37.80 | ICMP(-1) | port=-1 | status=ECHO-REPLY | severity=low | Packet ICMP from 191.167.37.80 on port -1 status=ECHO-REPLY sev=low noise:tj66
+2025-09-11T23:38:54+00:00 | 147.146.253.93 | ICMP(-1) | port=-1 | status=ECHO-REPLY | severity=high | Packet ICMP from 147.146.253.93 on port -1 status=ECHO-REPLY sev=high
+2025-09-25T20:45:11+00:00 | 211.90.232.186 | ICMP(-1) | port=-1 | status=ECHO-REPLY | severity=low | Packet ICMP from 211.90.232.186 on port -1 status=ECHO-REPLY sev=low
+2025-08-11T16:05:09+00:00 | 210.54.55.13 | ICMP(-1) | port=-1 | status=ECHO-REQUEST | severity=low | Packet ICMP from 210.54.55.13 on port -1 status=ECHO-REQUEST sev=low
+2025-08-29T03:11:10+00:00 | 88.217.235.134 | ICMP(-1) | port=-1 | status=ECHO-REPLY | severity=high | Packet ICMP from 88.217.235.134 on port -1 status=ECHO-REPLY sev=high
+2025-09-22T20:05:37+00:00 | 73.226.169.213 | ICMP(-1) | port=-1 | status=ECHO-REPLY | severity=low | Packet ICMP from 73.226.169.213 on port -1 status=ECHO-REPLY sev=low
+2025-09-07T17:27:41+00:00 | 217.55.115.59 | ICMP(-1) | port=-1 | status=ECHO-REQUEST | severity=medium | Packet ICMP from 217.55.115.59 on port -1 status=ECHO-REQUEST sev=medium
+2025-08-30T12:56:02+00:00 | 133.231.172.133 | UDP(4500) | port=4500 | status=RECEIVED | severity=low | Packet UDP from 133.231.172.133 on port 4500 status=RECEIVED sev=low
+2025-08-08T02:32:29+00:00 | 21.165.167.55 | TCP(445) | port=445 | status=ACKED | severity=low | Packet TCP from 21.165.167.55 on port 445 status=ACKED sev=low
+2025-08-21T01:02:03+00:00 | 198.52.26.16 | UDP(500) | port=500 | status=SENT | severity=medium | Packet UDP from 198.52.26.16 on port 500 status=SENT sev=medium
+2025-08-24T09:09:38+00:00 | 65.85.143.2 | ICMP(-1) | port=-1 | status=ECHO-REQUEST | severity=low | Packet ICMP from 65.85.143.2 on port -1 status=ECHO-REQUEST sev=low
+2025-08-30T15:57:05+00:00 | 94.55.238.237 | TCP(53) | port=53 | status=SENT | severity=low | Packet TCP from 94.55.238.237 on port 53 status=SENT sev=low
+2025-08-28T12:26:02+00:00 | 148.250.188.37 | ICMP(-1) | port=-1 | status=ECHO-REQUEST | severity=low | Packet ICMP from 148.250.188.37 on port -1 status=ECHO-REQUEST sev=low noise:hh22
+2025-08-07T14:13:33+00:00 | 203.27.102.153 | ICMP(-1) | port=-1 | status=ECHO-REPLY | severity=high | Packet ICMP from 203.27.102.153 on port -1 status=ECHO-REPLY sev=high noise:ur70
+2025-08-29T11:42:55+00:00 | 132.62.84.143 | ICMP(-1) | port=-1 | status=ECHO-REQUEST | severity=low | Packet ICMP from 132.62.84.143 on port -1 status=ECHO-REQUEST sev=low noise:ff53
+2025-08-03T18:14:23+00:00 | 147.222.189.202 | UDP(4500) | port=4500 | status=DROPPED | severity=low | Packet UDP from 147.222.189.202 on port 4500 status=DROPPED sev=low
+2025-08-07T07:52:21+00:00 | 207.244.13.3 | ICMP(-1) | port=-1 | status=ECHO-REQUEST | severity=high | Packet ICMP from 207.244.13.3 on port -1 status=ECHO-REQUEST sev=high
+2025-09-04T14:20:13+00:00 | 214.29.80.155 | TCP(3389) | port=3389 | status=RECEIVED | severity=medium | Packet TCP from 214.29.80.155 on port 3389 status=RECEIVED sev=medium
+2025-09-26T04:10:41+00:00 | 24.106.155.195 | UDP(500) | port=500 | status=RST | severity=low | Packet UDP from 24.106.155.195 on port 500 status=RST sev=low
+2025-08-06T22:47:54+00:00 | 179.162.205.236 | ICMP(-1) | port=-1 | status=ECHO-REQUEST | severity=low | Packet ICMP from 179.162.205.236 on port -1 status=ECHO-REQUEST sev=low
+2025-09-30T08:25:19+00:00 | 223.87.78.44 | TCP(80) | port=80 | status=RECEIVED | severity=low | Packet TCP from 223.87.78.44 on port 80 status=RECEIVED sev=low noise:pg84
+2025-09-11T09:23:04+00:00 | 42.41.189.114 | TCP(445) | port=445 | status=RECEIVED | severity=low | Packet TCP from 42.41.189.114 on port 445 status=RECEIVED sev=low
+2025-09-10T17:35:54+00:00 | 168.40.179.32 | ICMP(-1) | port=-1 | status=ECHO-REQUEST | severity=medium | Packet ICMP from 168.40.179.32 on port -1 status=ECHO-REQUEST sev=medium noise:on23
+2025-08-14T11:26:26+00:00 | 218.25.5.146 | TCP(445) | port=445 | status=DROPPED | severity=medium | Packet TCP from 218.25.5.146 on port 445 status=DROPPED sev=medium
+2025-08-17T23:22:48+00:00 | 83.92.44.126 | UDP(500) | port=500 | status=DROPPED | severity=low | Packet UDP from 83.92.44.126 on port 500 status=DROPPED sev=low
+2025-08-17T12:21:07+00:00 | 130.42.46.75 | TCP(3389) | port=3389 | status=ACKED | severity=low | Packet TCP from 130.42.46.75 on port 3389 status=ACKED sev=low noise:nk39
+2025-08-04T15:19:08+00:00 | 161.93.242.95 | UDP(500) | port=500 | status=ACKED | severity=low | Packet UDP from 161.93.242.95 on port 500 status=ACKED sev=low
+2025-08-14T15:48:29+00:00 | 215.146.42.87 | ICMP(-1) | port=-1 | status=ECHO-REPLY | severity=low | Packet ICMP from 215.146.42.87 on port -1 status=ECHO-REPLY sev=low noise:mv13
+2025-08-12T05:44:22+00:00 | 110.133.40.90 | TCP(1433) | port=1433 | status=RECEIVED | severity=medium | Packet TCP from 110.133.40.90 on port 1433 status=RECEIVED sev=medium noise:jx10
+2025-09-11T14:05:45+00:00 | 197.2.91.188 | TCP(25) | port=25 | status=ACKED | severity=low | Packet TCP from 197.2.91.188 on port 25 status=ACKED sev=low
+2025-09-02T03:52:08+00:00 | 134.223.192.27 | UDP(500) | port=500 | status=SENT | severity=low | Packet UDP from 134.223.192.27 on port 500 status=SENT sev=low
+2025-09-14T23:47:16+00:00 | 222.245.11.17 | TCP(22) | port=22 | status=DROPPED | severity=low | Packet TCP from 222.245.11.17 on port 22 status=DROPPED sev=low
+2025-09-02T02:15:26+00:00 | 208.142.6.95 | UDP(53) | port=53 | status=ACKED | severity=medium | Packet UDP from 208.142.6.95 on port 53 status=ACKED sev=medium
+2025-09-01T06:39:18+00:00 | 214.101.124.119 | ICMP(-1) | port=-1 | status=ECHO-REPLY | severity=low | Packet ICMP from 214.101.124.119 on port -1 status=ECHO-REPLY sev=low
+2025-09-20T12:29:44+00:00 | 148.89.231.137 | UDP(500) | port=500 | status=DROPPED | severity=low | Packet UDP from 148.89.231.137 on port 500 status=DROPPED sev=low
+2025-08-24T20:17:29+00:00 | 211.94.20.129 | TCP(445) | port=445 | status=RECEIVED | severity=medium | Packet TCP from 211.94.20.129 on port 445 status=RECEIVED sev=medium
+2025-09-08T05:51:49+00:00 | 139.185.25.240 | TCP(3389) | port=3389 | status=RECEIVED | severity=low | Packet TCP from 139.185.25.240 on port 3389 status=RECEIVED sev=low noise:mn33
+2025-09-20T23:52:21+00:00 | 220.228.139.222 | UDP(53) | port=53 | status=SENT | severity=high | Packet UDP from 220.228.139.222 on port 53 status=SENT sev=high
+2025-09-08T20:37:21+00:00 | 14.227.66.156 | TCP(3389) | port=3389 | status=DROPPED | severity=medium | Packet TCP from 14.227.66.156 on port 3389 status=DROPPED sev=medium noise:jj69
+2025-08-28T08:13:09+00:00 | 60.155.50.8 | TCP(3389) | port=3389 | status=SENT | severity=medium | Packet TCP from 60.155.50.8 on port 3389 status=SENT sev=medium
+2025-09-02T19:00:54+00:00 | 189.19.193.27 | UDP(161) | port=161 | status=SENT | severity=high | Packet UDP from 189.19.193.27 on port 161 status=SENT sev=high noise:xl71
+2025-08-11T22:06:59+00:00 | 157.46.152.82 | UDP(53) | port=53 | status=RST | severity=low | Packet UDP from 157.46.152.82 on port 53 status=RST sev=low noise:qc19
+2025-08-23T15:19:55+00:00 | 222.121.196.233 | TCP(80) | port=80 | status=ACKED | severity=low | Packet TCP from 222.121.196.233 on port 80 status=ACKED sev=low
+2025-08-16T17:25:47+00:00 | 193.67.67.100 | TCP(445) | port=445 | status=RECEIVED | severity=high | Packet TCP from 193.67.67.100 on port 445 status=RECEIVED sev=high
+2025-08-11T08:53:33+00:00 | 157.65.139.210 | UDP(123) | port=123 | status=RECEIVED | severity=low | Packet UDP from 157.65.139.210 on port 123 status=RECEIVED sev=low noise:hq75
+2025-09-22T07:49:36+00:00 | 180.249.185.183 | TCP(1433) | port=1433 | status=DROPPED | severity=low | Packet TCP from 180.249.185.183 on port 1433 status=DROPPED sev=low noise:di11
+2025-09-17T09:26:51+00:00 | 112.18.91.94 | UDP(500) | port=500 | status=SENT | severity=low | Packet UDP from 112.18.91.94 on port 500 status=SENT sev=low
+2025-08-09T03:18:39+00:00 | 42.35.84.129 | ICMP(-1) | port=-1 | status=ECHO-REQUEST | severity=low | Packet ICMP from 42.35.84.129 on port -1 status=ECHO-REQUEST sev=low
+2025-08-10T16:13:45+00:00 | 204.32.208.197 | ICMP(-1) | port=-1 | status=ECHO-REPLY | severity=low | Packet ICMP from 204.32.208.197 on port -1 status=ECHO-REPLY sev=low
+2025-08-03T16:09:43+00:00 | 136.83.90.99 | UDP(123) | port=123 | status=RECEIVED | severity=low | Packet UDP from 136.83.90.99 on port 123 status=RECEIVED sev=low noise:fy75
+2025-08-09T20:53:27+00:00 | 207.1.103.127 | UDP(123) | port=123 | status=ACKED | severity=low | Packet UDP from 207.1.103.127 on port 123 status=ACKED sev=low
+2025-08-24T13:58:16+00:00 | 23.154.94.78 | TCP(1433) | port=1433 | status=RECEIVED | severity=low | Packet TCP from 23.154.94.78 on port 1433 status=RECEIVED sev=low
+2025-08-10T09:38:15+00:00 | 222.139.228.132 | TCP(1433) | port=1433 | status=SENT | severity=low | Packet TCP from 222.139.228.132 on port 1433 status=SENT sev=low
+2025-08-20T04:09:22+00:00 | 137.144.17.119 | ICMP(-1) | port=-1 | status=ECHO-REPLY | severity=low | Packet ICMP from 137.144.17.119 on port -1 status=ECHO-REPLY sev=low
+2025-08-13T11:51:15+00:00 | 199.116.112.17 | TCP(3389) | port=3389 | status=ACKED | severity=medium | Packet TCP from 199.116.112.17 on port 3389 status=ACKED sev=medium noise:vm90
+2025-09-03T03:59:08+00:00 | 194.232.122.236 | ICMP(-1) | port=-1 | status=ECHO-REQUEST | severity=medium | Packet ICMP from 194.232.122.236 on port -1 status=ECHO-REQUEST sev=medium
+2025-08-30T23:59:22+00:00 | 194.20.195.231 | UDP(161) | port=161 | status=ACKED | severity=low | Packet UDP from 194.20.195.231 on port 161 status=ACKED sev=low
+2025-08-20T23:46:32+00:00 | 181.58.14.241 | ICMP(-1) | port=-1 | status=ECHO-REPLY | severity=low | Packet ICMP from 181.58.14.241 on port -1 status=ECHO-REPLY sev=low
+2025-08-25T22:35:17+00:00 | 179.27.35.229 | ICMP(-1) | port=-1 | status=ECHO-REPLY | severity=low | Packet ICMP from 179.27.35.229 on port -1 status=ECHO-REPLY sev=low
+2025-08-07T00:44:11+00:00 | 140.203.239.59 | UDP(4500) | port=4500 | status=ACKED | severity=low | Packet UDP from 140.203.239.59 on port 4500 status=ACKED sev=low
+2025-08-08T13:45:27+00:00 | 1.21.187.16 | UDP(123) | port=123 | status=RECEIVED | severity=medium | Packet UDP from 1.21.187.16 on port 123 status=RECEIVED sev=medium
+2025-09-22T00:21:02+00:00 | 72.64.6.106 | TCP(53) | port=53 | status=RECEIVED | severity=low | Packet TCP from 72.64.6.106 on port 53 status=RECEIVED sev=low anomalous=protocol-port-mismatch
+2025-08-28T08:26:35+00:00 | 221.118.144.90 | ICMP(-1) | port=-1 | status=ECHO-REPLY | severity=low | Packet ICMP from 221.118.144.90 on port -1 status=ECHO-REPLY sev=low noise:ro31
+2025-08-06T16:14:43+00:00 | 169.54.138.250 | UDP(123) | port=123 | status=ACKED | severity=low | Packet UDP from 169.54.138.250 on port 123 status=ACKED sev=low
+2025-08-07T00:20:18+00:00 | 13.78.104.247 | ICMP(-1) | port=-1 | status=ECHO-REPLY | severity=low | Packet ICMP from 13.78.104.247 on port -1 status=ECHO-REPLY sev=low
+2025-08-14T12:55:43+00:00 | 195.206.127.221 | UDP(53) | port=53 | status=RECEIVED | severity=low | Packet UDP from 195.206.127.221 on port 53 status=RECEIVED sev=low noise:oz90
+2025-08-30T00:08:41+00:00 | 223.164.141.61 | UDP(4500) | port=4500 | status=RECEIVED | severity=low | Packet UDP from 223.164.141.61 on port 4500 status=RECEIVED sev=low noise:ea51
+2025-09-25T11:24:46+00:00 | 209.158.73.235 | ICMP(-1) | port=-1 | status=ECHO-REQUEST | severity=medium | Packet ICMP from 209.158.73.235 on port -1 status=ECHO-REQUEST sev=medium
+2025-08-02T05:53:41+00:00 | 149.173.242.155 | TCP(1433) | port=1433 | status=RECEIVED | severity=low | Packet TCP from 149.173.242.155 on port 1433 status=RECEIVED sev=low
+2025-09-16T23:19:13+00:00 | 210.38.29.7 | ICMP(-1) | port=-1 | status=ECHO-REQUEST | severity=high | Packet ICMP from 210.38.29.7 on port -1 status=ECHO-REQUEST sev=high noise:lk00
+2025-09-09T12:14:24+00:00 | 122.100.42.164 | TCP(445) | port=445 | status=SENT | severity=low | Packet TCP from 122.100.42.164 on port 445 status=SENT sev=low
+2025-08-22T06:36:33+00:00 | 117.8.241.143 | ICMP(-1) | port=-1 | status=ECHO-REPLY | severity=medium | Packet ICMP from 117.8.241.143 on port -1 status=ECHO-REPLY sev=medium
+2025-09-08T18:31:04+00:00 | 38.0.27.100 | UDP(123) | port=123 | status=RECEIVED | severity=low | Packet UDP from 38.0.27.100 on port 123 status=RECEIVED sev=low
+2025-09-27T01:57:45+00:00 | 206.160.142.24 | TCP(25) | port=25 | status=DROPPED | severity=medium | Packet TCP from 206.160.142.24 on port 25 status=DROPPED sev=medium
+2025-08-18T19:36:00+00:00 | 178.1.20.137 | ICMP(-1) | port=-1 | status=ECHO-REPLY | severity=low | Packet ICMP from 178.1.20.137 on port -1 status=ECHO-REPLY sev=low
+2025-09-27T14:24:50+00:00 | 130.211.136.96 | UDP(500) | port=500 | status=SENT | severity=low | Packet UDP from 130.211.136.96 on port 500 status=SENT sev=low noise:sm57
+2025-08-25T23:43:46+00:00 | 151.216.236.184 | UDP(4500) | port=4500 | status=SENT | severity=low | Packet UDP from 151.216.236.184 on port 4500 status=SENT sev=low
+2025-08-12T02:19:26+00:00 | 219.4.44.166 | ICMP(-1) | port=-1 | status=ECHO-REPLY | severity=low | Packet ICMP from 219.4.44.166 on port -1 status=ECHO-REPLY sev=low noise:ds40
+2025-08-11T00:00:27+00:00 | 56.48.21.237 | ICMP(-1) | port=-1 | status=ECHO-REQUEST | severity=low | Packet ICMP from 56.48.21.237 on port -1 status=ECHO-REQUEST sev=low
+2025-08-19T05:32:54+00:00 | 151.228.153.202 | ICMP(-1) | port=-1 | status=ECHO-REPLY | severity=low | Packet ICMP from 151.228.153.202 on port -1 status=ECHO-REPLY sev=low noise:qg42
+2025-08-28T08:52:44+00:00 | 177.255.235.20 | ICMP(-1) | port=-1 | status=ECHO-REQUEST | severity=low | Packet ICMP from 177.255.235.20 on port -1 status=ECHO-REQUEST sev=low
+2025-08-05T00:57:06+00:00 | 199.13.165.7 | ICMP(-1) | port=-1 | status=ECHO-REQUEST | severity=medium | Packet ICMP from 199.13.165.7 on port -1 status=ECHO-REQUEST sev=medium
+2025-09-11T11:49:44+00:00 | 219.20.56.101 | UDP(4500) | port=4500 | status=RECEIVED | severity=low | Packet UDP from 219.20.56.101 on port 4500 status=RECEIVED sev=low
+2025-09-25T00:54:24+00:00 | 205.121.242.98 | UDP(4500) | port=4500 | status=DROPPED | severity=low | Packet UDP from 205.121.242.98 on port 4500 status=DROPPED sev=low
+2025-08-01T17:54:26+00:00 | 179.135.238.105 | ICMP(-1) | port=-1 | status=ECHO-REQUEST | severity=low | Packet ICMP from 179.135.238.105 on port -1 status=ECHO-REQUEST sev=low
+2025-09-07T18:45:36+00:00 | 200.87.31.192 | TCP(80) | port=80 | status=SENT | severity=low | Packet TCP from 200.87.31.192 on port 80 status=SENT sev=low
+2025-09-30T18:49:03+00:00 | 136.166.120.115 | UDP(4500) | port=4500 | status=RECEIVED | severity=low | Packet UDP from 136.166.120.115 on port 4500 status=RECEIVED sev=low
+2025-09-28T02:45:38+00:00 | 64.7.103.138 | UDP(53) | port=53 | status=RECEIVED | severity=low | Packet UDP from 64.7.103.138 on port 53 status=RECEIVED sev=low noise:hc76
+2025-09-27T01:42:26+00:00 | 202.191.85.180 | UDP(53) | port=53 | status=SENT | severity=medium | Packet UDP from 202.191.85.180 on port 53 status=SENT sev=medium
+2025-09-21T10:52:33+00:00 | 193.87.250.78 | TCP(23) | port=23 | status=RECEIVED | severity=medium | Packet TCP from 193.87.250.78 on port 23 status=RECEIVED sev=medium
+2025-09-09T13:22:58+00:00 | 176.252.82.35 | UDP(500) | port=500 | status=RECEIVED | severity=low | Packet UDP from 176.252.82.35 on port 500 status=RECEIVED sev=low
+2025-09-11T00:03:07+00:00 | 56.228.206.64 | UDP(4500) | port=4500 | status=ACKED | severity=low | Packet UDP from 56.228.206.64 on port 4500 status=ACKED sev=low
+2025-09-14T10:09:01+00:00 | 216.0.184.0 | TCP(53) | port=53 | status=DROPPED | severity=low | Packet TCP from 216.0.184.0 on port 53 status=DROPPED sev=low anomalous=protocol-port-mismatch
+2025-09-08T14:00:46+00:00 | 144.28.12.203 | UDP(53) | port=53 | status=DROPPED | severity=low | Packet UDP from 144.28.12.203 on port 53 status=DROPPED sev=low
+2025-09-12T01:34:17+00:00 | 194.252.4.151 | TCP(22) | port=22 | status=SENT | severity=low | Packet TCP from 194.252.4.151 on port 22 status=SENT sev=low
+2025-08-11T05:45:22+00:00 | 221.243.248.21 | ICMP(-1) | port=-1 | status=ECHO-REQUEST | severity=low | Packet ICMP from 221.243.248.21 on port -1 status=ECHO-REQUEST sev=low
+2025-09-03T21:09:13+00:00 | 201.90.35.242 | ICMP(-1) | port=-1 | status=ECHO-REQUEST | severity=low | Packet ICMP from 201.90.35.242 on port -1 status=ECHO-REQUEST sev=low
+2025-09-29T02:18:45+00:00 | 202.107.33.84 | TCP(3389) | port=3389 | status=ACKED | severity=low | Packet TCP from 202.107.33.84 on port 3389 status=ACKED sev=low
+2025-09-07T23:32:24+00:00 | 42.124.60.217 | ICMP(-1) | port=-1 | status=ECHO-REQUEST | severity=medium | Packet ICMP from 42.124.60.217 on port -1 status=ECHO-REQUEST sev=medium
+2025-09-22T11:48:12+00:00 | 154.249.245.133 | TCP(25) | port=25 | status=DROPPED | severity=medium | Packet TCP from 154.249.245.133 on port 25 status=DROPPED sev=medium
+2025-08-10T00:09:29+00:00 | 133.149.188.208 | TCP(53) | port=53 | status=RECEIVED | severity=low | Packet TCP from 133.149.188.208 on port 53 status=RECEIVED sev=low anomalous=protocol-port-mismatch
+2025-09-10T22:58:06+00:00 | 101.6.47.21 | TCP(445) | port=445 | status=DROPPED | severity=low | Packet TCP from 101.6.47.21 on port 445 status=DROPPED sev=low
+2025-09-13T11:26:01+00:00 | 209.101.246.243 | UDP(4500) | port=4500 | status=RST | severity=low | Packet UDP from 209.101.246.243 on port 4500 status=RST sev=low noise:fg67
+2025-08-13T20:05:43+00:00 | 104.142.84.126 | ICMP(-1) | port=-1 | status=ECHO-REQUEST | severity=medium | Packet ICMP from 104.142.84.126 on port -1 status=ECHO-REQUEST sev=medium
+2025-09-24T21:26:50+00:00 | 205.190.157.170 | TCP(25) | port=25 | status=DROPPED | severity=medium | Packet TCP from 205.190.157.170 on port 25 status=DROPPED sev=medium
+2025-09-23T12:40:25+00:00 | 161.177.40.66 | ICMP(-1) | port=-1 | status=ECHO-REPLY | severity=low | Packet ICMP from 161.177.40.66 on port -1 status=ECHO-REPLY sev=low noise:dh16
+2025-08-10T03:14:09+00:00 | 71.91.149.199 | TCP(3389) | port=3389 | status=DROPPED | severity=low | Packet TCP from 71.91.149.199 on port 3389 status=DROPPED sev=low
+2025-08-01T10:15:36+00:00 | 176.18.138.98 | UDP(53) | port=53 | status=RECEIVED | severity=low | Packet UDP from 176.18.138.98 on port 53 status=RECEIVED sev=low
+2025-09-30T17:05:35+00:00 | 209.53.190.42 | UDP(4500) | port=4500 | status=SENT | severity=low | Packet UDP from 209.53.190.42 on port 4500 status=SENT sev=low
+2025-09-14T14:28:32+00:00 | 22.86.193.224 | TCP(80) | port=80 | status=DROPPED | severity=medium | Packet TCP from 22.86.193.224 on port 80 status=DROPPED sev=medium
+2025-09-16T17:53:38+00:00 | 103.155.111.210 | ICMP(-1) | port=-1 | status=ECHO-REQUEST | severity=medium | Packet ICMP from 103.155.111.210 on port -1 status=ECHO-REQUEST sev=medium
+2025-09-14T09:57:51+00:00 | 209.213.48.206 | UDP(53) | port=53 | status=DROPPED | severity=medium | Packet UDP from 209.213.48.206 on port 53 status=DROPPED sev=medium noise:yy26
+2025-09-09T00:41:16+00:00 | 223.170.184.22 | UDP(161) | port=161 | status=RST | severity=low | Packet UDP from 223.170.184.22 on port 161 status=RST sev=low
+2025-09-21T05:52:28+00:00 | 204.225.159.195 | TCP(80) | port=80 | status=RECEIVED | severity=high | Packet TCP from 204.225.159.195 on port 80 status=RECEIVED sev=high
+2025-08-12T19:41:43+00:00 | 41.220.22.250 | UDP(4500) | port=4500 | status=DROPPED | severity=low | Packet UDP from 41.220.22.250 on port 4500 status=DROPPED sev=low
+2025-09-15T02:14:44+00:00 | 209.49.8.82 | ICMP(-1) | port=-1 | status=ECHO-REQUEST | severity=low | Packet ICMP from 209.49.8.82 on port -1 status=ECHO-REQUEST sev=low noise:fi57
+2025-09-10T10:00:40+00:00 | 216.205.97.171 | ICMP(-1) | port=-1 | status=ECHO-REQUEST | severity=low | Packet ICMP from 216.205.97.171 on port -1 status=ECHO-REQUEST sev=low
+2025-09-09T01:46:22+00:00 | 136.86.107.100 | TCP(445) | port=445 | status=RST | severity=low | Packet TCP from 136.86.107.100 on port 445 status=RST sev=low
+2025-08-06T14:01:50+00:00 | 223.115.118.73 | UDP(53) | port=53 | status=RECEIVED | severity=medium | Packet UDP from 223.115.118.73 on port 53 status=RECEIVED sev=medium
+2025-09-18T13:46:26+00:00 | 200.164.243.60 | TCP(1433) | port=1433 | status=SENT | severity=medium | Packet TCP from 200.164.243.60 on port 1433 status=SENT sev=medium
+2025-09-30T04:07:05+00:00 | 217.192.56.84 | UDP(123) | port=123 | status=RECEIVED | severity=low | Packet UDP from 217.192.56.84 on port 123 status=RECEIVED sev=low
+2025-09-27T20:05:33+00:00 | 203.5.228.212 | TCP(445) | port=445 | status=DROPPED | severity=medium | Packet TCP from 203.5.228.212 on port 445 status=DROPPED sev=medium noise:ph29
+2025-08-26T05:28:34+00:00 | 193.48.55.150 | UDP(161) | port=161 | status=RST | severity=low | Packet UDP from 193.48.55.150 on port 161 status=RST sev=low
+2025-08-28T00:08:24+00:00 | 163.184.202.186 | TCP(80) | port=80 | status=SENT | severity=medium | Packet TCP from 163.184.202.186 on port 80 status=SENT sev=medium
+2025-09-02T09:20:54+00:00 | 210.187.205.69 | UDP(53) | port=53 | status=DROPPED | severity=low | Packet UDP from 210.187.205.69 on port 53 status=DROPPED sev=low
+2025-09-12T00:19:19+00:00 | 173.233.149.231 | TCP(3389) | port=3389 | status=SENT | severity=low | Packet TCP from 173.233.149.231 on port 3389 status=SENT sev=low
+2025-09-06T03:57:48+00:00 | 16.45.213.165 | UDP(161) | port=161 | status=ACKED | severity=medium | Packet UDP from 16.45.213.165 on port 161 status=ACKED sev=medium
+2025-08-27T22:38:25+00:00 | 212.53.63.213 | ICMP(-1) | port=-1 | status=ECHO-REPLY | severity=high | Packet ICMP from 212.53.63.213 on port -1 status=ECHO-REPLY sev=high noise:nk62
+2025-08-12T00:38:40+00:00 | 120.126.13.25 | UDP(500) | port=500 | status=ACKED | severity=low | Packet UDP from 120.126.13.25 on port 500 status=ACKED sev=low noise:cz76
+2025-08-04T16:48:57+00:00 | 110.100.56.85 | ICMP(-1) | port=-1 | status=ECHO-REQUEST | severity=low | Packet ICMP from 110.100.56.85 on port -1 status=ECHO-REQUEST sev=low
+2025-09-23T19:53:13+00:00 | 98.21.207.62 | ICMP(-1) | port=-1 | status=ECHO-REPLY | severity=low | Packet ICMP from 98.21.207.62 on port -1 status=ECHO-REPLY sev=low noise:xa50
+2025-08-17T09:34:01+00:00 | 186.79.17.218 | ICMP(-1) | port=-1 | status=ECHO-REQUEST | severity=high | Packet ICMP from 186.79.17.218 on port -1 status=ECHO-REQUEST sev=high noise:xg99
+2025-08-10T10:25:02+00:00 | 175.145.43.53 | UDP(123) | port=123 | status=DROPPED | severity=low | Packet UDP from 175.145.43.53 on port 123 status=DROPPED sev=low
+2025-09-28T10:00:51+00:00 | 196.41.80.162 | TCP(3389) | port=3389 | status=DROPPED | severity=low | Packet TCP from 196.41.80.162 on port 3389 status=DROPPED sev=low
+2025-09-20T03:02:26+00:00 | 198.103.173.215 | UDP(123) | port=123 | status=RST | severity=low | Packet UDP from 198.103.173.215 on port 123 status=RST sev=low noise:jf88
+2025-09-04T20:33:19+00:00 | 32.52.212.127 | ICMP(-1) | port=-1 | status=ECHO-REQUEST | severity=medium | Packet ICMP from 32.52.212.127 on port -1 status=ECHO-REQUEST sev=medium
+2025-09-04T02:03:38+00:00 | 206.70.175.24 | TCP(23) | port=23 | status=RECEIVED | severity=low | Packet TCP from 206.70.175.24 on port 23 status=RECEIVED sev=low
+2025-09-16T13:47:46+00:00 | 45.100.113.83 | ICMP(-1) | port=-1 | status=ECHO-REPLY | severity=low | Packet ICMP from 45.100.113.83 on port -1 status=ECHO-REPLY sev=low noise:xo00
+2025-08-02T14:16:35+00:00 | 64.204.249.98 | UDP(161) | port=161 | status=DROPPED | severity=low | Packet UDP from 64.204.249.98 on port 161 status=DROPPED sev=low noise:mz80
+2025-08-18T03:03:23+00:00 | 100.245.115.224 | TCP(445) | port=445 | status=RECEIVED | severity=medium | Packet TCP from 100.245.115.224 on port 445 status=RECEIVED sev=medium
+2025-09-04T13:28:14+00:00 | 145.118.225.233 | TCP(1433) | port=1433 | status=DROPPED | severity=low | Packet TCP from 145.118.225.233 on port 1433 status=DROPPED sev=low noise:pt02
+2025-09-20T11:47:09+00:00 | 161.194.64.219 | TCP(1433) | port=1433 | status=RECEIVED | severity=low | Packet TCP from 161.194.64.219 on port 1433 status=RECEIVED sev=low
+2025-09-03T02:49:21+00:00 | 214.168.181.188 | UDP(4500) | port=4500 | status=ACKED | severity=low | Packet UDP from 214.168.181.188 on port 4500 status=ACKED sev=low
+2025-09-11T18:57:02+00:00 | 29.163.130.130 | ICMP(-1) | port=-1 | status=ECHO-REPLY | severity=low | Packet ICMP from 29.163.130.130 on port -1 status=ECHO-REPLY sev=low
+2025-09-27T21:54:37+00:00 | 151.89.142.71 | UDP(4500) | port=4500 | status=SENT | severity=low | Packet UDP from 151.89.142.71 on port 4500 status=SENT sev=low
+2025-09-17T06:16:26+00:00 | 189.22.133.124 | UDP(161) | port=161 | status=RST | severity=low | Packet UDP from 189.22.133.124 on port 161 status=RST sev=low
+2025-09-15T20:40:14+00:00 | 159.150.223.90 | UDP(161) | port=161 | status=ACKED | severity=high | Packet UDP from 159.150.223.90 on port 161 status=ACKED sev=high
+2025-09-28T10:21:37+00:00 | 218.17.138.180 | UDP(53) | port=53 | status=ACKED | severity=low | Packet UDP from 218.17.138.180 on port 53 status=ACKED sev=low
+2025-08-19T11:29:26+00:00 | 172.111.108.98 | ICMP(-1) | port=-1 | status=ECHO-REPLY | severity=low | Packet ICMP from 172.111.108.98 on port -1 status=ECHO-REPLY sev=low
+2025-09-24T15:30:37+00:00 | 161.36.198.171 | TCP(23) | port=23 | status=SENT | severity=low | Packet TCP from 161.36.198.171 on port 23 status=SENT sev=low
+2025-09-18T17:01:57+00:00 | 9.224.201.190 | TCP(22) | port=22 | status=RECEIVED | severity=low | Packet TCP from 9.224.201.190 on port 22 status=RECEIVED sev=low
+2025-08-25T16:31:16+00:00 | 152.184.196.101 | TCP(443) | port=443 | status=SENT | severity=medium | Packet TCP from 152.184.196.101 on port 443 status=SENT sev=medium
+2025-09-25T22:12:35+00:00 | 94.200.219.202 | UDP(500) | port=500 | status=RST | severity=low | Packet UDP from 94.200.219.202 on port 500 status=RST sev=low
+2025-09-22T07:53:20+00:00 | 97.100.169.184 | ICMP(-1) | port=-1 | status=ECHO-REPLY | severity=high | Packet ICMP from 97.100.169.184 on port -1 status=ECHO-REPLY sev=high
+2025-08-26T22:29:05+00:00 | 48.152.171.29 | UDP(4500) | port=4500 | status=RECEIVED | severity=low | Packet UDP from 48.152.171.29 on port 4500 status=RECEIVED sev=low
+2025-08-11T09:19:54+00:00 | 216.168.160.30 | UDP(123) | port=123 | status=RECEIVED | severity=low | Packet UDP from 216.168.160.30 on port 123 status=RECEIVED sev=low
+2025-08-08T11:14:32+00:00 | 57.202.106.144 | ICMP(-1) | port=-1 | status=ECHO-REPLY | severity=low | Packet ICMP from 57.202.106.144 on port -1 status=ECHO-REPLY sev=low noise:pi55
+2025-08-20T10:08:41+00:00 | 27.91.124.197 | ICMP(-1) | port=-1 | status=ECHO-REQUEST | severity=low | Packet ICMP from 27.91.124.197 on port -1 status=ECHO-REQUEST sev=low noise:dh93

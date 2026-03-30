@@ -1,0 +1,2 @@
+"""SmartLog Generator backend package."""
+

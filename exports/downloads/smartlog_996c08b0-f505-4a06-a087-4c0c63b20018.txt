@@ -1,0 +1,1000 @@
+2025-12-12T09:12:32+00:00 | 143.51.117.188 | ProcessExited | port=443 | status=OK | severity=medium | [web-49.jennings.net] ProcessExited status=OK src=143.51.117.188 sev=medium
+2025-12-30T08:53:57+00:00 | 211.55.24.224 | LoginFailed | port=443 | status=WARN | severity=low | [db-84.davis.biz] LoginFailed status=WARN src=211.55.24.224 sev=low
+2025-12-20T10:32:07+00:00 | 201.154.57.158 | ServiceRestarted | port=443 | status=OK | severity=high | [lt-86.obrien.com] ServiceRestarted status=OK src=201.154.57.158 sev=high
+2026-01-11T04:50:12+00:00 | 150.42.171.127 | ProcessExited | port=443 | status=OK | severity=low | [web-94.harris.org] ProcessExited status=OK src=150.42.171.127 sev=low noise:jf34
+2026-02-26T15:38:32+00:00 | 189.191.24.198 | LoginSuccess | port=0 | status=WARN | severity=low | [lt-26.patel.com] LoginSuccess status=WARN src=189.191.24.198 sev=low
+2025-12-22T17:13:53+00:00 | 74.117.119.115 | ServiceRestarted | port=22 | status=OK | severity=high | [lt-30.moore.com] ServiceRestarted status=OK src=74.117.119.115 sev=high action=auto-remediation
+2026-02-10T05:13:49+00:00 | 192.35.74.148 | DiskUsageHigh | port=443 | status=ERROR | severity=high | [lt-15.gonzales.com] DiskUsageHigh status=ERROR src=192.35.74.148 sev=high
+2025-12-27T09:57:37+00:00 | 181.35.195.18 | MemoryPressure | port=443 | status=WARN | severity=medium | [web-15.white.com] MemoryPressure status=WARN src=181.35.195.18 sev=medium
+2026-01-24T12:09:01+00:00 | 222.248.184.220 | CPUUsageHigh | port=443 | status=ERROR | severity=high | [web-99.ramirez.com] CPUUsageHigh status=ERROR src=222.248.184.220 sev=high
+2026-02-20T12:42:21+00:00 | 200.169.119.255 | LoginSuccess | port=443 | status=OK | severity=medium | [db-37.dunlap.biz] LoginSuccess status=OK src=200.169.119.255 sev=medium
+2026-03-09T21:28:25+00:00 | 162.197.66.47 | ProcessExited | port=80 | status=OK | severity=low | [web-15.white.com] ProcessExited status=OK src=162.197.66.47 sev=low
+2026-01-29T11:24:49+00:00 | 211.105.238.218 | ServiceRestarted | port=0 | status=OK | severity=low | [laptop-32.beard.com] ServiceRestarted status=OK src=211.105.238.218 sev=low
+2026-02-21T07:28:06+00:00 | 212.41.221.204 | ServiceRestarted | port=80 | status=OK | severity=high | [web-99.ramirez.com] ServiceRestarted status=OK src=212.41.221.204 sev=high
+2026-02-06T21:09:17+00:00 | 199.65.7.138 | MemoryPressure | port=443 | status=ERROR | severity=high | [web-56.perez.com] MemoryPressure status=ERROR src=199.65.7.138 sev=high
+2026-01-11T16:34:47+00:00 | 184.112.179.237 | MemoryPressure | port=443 | status=WARN | severity=medium | [desktop-15.myers.com] MemoryPressure status=WARN src=184.112.179.237 sev=medium noise:qc09
+2026-03-21T14:04:28+00:00 | 134.37.23.138 | ProcessExited | port=443 | status=WARN | severity=high | [srv-60.robinson-keller.com] ProcessExited status=WARN src=134.37.23.138 sev=high action=auto-remediation
+2025-12-01T22:24:07+00:00 | 94.162.250.235 | ProcessStarted | port=22 | status=OK | severity=medium | [lt-26.patel.com] ProcessStarted status=OK src=94.162.250.235 sev=medium noise:ai65 action=auto-remediation
+2026-02-03T12:57:26+00:00 | 156.16.155.174 | LoginSuccess | port=443 | status=OK | severity=medium | [lt-93.williams-figueroa.biz] LoginSuccess status=OK src=156.16.155.174 sev=medium noise:io02
+2025-12-09T12:43:41+00:00 | 87.10.205.115 | LoginSuccess | port=443 | status=WARN | severity=low | [db-08.ramirez.com] LoginSuccess status=WARN src=87.10.205.115 sev=low
+2025-12-26T01:58:43+00:00 | 214.142.254.31 | CPUUsageHigh | port=0 | status=WARN | severity=medium | [web-55.moore.info] CPUUsageHigh status=WARN src=214.142.254.31 sev=medium noise:aq41
+2026-01-18T01:38:03+00:00 | 180.254.89.148 | ProcessStarted | port=22 | status=OK | severity=medium | [db-37.sherman.info] ProcessStarted status=OK src=180.254.89.148 sev=medium
+2026-01-13T08:13:43+00:00 | 61.157.228.240 | LoginFailed | port=0 | status=WARN | severity=low | [laptop-93.nicholson.com] LoginFailed status=WARN src=61.157.228.240 sev=low noise:gz42
+2025-12-09T10:51:34+00:00 | 193.143.247.231 | ServiceRestarted | port=443 | status=OK | severity=low | [desktop-83.mcdowell-leach.com] ServiceRestarted status=OK src=193.143.247.231 sev=low noise:kq15
+2026-03-06T12:23:54+00:00 | 74.44.194.64 | LoginFailed | port=443 | status=WARN | severity=medium | [desktop-83.mcdowell-leach.com] LoginFailed status=WARN src=74.44.194.64 sev=medium
+2025-12-31T17:22:47+00:00 | 159.202.208.114 | LoginFailed | port=0 | status=WARN | severity=medium | [email-45.jenkins-flynn.biz] LoginFailed status=WARN src=159.202.208.114 sev=medium
+2026-03-17T22:59:27+00:00 | 221.151.90.190 | CPUUsageHigh | port=80 | status=WARN | severity=medium | [lt-09.scott-lawson.org] CPUUsageHigh status=WARN src=221.151.90.190 sev=medium
+2026-01-12T15:20:58+00:00 | 193.152.22.189 | CPUUsageHigh | port=22 | status=ERROR | severity=high | [srv-86.pratt.com] CPUUsageHigh status=ERROR src=193.152.22.189 sev=high action=auto-remediation
+2026-01-24T17:34:08+00:00 | 221.243.97.120 | CPUUsageHigh | port=22 | status=WARN | severity=low | [db-27.page.biz] CPUUsageHigh status=WARN src=221.243.97.120 sev=low noise:ft75
+2026-03-10T14:05:02+00:00 | 122.34.63.133 | MemoryPressure | port=22 | status=WARN | severity=medium | [laptop-67.dunlap.info] MemoryPressure status=WARN src=122.34.63.133 sev=medium
+2026-01-26T04:33:15+00:00 | 85.76.162.45 | ProcessExited | port=22 | status=OK | severity=low | [desktop-15.myers.com] ProcessExited status=OK src=85.76.162.45 sev=low
+2026-02-24T03:19:15+00:00 | 137.99.160.166 | MemoryPressure | port=22 | status=WARN | severity=medium | [web-94.harris.org] MemoryPressure status=WARN src=137.99.160.166 sev=medium
+2026-01-31T20:56:01+00:00 | 167.92.246.68 | ProcessExited | port=443 | status=OK | severity=medium | [desktop-08.powell.com] ProcessExited status=OK src=167.92.246.68 sev=medium
+2025-12-10T19:09:40+00:00 | 70.99.56.55 | ProcessExited | port=0 | status=OK | severity=medium | [web-41.patel.com] ProcessExited status=OK src=70.99.56.55 sev=medium action=auto-remediation
+2026-02-24T06:39:03+00:00 | 138.162.221.98 | MemoryPressure | port=443 | status=ERROR | severity=medium | [laptop-93.nicholson.com] MemoryPressure status=ERROR src=138.162.221.98 sev=medium action=auto-remediation
+2026-03-06T10:46:00+00:00 | 16.69.216.93 | LoginSuccess | port=80 | status=OK | severity=medium | [web-55.moore.info] LoginSuccess status=OK src=16.69.216.93 sev=medium action=auto-remediation
+2025-12-03T12:34:07+00:00 | 153.3.17.186 | ServiceRestarted | port=22 | status=OK | severity=medium | [web-97.barber-johnson.net] ServiceRestarted status=OK src=153.3.17.186 sev=medium
+2026-03-03T04:20:52+00:00 | 194.76.235.163 | CPUUsageHigh | port=0 | status=WARN | severity=medium | [lt-93.williams-figueroa.biz] CPUUsageHigh status=WARN src=194.76.235.163 sev=medium
+2026-02-27T04:15:59+00:00 | 2.148.168.6 | DiskUsageHigh | port=0 | status=ERROR | severity=low | [lt-17.kelly-wood.biz] DiskUsageHigh status=ERROR src=2.148.168.6 sev=low action=auto-remediation
+2025-12-10T11:57:36+00:00 | 72.242.30.186 | MemoryPressure | port=0 | status=WARN | severity=medium | [web-01.lindsey-johnson.com] MemoryPressure status=WARN src=72.242.30.186 sev=medium noise:hw63
+2026-01-19T11:42:53+00:00 | 210.92.118.175 | LoginFailed | port=443 | status=DENIED | severity=low | [web-98.gonzalez.net] LoginFailed status=DENIED src=210.92.118.175 sev=low action=auto-remediation
+2025-12-06T21:06:30+00:00 | 204.176.4.56 | ProcessStarted | port=443 | status=OK | severity=medium | [laptop-20.day.biz] ProcessStarted status=OK src=204.176.4.56 sev=medium noise:aq44
+2025-12-14T08:29:41+00:00 | 40.130.15.228 | ServiceRestarted | port=22 | status=OK | severity=medium | [srv-70.watson.net] ServiceRestarted status=OK src=40.130.15.228 sev=medium noise:jm48
+2026-01-17T07:09:23+00:00 | 205.188.154.72 | LoginSuccess | port=22 | status=OK | severity=high | [web-41.patel.com] LoginSuccess status=OK src=205.188.154.72 sev=high
+2026-03-06T21:57:51+00:00 | 150.211.51.108 | MemoryPressure | port=80 | status=WARN | severity=medium | [db-27.page.biz] MemoryPressure status=WARN src=150.211.51.108 sev=medium
+2025-12-12T01:34:54+00:00 | 192.11.42.69 | ProcessStarted | port=443 | status=OK | severity=high | [srv-06.romero.net] ProcessStarted status=OK src=192.11.42.69 sev=high action=auto-remediation
+2026-03-12T09:05:05+00:00 | 177.214.218.98 | ServiceRestarted | port=443 | status=OK | severity=medium | [laptop-93.nicholson.com] ServiceRestarted status=OK src=177.214.218.98 sev=medium
+2025-12-18T23:13:04+00:00 | 193.239.40.2 | LoginSuccess | port=80 | status=WARN | severity=low | [db-07.trujillo.net] LoginSuccess status=WARN src=193.239.40.2 sev=low
+2026-02-09T16:46:35+00:00 | 63.209.248.104 | ServiceRestarted | port=80 | status=OK | severity=medium | [web-49.jennings.net] ServiceRestarted status=OK src=63.209.248.104 sev=medium action=auto-remediation
+2026-02-18T14:21:32+00:00 | 156.201.92.224 | CPUUsageHigh | port=80 | status=ERROR | severity=low | [db-08.ramirez.com] CPUUsageHigh status=ERROR src=156.201.92.224 sev=low noise:nu00 action=auto-remediation
+2026-01-17T15:45:28+00:00 | 70.207.248.216 | MemoryPressure | port=80 | status=WARN | severity=medium | [web-56.perez.com] MemoryPressure status=WARN src=70.207.248.216 sev=medium
+2026-02-15T07:41:01+00:00 | 71.38.155.172 | ServiceRestarted | port=443 | status=OK | severity=low | [web-01.lindsey-johnson.com] ServiceRestarted status=OK src=71.38.155.172 sev=low action=auto-remediation
+2025-12-11T15:30:55+00:00 | 166.243.133.116 | ProcessStarted | port=22 | status=WARN | severity=high | [db-27.page.biz] ProcessStarted status=WARN src=166.243.133.116 sev=high noise:zc77 action=auto-remediation
+2026-02-01T00:10:56+00:00 | 53.193.191.111 | LoginSuccess | port=80 | status=OK | severity=medium | [db-37.sherman.info] LoginSuccess status=OK src=53.193.191.111 sev=medium
+2026-03-01T07:19:29+00:00 | 113.157.254.149 | ServiceRestarted | port=0 | status=OK | severity=low | [lt-81.keller-murillo.com] ServiceRestarted status=OK src=113.157.254.149 sev=low
+2026-01-27T21:31:13+00:00 | 208.68.187.211 | LoginFailed | port=80 | status=WARN | severity=medium | [db-22.hodge.org] LoginFailed status=WARN src=208.68.187.211 sev=medium
+2026-03-05T03:31:27+00:00 | 167.156.217.200 | MemoryPressure | port=0 | status=ERROR | severity=medium | [lt-86.obrien.com] MemoryPressure status=ERROR src=167.156.217.200 sev=medium noise:tf81 action=auto-remediation
+2026-02-24T18:45:14+00:00 | 143.153.105.78 | LoginSuccess | port=443 | status=WARN | severity=low | [db-27.page.biz] LoginSuccess status=WARN src=143.153.105.78 sev=low
+2026-01-17T10:30:35+00:00 | 52.229.231.3 | ServiceRestarted | port=22 | status=OK | severity=low | [desktop-48.nelson.com] ServiceRestarted status=OK src=52.229.231.3 sev=low noise:mt69
+2026-02-24T20:44:49+00:00 | 218.108.29.249 | DiskUsageHigh | port=443 | status=WARN | severity=low | [db-08.ramirez.com] DiskUsageHigh status=WARN src=218.108.29.249 sev=low
+2026-01-21T16:50:14+00:00 | 14.29.165.245 | MemoryPressure | port=443 | status=ERROR | severity=low | [db-20.powers.com] MemoryPressure status=ERROR src=14.29.165.245 sev=low action=auto-remediation
+2026-01-26T13:34:07+00:00 | 165.27.172.231 | ProcessStarted | port=443 | status=OK | severity=low | [laptop-32.beard.com] ProcessStarted status=OK src=165.27.172.231 sev=low
+2026-02-13T00:32:40+00:00 | 77.20.240.19 | ServiceRestarted | port=443 | status=OK | severity=low | [lt-86.obrien.com] ServiceRestarted status=OK src=77.20.240.19 sev=low
+2026-02-11T17:23:43+00:00 | 223.161.46.181 | CPUUsageHigh | port=443 | status=WARN | severity=medium | [web-98.gonzalez.net] CPUUsageHigh status=WARN src=223.161.46.181 sev=medium noise:os54
+2026-02-26T03:29:38+00:00 | 214.225.89.98 | LoginSuccess | port=22 | status=WARN | severity=low | [lt-30.moore.com] LoginSuccess status=WARN src=214.225.89.98 sev=low
+2026-01-30T07:29:47+00:00 | 42.167.67.116 | LoginFailed | port=443 | status=WARN | severity=medium | [lt-31.lane-sanchez.com] LoginFailed status=WARN src=42.167.67.116 sev=medium
+2026-01-14T09:54:19+00:00 | 145.215.9.117 | ServiceRestarted | port=80 | status=OK | severity=high | [web-01.crawford.com] ServiceRestarted status=OK src=145.215.9.117 sev=high noise:mk38
+2025-12-03T13:23:12+00:00 | 209.9.105.135 | MemoryPressure | port=443 | status=WARN | severity=medium | [desktop-53.schneider.com] MemoryPressure status=WARN src=209.9.105.135 sev=medium
+2026-01-16T12:08:53+00:00 | 39.10.129.80 | MemoryPressure | port=80 | status=WARN | severity=low | [desktop-59.cantu.info] MemoryPressure status=WARN src=39.10.129.80 sev=low
+2025-12-31T23:53:42+00:00 | 212.143.116.58 | ProcessExited | port=22 | status=OK | severity=high | [web-99.davenport.com] ProcessExited status=OK src=212.143.116.58 sev=high
+2026-03-02T05:03:25+00:00 | 207.213.77.193 | ProcessExited | port=0 | status=OK | severity=medium | [laptop-93.nicholson.com] ProcessExited status=OK src=207.213.77.193 sev=medium
+2026-03-18T04:49:59+00:00 | 52.82.39.12 | ProcessExited | port=443 | status=OK | severity=medium | [desktop-15.myers.com] ProcessExited status=OK src=52.82.39.12 sev=medium
+2025-12-15T01:45:51+00:00 | 35.197.10.126 | ServiceRestarted | port=22 | status=OK | severity=low | [srv-71.lutz.com] ServiceRestarted status=OK src=35.197.10.126 sev=low
+2025-12-18T08:03:12+00:00 | 202.46.215.37 | MemoryPressure | port=80 | status=WARN | severity=medium | [lt-09.scott-lawson.org] MemoryPressure status=WARN src=202.46.215.37 sev=medium
+2026-01-09T12:06:25+00:00 | 114.136.73.85 | MemoryPressure | port=443 | status=ERROR | severity=medium | [desktop-53.schneider.com] MemoryPressure status=ERROR src=114.136.73.85 sev=medium noise:yq41 action=auto-remediation
+2026-02-10T12:07:10+00:00 | 212.167.1.147 | LoginFailed | port=0 | status=DENIED | severity=high | [desktop-95.flores-long.com] LoginFailed status=DENIED src=212.167.1.147 sev=high
+2026-03-07T18:16:56+00:00 | 56.115.101.61 | LoginFailed | port=0 | status=DENIED | severity=high | [desktop-98.nelson.com] LoginFailed status=DENIED src=56.115.101.61 sev=high action=auto-remediation
+2026-01-08T06:50:01+00:00 | 63.91.96.14 | LoginFailed | port=80 | status=DENIED | severity=high | [db-22.hodge.org] LoginFailed status=DENIED src=63.91.96.14 sev=high
+2025-12-26T22:12:38+00:00 | 58.104.0.137 | ProcessStarted | port=0 | status=OK | severity=medium | [db-27.page.biz] ProcessStarted status=OK src=58.104.0.137 sev=medium
+2025-12-30T11:24:48+00:00 | 99.209.31.192 | MemoryPressure | port=22 | status=WARN | severity=medium | [web-94.harris.org] MemoryPressure status=WARN src=99.209.31.192 sev=medium
+2026-01-06T18:57:09+00:00 | 133.238.223.172 | MemoryPressure | port=443 | status=ERROR | severity=high | [web-15.white.com] MemoryPressure status=ERROR src=133.238.223.172 sev=high
+2026-01-13T00:17:56+00:00 | 110.20.40.85 | ServiceRestarted | port=443 | status=OK | severity=medium | [lt-08.singh.com] ServiceRestarted status=OK src=110.20.40.85 sev=medium
+2026-01-01T11:49:00+00:00 | 132.217.107.100 | CPUUsageHigh | port=22 | status=ERROR | severity=high | [db-22.hodge.org] CPUUsageHigh status=ERROR src=132.217.107.100 sev=high
+2025-12-16T12:47:35+00:00 | 132.72.24.128 | ProcessStarted | port=0 | status=OK | severity=low | [db-07.trujillo.net] ProcessStarted status=OK src=132.72.24.128 sev=low
+2026-01-05T18:06:33+00:00 | 119.190.205.133 | ProcessExited | port=22 | status=OK | severity=medium | [web-94.harris.org] ProcessExited status=OK src=119.190.205.133 sev=medium
+2026-01-19T16:02:43+00:00 | 223.133.113.221 | CPUUsageHigh | port=80 | status=WARN | severity=medium | [web-97.barber-johnson.net] CPUUsageHigh status=WARN src=223.133.113.221 sev=medium
+2026-01-07T11:07:23+00:00 | 194.151.104.61 | DiskUsageHigh | port=0 | status=ERROR | severity=low | [web-99.ramirez.com] DiskUsageHigh status=ERROR src=194.151.104.61 sev=low action=auto-remediation
+2025-12-15T12:59:33+00:00 | 60.129.72.23 | ServiceRestarted | port=80 | status=OK | severity=medium | [srv-71.lutz.com] ServiceRestarted status=OK src=60.129.72.23 sev=medium
+2026-02-07T19:21:24+00:00 | 174.225.86.112 | ProcessStarted | port=80 | status=OK | severity=medium | [email-28.edwards.com] ProcessStarted status=OK src=174.225.86.112 sev=medium
+2025-12-24T00:42:47+00:00 | 144.16.33.235 | MemoryPressure | port=443 | status=WARN | severity=low | [db-08.ramirez.com] MemoryPressure status=WARN src=144.16.33.235 sev=low
+2025-12-09T15:59:09+00:00 | 220.26.138.85 | ProcessExited | port=22 | status=OK | severity=low | [web-98.gonzalez.net] ProcessExited status=OK src=220.26.138.85 sev=low
+2025-12-25T06:24:23+00:00 | 214.168.252.158 | ProcessStarted | port=443 | status=OK | severity=medium | [web-01.crawford.com] ProcessStarted status=OK src=214.168.252.158 sev=medium
+2026-01-27T11:48:34+00:00 | 129.55.162.5 | CPUUsageHigh | port=80 | status=ERROR | severity=high | [lt-86.obrien.com] CPUUsageHigh status=ERROR src=129.55.162.5 sev=high
+2026-01-21T21:48:54+00:00 | 223.57.253.237 | LoginFailed | port=0 | status=WARN | severity=low | [desktop-98.nelson.com] LoginFailed status=WARN src=223.57.253.237 sev=low
+2026-01-11T04:14:25+00:00 | 164.246.90.211 | MemoryPressure | port=0 | status=WARN | severity=medium | [desktop-98.nelson.com] MemoryPressure status=WARN src=164.246.90.211 sev=medium
+2026-03-17T02:40:59+00:00 | 219.94.30.63 | ProcessStarted | port=0 | status=OK | severity=low | [lt-81.keller-murillo.com] ProcessStarted status=OK src=219.94.30.63 sev=low action=auto-remediation
+2025-12-02T02:56:34+00:00 | 153.179.103.232 | MemoryPressure | port=443 | status=WARN | severity=medium | [laptop-20.day.biz] MemoryPressure status=WARN src=153.179.103.232 sev=medium
+2026-01-24T01:34:47+00:00 | 80.34.214.207 | DiskUsageHigh | port=22 | status=WARN | severity=medium | [lt-15.gonzales.com] DiskUsageHigh status=WARN src=80.34.214.207 sev=medium
+2025-12-19T10:30:26+00:00 | 133.21.70.15 | LoginSuccess | port=22 | status=OK | severity=high | [lt-86.obrien.com] LoginSuccess status=OK src=133.21.70.15 sev=high noise:qp99
+2026-01-24T07:25:23+00:00 | 214.131.232.207 | MemoryPressure | port=443 | status=WARN | severity=medium | [laptop-32.beard.com] MemoryPressure status=WARN src=214.131.232.207 sev=medium
+2026-01-01T08:18:24+00:00 | 161.111.150.9 | ServiceRestarted | port=0 | status=OK | severity=medium | [lt-81.keller-murillo.com] ServiceRestarted status=OK src=161.111.150.9 sev=medium
+2026-01-17T20:50:58+00:00 | 187.40.97.169 | LoginSuccess | port=0 | status=OK | severity=high | [desktop-08.powell.com] LoginSuccess status=OK src=187.40.97.169 sev=high noise:da01
+2026-01-20T10:50:32+00:00 | 163.49.159.89 | ProcessExited | port=443 | status=WARN | severity=high | [web-55.moore.info] ProcessExited status=WARN src=163.49.159.89 sev=high noise:ti19 action=auto-remediation
+2026-03-04T21:01:19+00:00 | 148.10.90.57 | ServiceRestarted | port=443 | status=OK | severity=medium | [db-37.sherman.info] ServiceRestarted status=OK src=148.10.90.57 sev=medium action=auto-remediation
+2025-12-04T22:36:47+00:00 | 209.36.42.93 | CPUUsageHigh | port=0 | status=WARN | severity=medium | [desktop-95.flores-long.com] CPUUsageHigh status=WARN src=209.36.42.93 sev=medium noise:uu52
+2025-12-07T20:52:12+00:00 | 196.24.75.31 | ProcessExited | port=80 | status=OK | severity=medium | [email-28.edwards.com] ProcessExited status=OK src=196.24.75.31 sev=medium
+2025-12-12T11:08:08+00:00 | 192.87.218.62 | CPUUsageHigh | port=22 | status=ERROR | severity=high | [desktop-08.powell.com] CPUUsageHigh status=ERROR src=192.87.218.62 sev=high noise:cq94 action=auto-remediation
+2025-12-09T07:10:20+00:00 | 101.18.74.13 | LoginFailed | port=0 | status=DENIED | severity=medium | [web-49.jennings.net] LoginFailed status=DENIED src=101.18.74.13 sev=medium action=auto-remediation
+2026-02-25T12:07:15+00:00 | 13.17.85.31 | ProcessExited | port=22 | status=OK | severity=high | [email-28.edwards.com] ProcessExited status=OK src=13.17.85.31 sev=high
+2026-01-24T12:52:57+00:00 | 159.196.158.190 | ServiceRestarted | port=22 | status=OK | severity=low | [desktop-55.miller-gibson.com] ServiceRestarted status=OK src=159.196.158.190 sev=low action=auto-remediation
+2025-12-17T00:28:03+00:00 | 139.148.158.211 | MemoryPressure | port=22 | status=WARN | severity=low | [desktop-15.myers.com] MemoryPressure status=WARN src=139.148.158.211 sev=low noise:zz56
+2026-01-19T11:06:02+00:00 | 165.152.29.182 | CPUUsageHigh | port=443 | status=ERROR | severity=high | [lt-82.francis-hall.com] CPUUsageHigh status=ERROR src=165.152.29.182 sev=high
+2025-12-30T00:18:34+00:00 | 90.203.102.255 | MemoryPressure | port=80 | status=WARN | severity=medium | [db-37.dunlap.biz] MemoryPressure status=WARN src=90.203.102.255 sev=medium noise:xn46
+2026-01-03T13:21:39+00:00 | 202.68.248.109 | ServiceRestarted | port=443 | status=OK | severity=medium | [db-22.hodge.org] ServiceRestarted status=OK src=202.68.248.109 sev=medium
+2026-03-16T17:46:56+00:00 | 207.111.8.27 | MemoryPressure | port=0 | status=ERROR | severity=medium | [srv-70.watson.net] MemoryPressure status=ERROR src=207.111.8.27 sev=medium action=auto-remediation
+2026-03-22T14:16:48+00:00 | 150.123.132.131 | ProcessExited | port=80 | status=OK | severity=high | [email-28.edwards.com] ProcessExited status=OK src=150.123.132.131 sev=high
+2026-02-03T07:50:54+00:00 | 93.36.204.50 | ProcessExited | port=22 | status=OK | severity=low | [db-08.ramirez.com] ProcessExited status=OK src=93.36.204.50 sev=low noise:vr52
+2026-01-15T00:47:15+00:00 | 61.0.198.239 | CPUUsageHigh | port=443 | status=WARN | severity=medium | [lt-15.gonzales.com] CPUUsageHigh status=WARN src=61.0.198.239 sev=medium
+2026-01-17T16:13:29+00:00 | 129.89.138.86 | ProcessExited | port=80 | status=OK | severity=medium | [email-28.edwards.com] ProcessExited status=OK src=129.89.138.86 sev=medium action=auto-remediation
+2026-02-06T13:13:22+00:00 | 12.212.23.249 | ProcessExited | port=80 | status=OK | severity=medium | [email-45.jenkins-flynn.biz] ProcessExited status=OK src=12.212.23.249 sev=medium noise:wq38
+2025-12-12T02:06:15+00:00 | 165.175.242.230 | ServiceRestarted | port=22 | status=WARN | severity=high | [web-94.harris.org] ServiceRestarted status=WARN src=165.175.242.230 sev=high noise:fu86
+2025-12-01T06:41:22+00:00 | 42.159.149.176 | ProcessExited | port=80 | status=OK | severity=low | [laptop-20.day.biz] ProcessExited status=OK src=42.159.149.176 sev=low
+2025-12-08T01:01:55+00:00 | 147.31.56.157 | ProcessStarted | port=80 | status=OK | severity=medium | [db-37.sherman.info] ProcessStarted status=OK src=147.31.56.157 sev=medium noise:xt38
+2025-12-22T03:39:17+00:00 | 160.45.70.94 | ProcessExited | port=0 | status=OK | severity=low | [web-56.perez.com] ProcessExited status=OK src=160.45.70.94 sev=low noise:zm07
+2025-12-02T15:54:53+00:00 | 71.23.110.174 | ProcessStarted | port=0 | status=OK | severity=low | [email-62.copeland-rivera.biz] ProcessStarted status=OK src=71.23.110.174 sev=low
+2026-01-29T17:17:11+00:00 | 213.148.119.95 | MemoryPressure | port=443 | status=WARN | severity=medium | [lt-93.mcgrath-parks.com] MemoryPressure status=WARN src=213.148.119.95 sev=medium
+2026-03-13T23:55:30+00:00 | 156.81.177.61 | DiskUsageHigh | port=22 | status=ERROR | severity=low | [lt-82.francis-hall.com] DiskUsageHigh status=ERROR src=156.81.177.61 sev=low action=auto-remediation
+2026-03-11T00:55:23+00:00 | 189.209.100.56 | ServiceRestarted | port=80 | status=OK | severity=low | [db-84.davis.biz] ServiceRestarted status=OK src=189.209.100.56 sev=low
+2025-12-20T09:17:11+00:00 | 222.85.78.78 | CPUUsageHigh | port=0 | status=ERROR | severity=medium | [srv-70.watson.net] CPUUsageHigh status=ERROR src=222.85.78.78 sev=medium action=auto-remediation
+2026-01-08T12:44:11+00:00 | 203.7.111.226 | MemoryPressure | port=443 | status=WARN | severity=low | [lt-09.scott-lawson.org] MemoryPressure status=WARN src=203.7.111.226 sev=low
+2026-01-21T13:24:19+00:00 | 216.214.190.171 | LoginSuccess | port=80 | status=OK | severity=medium | [lt-17.kelly-wood.biz] LoginSuccess status=OK src=216.214.190.171 sev=medium noise:me20
+2026-03-12T05:37:05+00:00 | 200.129.67.202 | DiskUsageHigh | port=0 | status=ERROR | severity=high | [email-45.jenkins-flynn.biz] DiskUsageHigh status=ERROR src=200.129.67.202 sev=high
+2025-12-22T18:26:28+00:00 | 115.247.194.131 | LoginSuccess | port=80 | status=OK | severity=medium | [desktop-53.schneider.com] LoginSuccess status=OK src=115.247.194.131 sev=medium
+2026-02-12T11:52:53+00:00 | 208.198.165.1 | CPUUsageHigh | port=80 | status=WARN | severity=medium | [desktop-08.powell.com] CPUUsageHigh status=WARN src=208.198.165.1 sev=medium
+2025-12-26T14:42:38+00:00 | 110.44.21.237 | MemoryPressure | port=80 | status=WARN | severity=medium | [db-01.bell-kaiser.com] MemoryPressure status=WARN src=110.44.21.237 sev=medium
+2026-01-14T08:05:05+00:00 | 174.191.122.220 | MemoryPressure | port=22 | status=WARN | severity=medium | [lt-09.scott-lawson.org] MemoryPressure status=WARN src=174.191.122.220 sev=medium
+2026-02-25T11:12:36+00:00 | 73.245.197.154 | LoginFailed | port=0 | status=WARN | severity=low | [db-37.dunlap.biz] LoginFailed status=WARN src=73.245.197.154 sev=low
+2026-01-04T15:26:38+00:00 | 65.248.144.107 | CPUUsageHigh | port=22 | status=WARN | severity=medium | [email-28.edwards.com] CPUUsageHigh status=WARN src=65.248.144.107 sev=medium
+2026-01-01T20:10:23+00:00 | 79.253.163.47 | DiskUsageHigh | port=443 | status=ERROR | severity=high | [desktop-83.mcdowell-leach.com] DiskUsageHigh status=ERROR src=79.253.163.47 sev=high
+2026-02-10T16:02:01+00:00 | 132.86.42.189 | DiskUsageHigh | port=443 | status=WARN | severity=low | [lt-82.francis-hall.com] DiskUsageHigh status=WARN src=132.86.42.189 sev=low
+2026-02-01T12:30:20+00:00 | 209.193.43.231 | MemoryPressure | port=0 | status=ERROR | severity=high | [db-37.sherman.info] MemoryPressure status=ERROR src=209.193.43.231 sev=high
+2026-01-14T17:04:32+00:00 | 199.52.43.242 | ProcessExited | port=443 | status=OK | severity=medium | [web-99.ramirez.com] ProcessExited status=OK src=199.52.43.242 sev=medium
+2025-12-05T16:07:14+00:00 | 223.3.199.144 | DiskUsageHigh | port=80 | status=ERROR | severity=high | [lt-31.lane-sanchez.com] DiskUsageHigh status=ERROR src=223.3.199.144 sev=high
+2025-12-23T09:36:56+00:00 | 113.194.24.136 | MemoryPressure | port=80 | status=ERROR | severity=high | [laptop-77.robles-mills.com] MemoryPressure status=ERROR src=113.194.24.136 sev=high
+2026-02-06T16:10:52+00:00 | 176.144.160.226 | DiskUsageHigh | port=443 | status=WARN | severity=medium | [desktop-48.nelson.com] DiskUsageHigh status=WARN src=176.144.160.226 sev=medium
+2026-01-21T21:22:01+00:00 | 141.179.217.11 | LoginFailed | port=443 | status=DENIED | severity=high | [web-56.perez.com] LoginFailed status=DENIED src=141.179.217.11 sev=high noise:yn62
+2026-01-20T10:27:43+00:00 | 143.203.133.187 | ServiceRestarted | port=443 | status=OK | severity=medium | [web-41.patel.com] ServiceRestarted status=OK src=143.203.133.187 sev=medium
+2026-02-07T02:19:04+00:00 | 35.177.177.13 | ServiceRestarted | port=0 | status=OK | severity=medium | [desktop-15.myers.com] ServiceRestarted status=OK src=35.177.177.13 sev=medium
+2026-01-25T10:58:27+00:00 | 110.95.119.15 | ProcessStarted | port=443 | status=OK | severity=medium | [web-15.white.com] ProcessStarted status=OK src=110.95.119.15 sev=medium action=auto-remediation
+2025-12-09T09:39:12+00:00 | 197.198.253.3 | ProcessStarted | port=443 | status=OK | severity=medium | [desktop-53.schneider.com] ProcessStarted status=OK src=197.198.253.3 sev=medium action=auto-remediation
+2026-01-11T20:48:12+00:00 | 191.49.122.15 | LoginFailed | port=0 | status=DENIED | severity=medium | [web-99.ramirez.com] LoginFailed status=DENIED src=191.49.122.15 sev=medium action=auto-remediation
+2026-01-04T05:08:06+00:00 | 167.57.53.244 | MemoryPressure | port=443 | status=ERROR | severity=high | [web-41.patel.com] MemoryPressure status=ERROR src=167.57.53.244 sev=high
+2026-01-15T18:32:55+00:00 | 130.130.81.68 | CPUUsageHigh | port=80 | status=WARN | severity=medium | [desktop-53.schneider.com] CPUUsageHigh status=WARN src=130.130.81.68 sev=medium
+2026-01-10T01:40:46+00:00 | 71.55.26.136 | MemoryPressure | port=22 | status=WARN | severity=low | [srv-70.watson.net] MemoryPressure status=WARN src=71.55.26.136 sev=low noise:ws70
+2025-12-23T11:47:58+00:00 | 61.134.104.45 | LoginFailed | port=22 | status=WARN | severity=medium | [db-20.powers.com] LoginFailed status=WARN src=61.134.104.45 sev=medium
+2026-03-22T22:18:31+00:00 | 205.74.180.45 | MemoryPressure | port=0 | status=WARN | severity=medium | [web-56.perez.com] MemoryPressure status=WARN src=205.74.180.45 sev=medium
+2026-02-15T03:18:12+00:00 | 194.109.185.227 | LoginSuccess | port=22 | status=WARN | severity=low | [lt-82.francis-hall.com] LoginSuccess status=WARN src=194.109.185.227 sev=low
+2025-12-21T21:21:22+00:00 | 188.209.193.106 | CPUUsageHigh | port=80 | status=ERROR | severity=low | [lt-15.gonzales.com] CPUUsageHigh status=ERROR src=188.209.193.106 sev=low action=auto-remediation
+2026-01-15T18:06:52+00:00 | 198.153.12.250 | ProcessExited | port=80 | status=OK | severity=medium | [lt-93.mcgrath-parks.com] ProcessExited status=OK src=198.153.12.250 sev=medium
+2025-12-07T06:53:27+00:00 | 124.163.240.122 | LoginFailed | port=22 | status=WARN | severity=medium | [web-97.barber-johnson.net] LoginFailed status=WARN src=124.163.240.122 sev=medium noise:sb90
+2026-02-25T06:20:08+00:00 | 173.181.107.64 | ProcessStarted | port=0 | status=OK | severity=high | [db-84.davis.biz] ProcessStarted status=OK src=173.181.107.64 sev=high
+2025-12-24T03:47:35+00:00 | 44.193.228.117 | ProcessExited | port=80 | status=OK | severity=low | [lt-17.kelly-wood.biz] ProcessExited status=OK src=44.193.228.117 sev=low
+2025-12-01T03:35:41+00:00 | 214.39.121.41 | ServiceRestarted | port=80 | status=OK | severity=low | [db-37.sherman.info] ServiceRestarted status=OK src=214.39.121.41 sev=low noise:re51
+2026-01-10T22:50:49+00:00 | 79.136.196.178 | ServiceRestarted | port=443 | status=OK | severity=low | [db-22.hodge.org] ServiceRestarted status=OK src=79.136.196.178 sev=low
+2025-12-18T22:32:37+00:00 | 216.16.120.75 | CPUUsageHigh | port=22 | status=ERROR | severity=medium | [desktop-95.flores-long.com] CPUUsageHigh status=ERROR src=216.16.120.75 sev=medium action=auto-remediation
+2025-12-19T17:38:12+00:00 | 48.81.9.76 | ProcessStarted | port=443 | status=OK | severity=medium | [desktop-83.mcdowell-leach.com] ProcessStarted status=OK src=48.81.9.76 sev=medium
+2025-12-01T21:02:09+00:00 | 129.175.163.229 | ServiceRestarted | port=0 | status=OK | severity=low | [srv-60.robinson-keller.com] ServiceRestarted status=OK src=129.175.163.229 sev=low
+2025-12-28T17:41:25+00:00 | 88.211.173.46 | CPUUsageHigh | port=80 | status=ERROR | severity=high | [web-97.barber-johnson.net] CPUUsageHigh status=ERROR src=88.211.173.46 sev=high noise:rg77
+2026-03-13T00:22:45+00:00 | 201.232.43.7 | ProcessExited | port=80 | status=OK | severity=medium | [srv-70.watson.net] ProcessExited status=OK src=201.232.43.7 sev=medium
+2025-12-27T16:32:51+00:00 | 75.91.237.208 | DiskUsageHigh | port=443 | status=WARN | severity=low | [desktop-98.nelson.com] DiskUsageHigh status=WARN src=75.91.237.208 sev=low
+2026-01-29T01:04:28+00:00 | 48.57.74.22 | ServiceRestarted | port=443 | status=OK | severity=low | [email-62.copeland-rivera.biz] ServiceRestarted status=OK src=48.57.74.22 sev=low
+2026-02-01T10:13:52+00:00 | 180.211.93.35 | MemoryPressure | port=443 | status=WARN | severity=medium | [lt-81.keller-murillo.com] MemoryPressure status=WARN src=180.211.93.35 sev=medium noise:dz50
+2026-02-06T09:59:28+00:00 | 217.175.252.160 | LoginFailed | port=80 | status=DENIED | severity=low | [laptop-77.robles-mills.com] LoginFailed status=DENIED src=217.175.252.160 sev=low action=auto-remediation
+2025-12-05T12:31:26+00:00 | 183.119.152.196 | ProcessStarted | port=22 | status=OK | severity=high | [desktop-55.miller-gibson.com] ProcessStarted status=OK src=183.119.152.196 sev=high
+2026-01-03T22:59:29+00:00 | 221.150.51.105 | ProcessExited | port=443 | status=WARN | severity=high | [web-97.barber-johnson.net] ProcessExited status=WARN src=221.150.51.105 sev=high
+2025-12-04T12:28:02+00:00 | 209.178.140.87 | ProcessExited | port=0 | status=OK | severity=medium | [desktop-95.flores-long.com] ProcessExited status=OK src=209.178.140.87 sev=medium noise:wg95
+2026-01-10T17:21:00+00:00 | 76.68.152.252 | DiskUsageHigh | port=80 | status=ERROR | severity=low | [db-08.ramirez.com] DiskUsageHigh status=ERROR src=76.68.152.252 sev=low action=auto-remediation
+2025-12-26T19:51:54+00:00 | 41.164.93.15 | ProcessStarted | port=443 | status=OK | severity=medium | [desktop-95.flores-long.com] ProcessStarted status=OK src=41.164.93.15 sev=medium
+2026-02-13T09:07:00+00:00 | 187.198.236.80 | ProcessStarted | port=22 | status=OK | severity=medium | [db-07.trujillo.net] ProcessStarted status=OK src=187.198.236.80 sev=medium action=auto-remediation
+2026-01-18T08:48:47+00:00 | 182.59.191.17 | ProcessExited | port=443 | status=OK | severity=low | [lt-86.obrien.com] ProcessExited status=OK src=182.59.191.17 sev=low
+2025-12-21T10:00:11+00:00 | 71.58.52.161 | ProcessStarted | port=80 | status=OK | severity=medium | [lt-17.kelly-wood.biz] ProcessStarted status=OK src=71.58.52.161 sev=medium noise:az61 action=auto-remediation
+2026-03-16T07:50:52+00:00 | 197.113.110.120 | MemoryPressure | port=22 | status=WARN | severity=medium | [web-49.jennings.net] MemoryPressure status=WARN src=197.113.110.120 sev=medium noise:rf32
+2026-02-22T07:47:57+00:00 | 218.155.202.150 | LoginSuccess | port=22 | status=WARN | severity=low | [web-99.davenport.com] LoginSuccess status=WARN src=218.155.202.150 sev=low noise:jx72 action=auto-remediation
+2026-01-24T07:18:11+00:00 | 21.149.124.148 | LoginFailed | port=443 | status=WARN | severity=medium | [laptop-93.hernandez.org] LoginFailed status=WARN src=21.149.124.148 sev=medium
+2026-03-12T02:30:27+00:00 | 83.1.236.191 | ProcessExited | port=443 | status=OK | severity=medium | [srv-86.pratt.com] ProcessExited status=OK src=83.1.236.191 sev=medium
+2026-03-02T02:18:43+00:00 | 205.236.195.158 | LoginSuccess | port=80 | status=OK | severity=medium | [lt-31.lane-sanchez.com] LoginSuccess status=OK src=205.236.195.158 sev=medium action=auto-remediation
+2025-12-25T05:15:43+00:00 | 152.154.38.110 | MemoryPressure | port=443 | status=ERROR | severity=high | [web-01.lindsey-johnson.com] MemoryPressure status=ERROR src=152.154.38.110 sev=high
+2026-03-09T15:48:42+00:00 | 221.140.210.3 | DiskUsageHigh | port=80 | status=WARN | severity=medium | [lt-15.gonzales.com] DiskUsageHigh status=WARN src=221.140.210.3 sev=medium
+2026-01-17T11:58:06+00:00 | 148.118.224.117 | ServiceRestarted | port=80 | status=OK | severity=medium | [srv-71.lutz.com] ServiceRestarted status=OK src=148.118.224.117 sev=medium noise:zp52
+2026-03-10T05:13:59+00:00 | 196.237.150.43 | ProcessExited | port=22 | status=OK | severity=high | [web-99.davenport.com] ProcessExited status=OK src=196.237.150.43 sev=high
+2026-02-26T09:04:44+00:00 | 45.151.80.108 | ProcessStarted | port=443 | status=OK | severity=low | [db-37.sherman.info] ProcessStarted status=OK src=45.151.80.108 sev=low
+2026-03-04T03:20:21+00:00 | 14.27.112.141 | CPUUsageHigh | port=80 | status=WARN | severity=medium | [web-99.davenport.com] CPUUsageHigh status=WARN src=14.27.112.141 sev=medium
+2025-12-21T12:04:28+00:00 | 163.191.70.164 | CPUUsageHigh | port=80 | status=ERROR | severity=high | [db-37.sherman.info] CPUUsageHigh status=ERROR src=163.191.70.164 sev=high noise:xb21
+2025-12-05T17:46:04+00:00 | 43.174.196.184 | ServiceRestarted | port=0 | status=OK | severity=low | [web-98.gonzalez.net] ServiceRestarted status=OK src=43.174.196.184 sev=low action=auto-remediation
+2026-01-28T14:29:03+00:00 | 140.226.79.138 | CPUUsageHigh | port=443 | status=ERROR | severity=high | [laptop-32.beard.com] CPUUsageHigh status=ERROR src=140.226.79.138 sev=high
+2026-01-27T02:49:03+00:00 | 192.83.152.12 | ProcessStarted | port=22 | status=OK | severity=low | [desktop-95.flores-long.com] ProcessStarted status=OK src=192.83.152.12 sev=low noise:ia90
+2026-01-05T15:34:38+00:00 | 137.101.33.116 | MemoryPressure | port=443 | status=WARN | severity=medium | [srv-70.watson.net] MemoryPressure status=WARN src=137.101.33.116 sev=medium
+2026-01-25T02:19:46+00:00 | 201.97.188.245 | ProcessStarted | port=443 | status=OK | severity=low | [laptop-77.robles-mills.com] ProcessStarted status=OK src=201.97.188.245 sev=low
+2026-01-18T02:00:13+00:00 | 103.167.217.205 | CPUUsageHigh | port=22 | status=WARN | severity=medium | [db-20.powers.com] CPUUsageHigh status=WARN src=103.167.217.205 sev=medium noise:xr64
+2026-03-22T05:49:19+00:00 | 214.122.168.133 | ProcessExited | port=22 | status=OK | severity=medium | [laptop-67.dunlap.info] ProcessExited status=OK src=214.122.168.133 sev=medium
+2026-03-19T13:24:13+00:00 | 149.40.238.147 | ProcessStarted | port=0 | status=OK | severity=low | [lt-09.scott-lawson.org] ProcessStarted status=OK src=149.40.238.147 sev=low
+2026-03-11T03:16:34+00:00 | 111.93.21.143 | DiskUsageHigh | port=22 | status=ERROR | severity=high | [email-28.edwards.com] DiskUsageHigh status=ERROR src=111.93.21.143 sev=high
+2025-12-15T15:13:54+00:00 | 168.166.83.171 | ProcessExited | port=22 | status=WARN | severity=high | [desktop-59.cantu.info] ProcessExited status=WARN src=168.166.83.171 sev=high
+2026-03-19T04:19:29+00:00 | 177.212.217.40 | CPUUsageHigh | port=443 | status=ERROR | severity=medium | [email-45.jenkins-flynn.biz] CPUUsageHigh status=ERROR src=177.212.217.40 sev=medium action=auto-remediation
+2026-01-10T22:27:58+00:00 | 131.61.5.105 | ServiceRestarted | port=0 | status=OK | severity=low | [desktop-08.powell.com] ServiceRestarted status=OK src=131.61.5.105 sev=low
+2026-02-01T10:08:29+00:00 | 137.253.123.81 | ProcessExited | port=80 | status=OK | severity=low | [lt-09.scott-lawson.org] ProcessExited status=OK src=137.253.123.81 sev=low
+2026-02-17T10:04:12+00:00 | 191.253.187.16 | ProcessStarted | port=22 | status=OK | severity=low | [srv-70.watson.net] ProcessStarted status=OK src=191.253.187.16 sev=low noise:kj35 action=auto-remediation
+2025-12-15T15:01:12+00:00 | 190.40.219.91 | LoginFailed | port=443 | status=WARN | severity=medium | [lt-09.scott-lawson.org] LoginFailed status=WARN src=190.40.219.91 sev=medium
+2026-03-17T07:17:10+00:00 | 188.58.232.94 | LoginSuccess | port=22 | status=OK | severity=medium | [web-41.cross.org] LoginSuccess status=OK src=188.58.232.94 sev=medium
+2026-02-10T01:01:25+00:00 | 106.164.64.193 | LoginFailed | port=443 | status=WARN | severity=medium | [web-56.perez.com] LoginFailed status=WARN src=106.164.64.193 sev=medium noise:ok11
+2026-03-04T22:50:39+00:00 | 214.116.17.255 | ServiceRestarted | port=443 | status=OK | severity=medium | [web-41.patel.com] ServiceRestarted status=OK src=214.116.17.255 sev=medium
+2026-01-21T00:21:12+00:00 | 147.148.121.75 | ServiceRestarted | port=0 | status=OK | severity=high | [email-62.copeland-rivera.biz] ServiceRestarted status=OK src=147.148.121.75 sev=high action=auto-remediation
+2026-03-01T09:02:13+00:00 | 133.246.175.213 | DiskUsageHigh | port=80 | status=WARN | severity=low | [db-37.sherman.info] DiskUsageHigh status=WARN src=133.246.175.213 sev=low
+2026-02-12T15:39:08+00:00 | 58.106.60.197 | MemoryPressure | port=0 | status=ERROR | severity=high | [lt-08.singh.com] MemoryPressure status=ERROR src=58.106.60.197 sev=high noise:nf98
+2026-02-03T14:49:24+00:00 | 106.76.62.98 | CPUUsageHigh | port=443 | status=WARN | severity=low | [db-27.page.biz] CPUUsageHigh status=WARN src=106.76.62.98 sev=low
+2026-01-21T19:21:35+00:00 | 220.232.180.61 | ProcessExited | port=0 | status=WARN | severity=high | [email-45.jenkins-flynn.biz] ProcessExited status=WARN src=220.232.180.61 sev=high noise:gw87
+2025-12-30T01:30:44+00:00 | 169.123.4.251 | LoginSuccess | port=22 | status=OK | severity=medium | [email-28.edwards.com] LoginSuccess status=OK src=169.123.4.251 sev=medium
+2026-01-19T20:20:57+00:00 | 56.231.253.126 | LoginFailed | port=0 | status=WARN | severity=medium | [web-55.moore.info] LoginFailed status=WARN src=56.231.253.126 sev=medium noise:he12
+2026-01-02T05:45:18+00:00 | 146.231.117.70 | LoginSuccess | port=0 | status=WARN | severity=low | [lt-93.mcgrath-parks.com] LoginSuccess status=WARN src=146.231.117.70 sev=low
+2025-12-08T23:20:01+00:00 | 184.6.123.255 | ProcessStarted | port=22 | status=OK | severity=medium | [desktop-95.flores-long.com] ProcessStarted status=OK src=184.6.123.255 sev=medium
+2026-02-27T16:24:37+00:00 | 81.209.65.217 | MemoryPressure | port=0 | status=WARN | severity=medium | [db-37.sherman.info] MemoryPressure status=WARN src=81.209.65.217 sev=medium
+2025-12-15T13:09:02+00:00 | 40.113.176.49 | ServiceRestarted | port=0 | status=OK | severity=medium | [email-62.copeland-rivera.biz] ServiceRestarted status=OK src=40.113.176.49 sev=medium
+2026-02-27T09:27:31+00:00 | 78.80.238.142 | ServiceRestarted | port=22 | status=WARN | severity=high | [web-15.white.com] ServiceRestarted status=WARN src=78.80.238.142 sev=high
+2026-02-23T20:48:54+00:00 | 117.232.174.117 | CPUUsageHigh | port=80 | status=ERROR | severity=medium | [web-94.harris.org] CPUUsageHigh status=ERROR src=117.232.174.117 sev=medium action=auto-remediation
+2026-01-18T08:41:56+00:00 | 176.48.172.183 | ServiceRestarted | port=22 | status=OK | severity=medium | [laptop-67.dunlap.info] ServiceRestarted status=OK src=176.48.172.183 sev=medium noise:fg31
+2026-01-25T20:51:40+00:00 | 209.123.13.140 | DiskUsageHigh | port=22 | status=ERROR | severity=high | [web-94.harris.org] DiskUsageHigh status=ERROR src=209.123.13.140 sev=high
+2026-03-03T08:08:48+00:00 | 24.76.108.38 | LoginFailed | port=0 | status=WARN | severity=medium | [srv-71.lutz.com] LoginFailed status=WARN src=24.76.108.38 sev=medium
+2026-02-26T23:45:35+00:00 | 71.151.132.180 | CPUUsageHigh | port=443 | status=WARN | severity=medium | [web-56.perez.com] CPUUsageHigh status=WARN src=71.151.132.180 sev=medium
+2026-02-25T21:38:13+00:00 | 181.163.197.186 | LoginFailed | port=443 | status=WARN | severity=medium | [web-99.ramirez.com] LoginFailed status=WARN src=181.163.197.186 sev=medium
+2025-12-27T07:53:37+00:00 | 35.207.182.182 | DiskUsageHigh | port=80 | status=WARN | severity=medium | [web-41.patel.com] DiskUsageHigh status=WARN src=35.207.182.182 sev=medium
+2026-03-14T21:41:02+00:00 | 67.174.223.90 | ServiceRestarted | port=443 | status=OK | severity=medium | [lt-09.scott-lawson.org] ServiceRestarted status=OK src=67.174.223.90 sev=medium
+2026-02-18T15:04:29+00:00 | 113.51.190.40 | CPUUsageHigh | port=443 | status=ERROR | severity=low | [srv-01.norman-mills.com] CPUUsageHigh status=ERROR src=113.51.190.40 sev=low noise:hb52 action=auto-remediation
+2026-01-27T00:09:51+00:00 | 207.213.139.219 | ProcessExited | port=0 | status=OK | severity=low | [email-34.morales-mack.com] ProcessExited status=OK src=207.213.139.219 sev=low
+2026-01-12T02:52:25+00:00 | 213.167.178.3 | LoginSuccess | port=22 | status=OK | severity=medium | [web-99.ramirez.com] LoginSuccess status=OK src=213.167.178.3 sev=medium
+2026-02-12T12:57:39+00:00 | 205.20.109.67 | LoginSuccess | port=443 | status=OK | severity=high | [web-94.harris.org] LoginSuccess status=OK src=205.20.109.67 sev=high noise:ga66
+2026-01-22T00:40:35+00:00 | 22.57.253.2 | DiskUsageHigh | port=80 | status=ERROR | severity=high | [web-49.jennings.net] DiskUsageHigh status=ERROR src=22.57.253.2 sev=high
+2026-03-04T10:53:13+00:00 | 188.139.41.48 | DiskUsageHigh | port=0 | status=ERROR | severity=high | [srv-71.lutz.com] DiskUsageHigh status=ERROR src=188.139.41.48 sev=high
+2026-01-07T17:35:11+00:00 | 220.49.60.224 | MemoryPressure | port=22 | status=WARN | severity=medium | [web-55.moore.info] MemoryPressure status=WARN src=220.49.60.224 sev=medium
+2026-02-03T23:39:54+00:00 | 211.120.216.193 | ProcessStarted | port=22 | status=OK | severity=medium | [email-45.jenkins-flynn.biz] ProcessStarted status=OK src=211.120.216.193 sev=medium action=auto-remediation
+2025-12-08T21:38:03+00:00 | 194.178.58.233 | ProcessExited | port=443 | status=OK | severity=high | [desktop-95.flores-long.com] ProcessExited status=OK src=194.178.58.233 sev=high
+2026-03-22T04:42:52+00:00 | 53.112.141.148 | DiskUsageHigh | port=443 | status=ERROR | severity=low | [web-01.lindsey-johnson.com] DiskUsageHigh status=ERROR src=53.112.141.148 sev=low action=auto-remediation
+2026-02-14T18:21:40+00:00 | 67.146.247.80 | MemoryPressure | port=0 | status=ERROR | severity=high | [web-01.lindsey-johnson.com] MemoryPressure status=ERROR src=67.146.247.80 sev=high
+2026-03-04T03:33:55+00:00 | 198.67.48.151 | LoginFailed | port=22 | status=DENIED | severity=medium | [db-22.hodge.org] LoginFailed status=DENIED src=198.67.48.151 sev=medium action=auto-remediation
+2026-03-04T06:40:28+00:00 | 218.2.2.252 | ProcessExited | port=80 | status=OK | severity=medium | [srv-70.watson.net] ProcessExited status=OK src=218.2.2.252 sev=medium noise:hx68 action=auto-remediation
+2026-01-16T16:00:04+00:00 | 219.45.251.41 | MemoryPressure | port=443 | status=ERROR | severity=high | [db-22.hodge.org] MemoryPressure status=ERROR src=219.45.251.41 sev=high noise:ij17
+2025-12-01T21:28:51+00:00 | 172.79.240.146 | MemoryPressure | port=0 | status=WARN | severity=medium | [db-27.page.biz] MemoryPressure status=WARN src=172.79.240.146 sev=medium
+2026-01-21T05:11:15+00:00 | 38.1.168.24 | ServiceRestarted | port=0 | status=OK | severity=low | [db-27.page.biz] ServiceRestarted status=OK src=38.1.168.24 sev=low
+2026-02-14T21:51:12+00:00 | 205.164.16.91 | LoginFailed | port=0 | status=WARN | severity=medium | [db-01.bell-kaiser.com] LoginFailed status=WARN src=205.164.16.91 sev=medium
+2026-01-30T19:37:48+00:00 | 86.24.71.189 | LoginFailed | port=22 | status=WARN | severity=low | [lt-08.singh.com] LoginFailed status=WARN src=86.24.71.189 sev=low
+2026-03-07T10:49:16+00:00 | 39.146.155.136 | LoginFailed | port=80 | status=WARN | severity=low | [web-15.white.com] LoginFailed status=WARN src=39.146.155.136 sev=low
+2026-02-19T02:25:47+00:00 | 202.238.105.46 | DiskUsageHigh | port=80 | status=ERROR | severity=high | [email-28.edwards.com] DiskUsageHigh status=ERROR src=202.238.105.46 sev=high
+2026-02-24T12:10:37+00:00 | 95.231.86.180 | ProcessStarted | port=22 | status=OK | severity=low | [srv-86.pratt.com] ProcessStarted status=OK src=95.231.86.180 sev=low
+2026-01-20T13:14:46+00:00 | 163.251.91.64 | CPUUsageHigh | port=22 | status=WARN | severity=medium | [web-97.barber-johnson.net] CPUUsageHigh status=WARN src=163.251.91.64 sev=medium
+2025-12-31T06:41:27+00:00 | 169.62.240.52 | LoginSuccess | port=22 | status=OK | severity=medium | [srv-01.norman-mills.com] LoginSuccess status=OK src=169.62.240.52 sev=medium
+2026-03-06T21:28:05+00:00 | 95.63.25.4 | ServiceRestarted | port=443 | status=OK | severity=low | [web-01.lindsey-johnson.com] ServiceRestarted status=OK src=95.63.25.4 sev=low
+2026-01-28T15:23:48+00:00 | 72.183.20.71 | ServiceRestarted | port=22 | status=OK | severity=medium | [db-37.dunlap.biz] ServiceRestarted status=OK src=72.183.20.71 sev=medium noise:xl58
+2025-12-01T00:38:08+00:00 | 220.240.249.72 | LoginFailed | port=0 | status=DENIED | severity=high | [lt-86.obrien.com] LoginFailed status=DENIED src=220.240.249.72 sev=high
+2026-03-06T07:57:54+00:00 | 60.69.208.103 | MemoryPressure | port=443 | status=WARN | severity=low | [lt-15.gonzales.com] MemoryPressure status=WARN src=60.69.208.103 sev=low noise:hn58
+2025-12-24T13:35:30+00:00 | 132.71.18.44 | CPUUsageHigh | port=443 | status=WARN | severity=medium | [lt-30.moore.com] CPUUsageHigh status=WARN src=132.71.18.44 sev=medium
+2025-12-01T14:17:07+00:00 | 202.85.30.139 | ServiceRestarted | port=22 | status=OK | severity=high | [desktop-53.schneider.com] ServiceRestarted status=OK src=202.85.30.139 sev=high
+2026-01-08T23:49:01+00:00 | 144.203.61.47 | ProcessExited | port=22 | status=OK | severity=low | [laptop-93.nicholson.com] ProcessExited status=OK src=144.203.61.47 sev=low noise:dj68
+2026-01-13T19:31:42+00:00 | 104.191.252.191 | ProcessStarted | port=22 | status=OK | severity=medium | [lt-93.mcgrath-parks.com] ProcessStarted status=OK src=104.191.252.191 sev=medium
+2026-02-23T02:28:45+00:00 | 146.215.203.150 | ProcessStarted | port=80 | status=OK | severity=medium | [db-27.page.biz] ProcessStarted status=OK src=146.215.203.150 sev=medium
+2025-12-10T20:09:54+00:00 | 105.244.240.180 | MemoryPressure | port=80 | status=WARN | severity=medium | [lt-82.francis-hall.com] MemoryPressure status=WARN src=105.244.240.180 sev=medium noise:hl77
+2026-01-06T07:33:27+00:00 | 44.104.144.82 | LoginFailed | port=0 | status=WARN | severity=low | [srv-60.robinson-keller.com] LoginFailed status=WARN src=44.104.144.82 sev=low
+2025-12-14T22:32:06+00:00 | 190.17.143.205 | MemoryPressure | port=80 | status=WARN | severity=low | [db-07.trujillo.net] MemoryPressure status=WARN src=190.17.143.205 sev=low noise:rm01
+2026-03-04T02:52:47+00:00 | 220.116.83.107 | CPUUsageHigh | port=22 | status=ERROR | severity=medium | [web-15.white.com] CPUUsageHigh status=ERROR src=220.116.83.107 sev=medium action=auto-remediation
+2025-12-26T19:36:16+00:00 | 196.86.93.16 | LoginSuccess | port=22 | status=OK | severity=high | [db-22.hodge.org] LoginSuccess status=OK src=196.86.93.16 sev=high
+2026-01-09T00:29:51+00:00 | 213.73.204.57 | MemoryPressure | port=80 | status=ERROR | severity=high | [web-55.moore.info] MemoryPressure status=ERROR src=213.73.204.57 sev=high
+2025-12-31T21:30:17+00:00 | 117.236.1.108 | LoginFailed | port=80 | status=WARN | severity=low | [db-84.davis.biz] LoginFailed status=WARN src=117.236.1.108 sev=low
+2026-03-09T15:33:48+00:00 | 155.122.189.37 | MemoryPressure | port=80 | status=WARN | severity=low | [desktop-08.powell.com] MemoryPressure status=WARN src=155.122.189.37 sev=low
+2025-12-12T02:46:53+00:00 | 175.202.219.16 | MemoryPressure | port=443 | status=ERROR | severity=low | [lt-09.scott-lawson.org] MemoryPressure status=ERROR src=175.202.219.16 sev=low action=auto-remediation
+2026-01-28T05:46:21+00:00 | 204.62.83.214 | ServiceRestarted | port=80 | status=OK | severity=medium | [email-34.morales-mack.com] ServiceRestarted status=OK src=204.62.83.214 sev=medium noise:vu79
+2025-12-30T11:20:08+00:00 | 118.51.202.97 | LoginFailed | port=443 | status=DENIED | severity=high | [lt-17.kelly-wood.biz] LoginFailed status=DENIED src=118.51.202.97 sev=high
+2026-02-14T08:04:49+00:00 | 181.54.255.176 | ServiceRestarted | port=443 | status=OK | severity=medium | [web-99.davenport.com] ServiceRestarted status=OK src=181.54.255.176 sev=medium
+2026-02-27T22:51:01+00:00 | 184.38.2.178 | ProcessStarted | port=443 | status=OK | severity=medium | [web-49.jennings.net] ProcessStarted status=OK src=184.38.2.178 sev=medium noise:rh15
+2026-02-22T04:25:48+00:00 | 4.231.82.235 | LoginSuccess | port=0 | status=OK | severity=high | [lt-26.patel.com] LoginSuccess status=OK src=4.231.82.235 sev=high action=auto-remediation
+2026-03-14T10:54:41+00:00 | 212.62.125.116 | LoginFailed | port=0 | status=DENIED | severity=low | [srv-01.norman-mills.com] LoginFailed status=DENIED src=212.62.125.116 sev=low action=auto-remediation
+2026-01-21T11:07:57+00:00 | 34.153.33.237 | ProcessExited | port=80 | status=OK | severity=medium | [laptop-93.hernandez.org] ProcessExited status=OK src=34.153.33.237 sev=medium
+2025-12-29T06:54:42+00:00 | 150.139.200.181 | ProcessExited | port=0 | status=OK | severity=low | [web-01.crawford.com] ProcessExited status=OK src=150.139.200.181 sev=low
+2026-03-16T18:17:15+00:00 | 62.62.92.235 | CPUUsageHigh | port=443 | status=ERROR | severity=high | [web-56.perez.com] CPUUsageHigh status=ERROR src=62.62.92.235 sev=high
+2026-02-24T18:56:33+00:00 | 208.196.141.214 | LoginFailed | port=443 | status=WARN | severity=low | [laptop-32.beard.com] LoginFailed status=WARN src=208.196.141.214 sev=low
+2026-01-15T20:39:03+00:00 | 148.34.136.35 | MemoryPressure | port=22 | status=WARN | severity=medium | [db-07.trujillo.net] MemoryPressure status=WARN src=148.34.136.35 sev=medium
+2026-03-08T06:23:08+00:00 | 223.156.106.222 | MemoryPressure | port=0 | status=WARN | severity=low | [web-01.lindsey-johnson.com] MemoryPressure status=WARN src=223.156.106.222 sev=low noise:qu21
+2025-12-31T19:46:29+00:00 | 126.32.185.200 | DiskUsageHigh | port=0 | status=WARN | severity=medium | [db-01.bell-kaiser.com] DiskUsageHigh status=WARN src=126.32.185.200 sev=medium
+2025-12-08T08:28:20+00:00 | 220.105.11.96 | ProcessStarted | port=443 | status=OK | severity=medium | [srv-60.robinson-keller.com] ProcessStarted status=OK src=220.105.11.96 sev=medium
+2026-02-12T07:57:02+00:00 | 91.31.152.98 | DiskUsageHigh | port=443 | status=WARN | severity=low | [web-49.jennings.net] DiskUsageHigh status=WARN src=91.31.152.98 sev=low noise:hn94
+2026-02-23T15:20:40+00:00 | 146.161.244.192 | DiskUsageHigh | port=0 | status=WARN | severity=medium | [desktop-83.mcdowell-leach.com] DiskUsageHigh status=WARN src=146.161.244.192 sev=medium
+2026-03-11T04:02:33+00:00 | 74.110.188.1 | CPUUsageHigh | port=443 | status=WARN | severity=low | [laptop-93.nicholson.com] CPUUsageHigh status=WARN src=74.110.188.1 sev=low noise:zv63
+2026-02-11T18:56:26+00:00 | 161.242.44.19 | ProcessExited | port=0 | status=OK | severity=medium | [srv-86.pratt.com] ProcessExited status=OK src=161.242.44.19 sev=medium
+2025-12-18T19:18:24+00:00 | 206.128.243.6 | ServiceRestarted | port=80 | status=WARN | severity=high | [srv-86.pratt.com] ServiceRestarted status=WARN src=206.128.243.6 sev=high noise:jl50 action=auto-remediation
+2026-01-30T10:10:29+00:00 | 193.75.182.103 | LoginFailed | port=80 | status=DENIED | severity=medium | [srv-06.romero.net] LoginFailed status=DENIED src=193.75.182.103 sev=medium noise:fs05 action=auto-remediation
+2026-01-20T05:07:23+00:00 | 26.232.38.11 | ProcessStarted | port=22 | status=OK | severity=low | [lt-08.singh.com] ProcessStarted status=OK src=26.232.38.11 sev=low action=auto-remediation
+2026-03-21T17:14:24+00:00 | 221.164.91.165 | ServiceRestarted | port=0 | status=OK | severity=medium | [web-97.barber-johnson.net] ServiceRestarted status=OK src=221.164.91.165 sev=medium
+2026-01-18T01:19:07+00:00 | 162.211.90.81 | ServiceRestarted | port=22 | status=OK | severity=medium | [web-15.white.com] ServiceRestarted status=OK src=162.211.90.81 sev=medium
+2025-12-25T07:22:05+00:00 | 167.236.58.154 | CPUUsageHigh | port=443 | status=WARN | severity=low | [web-49.jennings.net] CPUUsageHigh status=WARN src=167.236.58.154 sev=low
+2026-01-06T17:46:22+00:00 | 109.148.172.255 | CPUUsageHigh | port=0 | status=WARN | severity=low | [desktop-55.miller-gibson.com] CPUUsageHigh status=WARN src=109.148.172.255 sev=low
+2025-12-08T00:27:40+00:00 | 221.211.192.66 | LoginFailed | port=80 | status=WARN | severity=medium | [lt-93.williams-figueroa.biz] LoginFailed status=WARN src=221.211.192.66 sev=medium
+2025-12-20T10:26:49+00:00 | 23.30.154.13 | DiskUsageHigh | port=22 | status=WARN | severity=low | [db-22.hodge.org] DiskUsageHigh status=WARN src=23.30.154.13 sev=low
+2026-02-24T18:16:26+00:00 | 70.99.241.43 | DiskUsageHigh | port=0 | status=WARN | severity=low | [lt-15.gonzales.com] DiskUsageHigh status=WARN src=70.99.241.43 sev=low
+2026-02-26T15:43:35+00:00 | 66.188.177.223 | LoginSuccess | port=80 | status=WARN | severity=low | [db-20.powers.com] LoginSuccess status=WARN src=66.188.177.223 sev=low action=auto-remediation
+2026-02-23T04:53:46+00:00 | 101.82.149.74 | ProcessStarted | port=443 | status=OK | severity=low | [laptop-32.beard.com] ProcessStarted status=OK src=101.82.149.74 sev=low
+2025-12-28T21:08:29+00:00 | 112.252.87.118 | DiskUsageHigh | port=22 | status=WARN | severity=medium | [srv-60.robinson-keller.com] DiskUsageHigh status=WARN src=112.252.87.118 sev=medium
+2026-02-10T00:42:30+00:00 | 221.78.73.83 | ProcessExited | port=443 | status=OK | severity=low | [db-22.hodge.org] ProcessExited status=OK src=221.78.73.83 sev=low action=auto-remediation
+2025-12-29T16:41:21+00:00 | 200.78.144.67 | CPUUsageHigh | port=0 | status=WARN | severity=low | [desktop-98.nelson.com] CPUUsageHigh status=WARN src=200.78.144.67 sev=low
+2026-03-06T16:42:34+00:00 | 119.90.232.45 | DiskUsageHigh | port=80 | status=ERROR | severity=low | [srv-06.romero.net] DiskUsageHigh status=ERROR src=119.90.232.45 sev=low action=auto-remediation
+2026-01-16T03:11:10+00:00 | 84.53.143.204 | ServiceRestarted | port=22 | status=OK | severity=medium | [db-01.bell-kaiser.com] ServiceRestarted status=OK src=84.53.143.204 sev=medium action=auto-remediation
+2026-02-24T18:09:42+00:00 | 200.8.191.45 | ServiceRestarted | port=0 | status=OK | severity=medium | [web-94.harris.org] ServiceRestarted status=OK src=200.8.191.45 sev=medium action=auto-remediation
+2026-03-05T17:09:26+00:00 | 168.19.222.151 | ServiceRestarted | port=22 | status=OK | severity=medium | [db-27.page.biz] ServiceRestarted status=OK src=168.19.222.151 sev=medium
+2025-12-24T23:03:56+00:00 | 61.103.52.231 | ProcessStarted | port=443 | status=OK | severity=high | [web-41.patel.com] ProcessStarted status=OK src=61.103.52.231 sev=high
+2026-01-30T06:38:47+00:00 | 36.39.6.94 | LoginFailed | port=80 | status=WARN | severity=low | [desktop-83.mcdowell-leach.com] LoginFailed status=WARN src=36.39.6.94 sev=low
+2026-03-15T12:44:53+00:00 | 211.232.195.179 | LoginFailed | port=80 | status=DENIED | severity=high | [desktop-83.mcdowell-leach.com] LoginFailed status=DENIED src=211.232.195.179 sev=high
+2026-02-28T01:50:09+00:00 | 212.45.164.33 | ServiceRestarted | port=22 | status=OK | severity=high | [laptop-20.day.biz] ServiceRestarted status=OK src=212.45.164.33 sev=high
+2026-01-09T06:14:04+00:00 | 206.130.13.236 | MemoryPressure | port=22 | status=ERROR | severity=high | [desktop-08.powell.com] MemoryPressure status=ERROR src=206.130.13.236 sev=high
+2025-12-17T17:06:30+00:00 | 170.177.67.154 | ProcessExited | port=80 | status=OK | severity=medium | [laptop-67.dunlap.info] ProcessExited status=OK src=170.177.67.154 sev=medium
+2026-03-04T18:24:47+00:00 | 216.45.59.164 | ServiceRestarted | port=0 | status=OK | severity=medium | [lt-82.francis-hall.com] ServiceRestarted status=OK src=216.45.59.164 sev=medium noise:xp08
+2026-01-29T05:20:18+00:00 | 216.29.235.221 | ProcessExited | port=80 | status=OK | severity=medium | [lt-09.scott-lawson.org] ProcessExited status=OK src=216.29.235.221 sev=medium noise:mw19 action=auto-remediation
+2025-12-27T22:39:47+00:00 | 159.27.192.78 | CPUUsageHigh | port=0 | status=WARN | severity=medium | [laptop-32.beard.com] CPUUsageHigh status=WARN src=159.27.192.78 sev=medium
+2026-02-23T15:23:56+00:00 | 204.217.218.170 | DiskUsageHigh | port=0 | status=WARN | severity=low | [srv-60.robinson-keller.com] DiskUsageHigh status=WARN src=204.217.218.170 sev=low noise:mv12
+2026-03-08T02:38:01+00:00 | 192.193.44.210 | LoginFailed | port=0 | status=WARN | severity=medium | [desktop-48.nelson.com] LoginFailed status=WARN src=192.193.44.210 sev=medium
+2026-01-08T10:01:58+00:00 | 205.239.231.14 | CPUUsageHigh | port=22 | status=WARN | severity=medium | [db-37.dunlap.biz] CPUUsageHigh status=WARN src=205.239.231.14 sev=medium
+2025-12-05T00:42:03+00:00 | 199.164.229.172 | CPUUsageHigh | port=22 | status=WARN | severity=medium | [web-97.barber-johnson.net] CPUUsageHigh status=WARN src=199.164.229.172 sev=medium
+2026-02-28T15:51:32+00:00 | 179.3.6.171 | ProcessExited | port=443 | status=OK | severity=medium | [desktop-55.miller-gibson.com] ProcessExited status=OK src=179.3.6.171 sev=medium
+2026-03-11T12:24:02+00:00 | 57.47.247.73 | ProcessStarted | port=443 | status=OK | severity=low | [db-07.trujillo.net] ProcessStarted status=OK src=57.47.247.73 sev=low action=auto-remediation
+2026-02-20T14:00:42+00:00 | 192.112.248.249 | LoginFailed | port=443 | status=WARN | severity=low | [srv-70.watson.net] LoginFailed status=WARN src=192.112.248.249 sev=low
+2025-12-18T01:01:24+00:00 | 136.37.233.246 | DiskUsageHigh | port=22 | status=ERROR | severity=high | [db-27.page.biz] DiskUsageHigh status=ERROR src=136.37.233.246 sev=high noise:zm94
+2026-02-07T10:21:51+00:00 | 154.174.79.81 | CPUUsageHigh | port=22 | status=WARN | severity=low | [laptop-93.hernandez.org] CPUUsageHigh status=WARN src=154.174.79.81 sev=low
+2025-12-31T01:04:27+00:00 | 205.245.129.141 | ProcessStarted | port=22 | status=OK | severity=low | [desktop-55.miller-gibson.com] ProcessStarted status=OK src=205.245.129.141 sev=low
+2025-12-30T09:34:58+00:00 | 179.255.84.145 | LoginSuccess | port=22 | status=WARN | severity=low | [desktop-15.sandoval.com] LoginSuccess status=WARN src=179.255.84.145 sev=low
+2025-12-17T17:37:36+00:00 | 38.253.127.209 | LoginFailed | port=0 | status=WARN | severity=low | [lt-86.obrien.com] LoginFailed status=WARN src=38.253.127.209 sev=low
+2026-01-06T04:25:45+00:00 | 172.105.223.214 | ServiceRestarted | port=22 | status=OK | severity=high | [srv-01.norman-mills.com] ServiceRestarted status=OK src=172.105.223.214 sev=high
+2026-01-17T13:42:01+00:00 | 197.20.120.163 | ProcessStarted | port=0 | status=OK | severity=medium | [web-56.perez.com] ProcessStarted status=OK src=197.20.120.163 sev=medium action=auto-remediation
+2026-01-27T14:28:01+00:00 | 219.83.119.113 | DiskUsageHigh | port=22 | status=ERROR | severity=low | [web-55.moore.info] DiskUsageHigh status=ERROR src=219.83.119.113 sev=low action=auto-remediation
+2025-12-16T00:18:51+00:00 | 163.44.148.171 | LoginSuccess | port=443 | status=OK | severity=medium | [db-20.powers.com] LoginSuccess status=OK src=163.44.148.171 sev=medium noise:du02 action=auto-remediation
+2026-02-19T08:08:34+00:00 | 145.80.99.220 | ProcessExited | port=80 | status=OK | severity=medium | [srv-86.pratt.com] ProcessExited status=OK src=145.80.99.220 sev=medium noise:rr32
+2026-03-06T18:36:25+00:00 | 174.164.53.163 | LoginSuccess | port=443 | status=OK | severity=high | [lt-30.moore.com] LoginSuccess status=OK src=174.164.53.163 sev=high
+2026-01-29T20:42:35+00:00 | 110.150.196.50 | ProcessStarted | port=0 | status=WARN | severity=high | [lt-17.kelly-wood.biz] ProcessStarted status=WARN src=110.150.196.50 sev=high action=auto-remediation
+2025-12-10T13:32:54+00:00 | 181.183.30.109 | CPUUsageHigh | port=0 | status=ERROR | severity=low | [web-98.gonzalez.net] CPUUsageHigh status=ERROR src=181.183.30.109 sev=low action=auto-remediation
+2026-03-09T09:59:46+00:00 | 159.45.189.152 | MemoryPressure | port=80 | status=ERROR | severity=medium | [db-37.dunlap.biz] MemoryPressure status=ERROR src=159.45.189.152 sev=medium action=auto-remediation
+2026-02-18T14:42:35+00:00 | 145.173.136.217 | CPUUsageHigh | port=80 | status=ERROR | severity=medium | [web-49.jennings.net] CPUUsageHigh status=ERROR src=145.173.136.217 sev=medium action=auto-remediation
+2025-12-19T01:46:45+00:00 | 208.55.245.250 | ServiceRestarted | port=0 | status=WARN | severity=high | [srv-06.romero.net] ServiceRestarted status=WARN src=208.55.245.250 sev=high action=auto-remediation
+2026-02-15T01:33:50+00:00 | 81.212.118.224 | MemoryPressure | port=0 | status=ERROR | severity=high | [web-99.ramirez.com] MemoryPressure status=ERROR src=81.212.118.224 sev=high
+2026-03-09T22:38:16+00:00 | 77.89.112.55 | MemoryPressure | port=0 | status=WARN | severity=medium | [email-62.copeland-rivera.biz] MemoryPressure status=WARN src=77.89.112.55 sev=medium noise:fq13
+2025-12-10T04:30:57+00:00 | 219.55.202.212 | CPUUsageHigh | port=22 | status=ERROR | severity=low | [web-41.patel.com] CPUUsageHigh status=ERROR src=219.55.202.212 sev=low action=auto-remediation
+2026-01-08T20:24:40+00:00 | 223.200.123.8 | DiskUsageHigh | port=22 | status=WARN | severity=medium | [laptop-93.nicholson.com] DiskUsageHigh status=WARN src=223.200.123.8 sev=medium
+2026-03-08T02:45:14+00:00 | 96.56.242.155 | ServiceRestarted | port=22 | status=OK | severity=medium | [web-94.harris.org] ServiceRestarted status=OK src=96.56.242.155 sev=medium
+2026-03-11T20:12:04+00:00 | 160.253.35.237 | ServiceRestarted | port=80 | status=OK | severity=low | [db-07.trujillo.net] ServiceRestarted status=OK src=160.253.35.237 sev=low
+2025-12-04T21:00:01+00:00 | 204.155.149.94 | ProcessExited | port=22 | status=OK | severity=low | [laptop-20.day.biz] ProcessExited status=OK src=204.155.149.94 sev=low
+2025-12-26T17:32:05+00:00 | 119.84.177.228 | ProcessExited | port=22 | status=OK | severity=medium | [web-98.gonzalez.net] ProcessExited status=OK src=119.84.177.228 sev=medium action=auto-remediation
+2026-01-10T19:59:27+00:00 | 173.59.71.88 | ProcessExited | port=22 | status=OK | severity=medium | [laptop-67.dunlap.info] ProcessExited status=OK src=173.59.71.88 sev=medium
+2025-12-22T14:36:08+00:00 | 164.188.126.67 | DiskUsageHigh | port=80 | status=WARN | severity=medium | [desktop-59.cantu.info] DiskUsageHigh status=WARN src=164.188.126.67 sev=medium
+2026-01-25T23:58:51+00:00 | 153.17.179.141 | LoginSuccess | port=80 | status=OK | severity=medium | [srv-06.romero.net] LoginSuccess status=OK src=153.17.179.141 sev=medium noise:sv61
+2026-01-21T11:39:43+00:00 | 73.100.23.2 | LoginFailed | port=0 | status=DENIED | severity=high | [db-22.hodge.org] LoginFailed status=DENIED src=73.100.23.2 sev=high noise:zz97
+2026-01-08T13:57:52+00:00 | 169.183.254.235 | ProcessStarted | port=22 | status=OK | severity=medium | [lt-93.mcgrath-parks.com] ProcessStarted status=OK src=169.183.254.235 sev=medium
+2026-02-06T15:39:33+00:00 | 76.152.67.122 | LoginFailed | port=22 | status=WARN | severity=low | [laptop-93.hernandez.org] LoginFailed status=WARN src=76.152.67.122 sev=low noise:cu60
+2026-03-12T08:04:51+00:00 | 135.57.45.230 | LoginSuccess | port=443 | status=OK | severity=medium | [lt-08.singh.com] LoginSuccess status=OK src=135.57.45.230 sev=medium noise:ka00
+2026-03-02T21:55:06+00:00 | 170.20.132.2 | CPUUsageHigh | port=80 | status=WARN | severity=medium | [email-28.edwards.com] CPUUsageHigh status=WARN src=170.20.132.2 sev=medium
+2026-02-08T00:03:37+00:00 | 177.91.220.32 | CPUUsageHigh | port=443 | status=WARN | severity=medium | [laptop-77.robles-mills.com] CPUUsageHigh status=WARN src=177.91.220.32 sev=medium
+2026-01-27T02:41:22+00:00 | 32.168.38.78 | LoginSuccess | port=22 | status=WARN | severity=low | [desktop-55.miller-gibson.com] LoginSuccess status=WARN src=32.168.38.78 sev=low noise:bg98
+2025-12-28T01:08:40+00:00 | 83.6.32.95 | ServiceRestarted | port=80 | status=OK | severity=medium | [db-20.powers.com] ServiceRestarted status=OK src=83.6.32.95 sev=medium noise:aj47
+2026-03-19T21:31:49+00:00 | 180.166.240.61 | MemoryPressure | port=80 | status=ERROR | severity=high | [email-45.jenkins-flynn.biz] MemoryPressure status=ERROR src=180.166.240.61 sev=high
+2026-02-20T02:27:38+00:00 | 83.208.130.247 | MemoryPressure | port=22 | status=WARN | severity=medium | [desktop-55.miller-gibson.com] MemoryPressure status=WARN src=83.208.130.247 sev=medium noise:kc29
+2025-12-24T08:12:47+00:00 | 183.106.205.166 | CPUUsageHigh | port=443 | status=WARN | severity=low | [email-62.copeland-rivera.biz] CPUUsageHigh status=WARN src=183.106.205.166 sev=low
+2026-01-05T04:52:54+00:00 | 178.63.13.155 | ServiceRestarted | port=0 | status=OK | severity=high | [web-99.ramirez.com] ServiceRestarted status=OK src=178.63.13.155 sev=high noise:gz32
+2025-12-05T09:35:38+00:00 | 148.203.150.40 | ServiceRestarted | port=0 | status=OK | severity=low | [db-07.trujillo.net] ServiceRestarted status=OK src=148.203.150.40 sev=low
+2026-01-22T01:23:28+00:00 | 211.63.216.141 | ServiceRestarted | port=22 | status=WARN | severity=high | [web-97.barber-johnson.net] ServiceRestarted status=WARN src=211.63.216.141 sev=high
+2026-03-05T07:35:42+00:00 | 137.247.229.189 | CPUUsageHigh | port=80 | status=WARN | severity=medium | [laptop-32.beard.com] CPUUsageHigh status=WARN src=137.247.229.189 sev=medium
+2026-01-19T20:48:23+00:00 | 160.155.137.139 | MemoryPressure | port=443 | status=WARN | severity=low | [db-27.page.biz] MemoryPressure status=WARN src=160.155.137.139 sev=low
+2026-03-08T16:51:35+00:00 | 128.149.33.125 | MemoryPressure | port=0 | status=WARN | severity=medium | [email-34.morales-mack.com] MemoryPressure status=WARN src=128.149.33.125 sev=medium noise:uq04
+2026-02-08T03:44:07+00:00 | 201.136.69.21 | LoginFailed | port=443 | status=WARN | severity=medium | [lt-08.singh.com] LoginFailed status=WARN src=201.136.69.21 sev=medium
+2025-12-30T00:17:03+00:00 | 30.160.4.22 | ServiceRestarted | port=0 | status=OK | severity=medium | [srv-60.robinson-keller.com] ServiceRestarted status=OK src=30.160.4.22 sev=medium
+2026-01-10T15:45:03+00:00 | 36.11.129.61 | ProcessExited | port=22 | status=WARN | severity=high | [db-08.ramirez.com] ProcessExited status=WARN src=36.11.129.61 sev=high
+2026-01-26T01:10:56+00:00 | 195.105.62.137 | ServiceRestarted | port=443 | status=OK | severity=medium | [web-49.jennings.net] ServiceRestarted status=OK src=195.105.62.137 sev=medium
+2026-02-04T07:30:51+00:00 | 149.55.108.249 | LoginFailed | port=443 | status=WARN | severity=low | [srv-86.pratt.com] LoginFailed status=WARN src=149.55.108.249 sev=low noise:hj75
+2026-01-01T11:48:06+00:00 | 101.166.12.107 | ServiceRestarted | port=80 | status=WARN | severity=high | [laptop-67.dunlap.info] ServiceRestarted status=WARN src=101.166.12.107 sev=high noise:vv15 action=auto-remediation
+2025-12-06T16:29:19+00:00 | 146.175.188.232 | CPUUsageHigh | port=80 | status=WARN | severity=medium | [db-37.dunlap.biz] CPUUsageHigh status=WARN src=146.175.188.232 sev=medium noise:ln46
+2026-02-16T11:47:40+00:00 | 74.155.139.62 | CPUUsageHigh | port=80 | status=WARN | severity=medium | [web-49.jennings.net] CPUUsageHigh status=WARN src=74.155.139.62 sev=medium
+2026-01-26T03:40:57+00:00 | 18.119.207.57 | LoginSuccess | port=80 | status=WARN | severity=low | [desktop-48.nelson.com] LoginSuccess status=WARN src=18.119.207.57 sev=low noise:rj63
+2026-01-02T22:12:05+00:00 | 134.149.244.170 | MemoryPressure | port=80 | status=WARN | severity=medium | [desktop-08.powell.com] MemoryPressure status=WARN src=134.149.244.170 sev=medium
+2026-02-05T01:17:41+00:00 | 208.6.88.142 | DiskUsageHigh | port=80 | status=WARN | severity=medium | [laptop-67.dunlap.info] DiskUsageHigh status=WARN src=208.6.88.142 sev=medium noise:hf69
+2025-12-02T22:32:11+00:00 | 134.187.87.78 | ProcessStarted | port=443 | status=OK | severity=medium | [web-99.davenport.com] ProcessStarted status=OK src=134.187.87.78 sev=medium
+2025-12-27T14:09:40+00:00 | 204.247.145.202 | CPUUsageHigh | port=443 | status=WARN | severity=low | [srv-60.robinson-keller.com] CPUUsageHigh status=WARN src=204.247.145.202 sev=low
+2025-12-03T14:21:15+00:00 | 204.117.247.223 | LoginSuccess | port=80 | status=OK | severity=medium | [web-97.barber-johnson.net] LoginSuccess status=OK src=204.117.247.223 sev=medium
+2026-03-10T13:42:48+00:00 | 146.96.228.149 | MemoryPressure | port=0 | status=ERROR | severity=high | [db-22.hodge.org] MemoryPressure status=ERROR src=146.96.228.149 sev=high
+2026-02-11T12:45:46+00:00 | 46.32.79.130 | LoginSuccess | port=0 | status=OK | severity=medium | [web-01.crawford.com] LoginSuccess status=OK src=46.32.79.130 sev=medium noise:fl00
+2025-12-04T10:29:05+00:00 | 92.2.115.115 | ServiceRestarted | port=0 | status=OK | severity=low | [desktop-15.sandoval.com] ServiceRestarted status=OK src=92.2.115.115 sev=low
+2025-12-16T10:44:03+00:00 | 144.138.166.206 | ProcessExited | port=22 | status=OK | severity=low | [db-01.bell-kaiser.com] ProcessExited status=OK src=144.138.166.206 sev=low
+2026-02-08T19:12:50+00:00 | 215.146.122.182 | LoginSuccess | port=0 | status=OK | severity=medium | [desktop-98.nelson.com] LoginSuccess status=OK src=215.146.122.182 sev=medium
+2026-03-13T06:38:14+00:00 | 52.12.103.13 | CPUUsageHigh | port=443 | status=ERROR | severity=high | [web-41.cross.org] CPUUsageHigh status=ERROR src=52.12.103.13 sev=high
+2026-01-17T00:15:43+00:00 | 33.3.168.3 | ProcessStarted | port=80 | status=WARN | severity=high | [lt-08.singh.com] ProcessStarted status=WARN src=33.3.168.3 sev=high
+2025-12-27T20:35:29+00:00 | 203.198.37.24 | MemoryPressure | port=80 | status=WARN | severity=low | [desktop-83.mcdowell-leach.com] MemoryPressure status=WARN src=203.198.37.24 sev=low noise:np51
+2026-02-16T20:35:17+00:00 | 152.144.93.247 | CPUUsageHigh | port=80 | status=WARN | severity=low | [desktop-59.cantu.info] CPUUsageHigh status=WARN src=152.144.93.247 sev=low noise:gt33
+2026-03-10T03:13:38+00:00 | 216.34.18.140 | ProcessStarted | port=0 | status=OK | severity=low | [lt-82.francis-hall.com] ProcessStarted status=OK src=216.34.18.140 sev=low
+2026-02-11T09:45:29+00:00 | 168.240.133.43 | ServiceRestarted | port=80 | status=OK | severity=high | [lt-93.mcgrath-parks.com] ServiceRestarted status=OK src=168.240.133.43 sev=high noise:bh95
+2025-12-15T05:00:54+00:00 | 93.243.116.162 | CPUUsageHigh | port=80 | status=WARN | severity=low | [email-62.copeland-rivera.biz] CPUUsageHigh status=WARN src=93.243.116.162 sev=low
+2026-01-23T15:22:23+00:00 | 182.129.195.137 | LoginSuccess | port=80 | status=OK | severity=medium | [web-56.perez.com] LoginSuccess status=OK src=182.129.195.137 sev=medium action=auto-remediation
+2026-02-08T02:24:46+00:00 | 214.9.211.162 | ProcessExited | port=443 | status=OK | severity=medium | [desktop-59.cantu.info] ProcessExited status=OK src=214.9.211.162 sev=medium noise:vi56
+2026-03-01T01:12:29+00:00 | 187.226.114.58 | ProcessExited | port=22 | status=OK | severity=low | [web-56.perez.com] ProcessExited status=OK src=187.226.114.58 sev=low
+2025-12-11T05:59:10+00:00 | 76.215.149.219 | ProcessExited | port=22 | status=OK | severity=low | [desktop-59.cantu.info] ProcessExited status=OK src=76.215.149.219 sev=low
+2026-02-07T18:51:44+00:00 | 215.208.76.41 | ProcessExited | port=0 | status=OK | severity=medium | [desktop-55.miller-gibson.com] ProcessExited status=OK src=215.208.76.41 sev=medium noise:ut55
+2026-01-25T19:56:53+00:00 | 53.242.44.234 | DiskUsageHigh | port=80 | status=WARN | severity=medium | [web-56.perez.com] DiskUsageHigh status=WARN src=53.242.44.234 sev=medium
+2026-03-12T08:32:25+00:00 | 210.116.67.225 | ProcessStarted | port=22 | status=OK | severity=low | [email-62.copeland-rivera.biz] ProcessStarted status=OK src=210.116.67.225 sev=low noise:ha34
+2025-12-05T06:30:30+00:00 | 54.26.255.40 | ServiceRestarted | port=22 | status=OK | severity=high | [web-56.perez.com] ServiceRestarted status=OK src=54.26.255.40 sev=high
+2026-02-11T17:45:11+00:00 | 170.71.68.30 | LoginSuccess | port=80 | status=WARN | severity=low | [db-01.bell-kaiser.com] LoginSuccess status=WARN src=170.71.68.30 sev=low
+2025-12-03T21:41:08+00:00 | 210.222.93.239 | CPUUsageHigh | port=80 | status=ERROR | severity=high | [web-97.barber-johnson.net] CPUUsageHigh status=ERROR src=210.222.93.239 sev=high
+2025-12-07T15:36:30+00:00 | 180.140.141.9 | DiskUsageHigh | port=0 | status=WARN | severity=low | [web-99.davenport.com] DiskUsageHigh status=WARN src=180.140.141.9 sev=low
+2026-02-11T05:23:32+00:00 | 100.215.143.253 | ServiceRestarted | port=0 | status=OK | severity=medium | [lt-09.scott-lawson.org] ServiceRestarted status=OK src=100.215.143.253 sev=medium
+2026-02-21T03:38:05+00:00 | 213.99.165.8 | ProcessStarted | port=443 | status=OK | severity=low | [db-27.page.biz] ProcessStarted status=OK src=213.99.165.8 sev=low noise:jo60
+2026-01-03T06:49:54+00:00 | 90.194.73.2 | ProcessStarted | port=22 | status=OK | severity=low | [laptop-67.dunlap.info] ProcessStarted status=OK src=90.194.73.2 sev=low
+2026-01-04T03:01:15+00:00 | 55.84.17.230 | CPUUsageHigh | port=22 | status=ERROR | severity=low | [email-34.morales-mack.com] CPUUsageHigh status=ERROR src=55.84.17.230 sev=low action=auto-remediation
+2026-03-16T03:33:22+00:00 | 21.53.159.208 | ProcessExited | port=22 | status=OK | severity=medium | [srv-60.robinson-keller.com] ProcessExited status=OK src=21.53.159.208 sev=medium noise:sa31
+2026-01-31T02:42:48+00:00 | 42.249.205.92 | ServiceRestarted | port=80 | status=WARN | severity=high | [db-08.ramirez.com] ServiceRestarted status=WARN src=42.249.205.92 sev=high
+2026-01-01T15:35:31+00:00 | 206.2.48.254 | ProcessExited | port=0 | status=WARN | severity=high | [desktop-15.myers.com] ProcessExited status=WARN src=206.2.48.254 sev=high action=auto-remediation
+2026-02-24T09:12:56+00:00 | 212.3.109.253 | CPUUsageHigh | port=80 | status=WARN | severity=medium | [srv-01.norman-mills.com] CPUUsageHigh status=WARN src=212.3.109.253 sev=medium
+2026-02-22T03:34:30+00:00 | 214.234.251.100 | LoginSuccess | port=0 | status=OK | severity=medium | [db-22.hodge.org] LoginSuccess status=OK src=214.234.251.100 sev=medium action=auto-remediation
+2025-12-25T07:40:06+00:00 | 219.213.11.176 | ServiceRestarted | port=80 | status=OK | severity=high | [laptop-93.nicholson.com] ServiceRestarted status=OK src=219.213.11.176 sev=high
+2026-03-10T03:55:37+00:00 | 153.79.184.136 | DiskUsageHigh | port=443 | status=WARN | severity=medium | [desktop-95.flores-long.com] DiskUsageHigh status=WARN src=153.79.184.136 sev=medium
+2025-12-16T06:41:08+00:00 | 209.16.198.91 | ServiceRestarted | port=443 | status=WARN | severity=high | [email-62.copeland-rivera.biz] ServiceRestarted status=WARN src=209.16.198.91 sev=high
+2025-12-15T00:00:31+00:00 | 166.135.225.221 | ServiceRestarted | port=0 | status=OK | severity=low | [web-01.crawford.com] ServiceRestarted status=OK src=166.135.225.221 sev=low noise:ux06
+2025-12-25T05:39:23+00:00 | 98.221.20.140 | MemoryPressure | port=80 | status=ERROR | severity=high | [db-22.hodge.org] MemoryPressure status=ERROR src=98.221.20.140 sev=high noise:mq99
+2026-03-01T20:22:07+00:00 | 126.22.36.17 | LoginSuccess | port=80 | status=OK | severity=medium | [desktop-98.nelson.com] LoginSuccess status=OK src=126.22.36.17 sev=medium
+2026-02-14T17:54:31+00:00 | 221.130.172.244 | DiskUsageHigh | port=443 | status=WARN | severity=medium | [web-41.patel.com] DiskUsageHigh status=WARN src=221.130.172.244 sev=medium noise:zu05
+2026-03-11T20:19:46+00:00 | 199.14.160.92 | ProcessExited | port=80 | status=OK | severity=medium | [web-01.lindsey-johnson.com] ProcessExited status=OK src=199.14.160.92 sev=medium
+2026-01-30T13:50:39+00:00 | 85.35.53.58 | ProcessExited | port=22 | status=OK | severity=medium | [db-22.hodge.org] ProcessExited status=OK src=85.35.53.58 sev=medium
+2026-01-07T01:52:00+00:00 | 81.77.107.48 | LoginFailed | port=0 | status=WARN | severity=medium | [lt-31.lane-sanchez.com] LoginFailed status=WARN src=81.77.107.48 sev=medium
+2026-01-22T01:08:42+00:00 | 122.15.105.151 | ProcessExited | port=0 | status=OK | severity=medium | [db-37.sherman.info] ProcessExited status=OK src=122.15.105.151 sev=medium
+2026-03-22T19:18:43+00:00 | 194.114.24.146 | DiskUsageHigh | port=80 | status=ERROR | severity=high | [laptop-93.nicholson.com] DiskUsageHigh status=ERROR src=194.114.24.146 sev=high
+2026-02-17T19:27:00+00:00 | 216.58.14.81 | ServiceRestarted | port=0 | status=OK | severity=medium | [lt-93.williams-figueroa.biz] ServiceRestarted status=OK src=216.58.14.81 sev=medium
+2025-12-29T22:18:26+00:00 | 99.205.32.134 | MemoryPressure | port=80 | status=WARN | severity=low | [lt-93.mcgrath-parks.com] MemoryPressure status=WARN src=99.205.32.134 sev=low
+2026-01-30T16:50:13+00:00 | 100.156.241.94 | DiskUsageHigh | port=22 | status=WARN | severity=medium | [laptop-32.beard.com] DiskUsageHigh status=WARN src=100.156.241.94 sev=medium
+2026-02-26T09:23:32+00:00 | 67.14.251.166 | DiskUsageHigh | port=443 | status=WARN | severity=medium | [web-98.gonzalez.net] DiskUsageHigh status=WARN src=67.14.251.166 sev=medium
+2026-01-26T00:15:02+00:00 | 53.13.0.206 | LoginFailed | port=0 | status=WARN | severity=medium | [web-97.barber-johnson.net] LoginFailed status=WARN src=53.13.0.206 sev=medium
+2026-01-07T09:49:24+00:00 | 80.180.52.214 | CPUUsageHigh | port=443 | status=WARN | severity=low | [desktop-59.cantu.info] CPUUsageHigh status=WARN src=80.180.52.214 sev=low
+2025-12-12T00:30:24+00:00 | 99.45.137.227 | ProcessExited | port=80 | status=OK | severity=medium | [srv-60.robinson-keller.com] ProcessExited status=OK src=99.45.137.227 sev=medium action=auto-remediation
+2025-12-15T09:47:45+00:00 | 156.27.247.83 | CPUUsageHigh | port=80 | status=ERROR | severity=medium | [laptop-32.beard.com] CPUUsageHigh status=ERROR src=156.27.247.83 sev=medium action=auto-remediation
+2026-03-17T21:16:53+00:00 | 197.35.104.101 | ProcessExited | port=443 | status=OK | severity=medium | [web-98.gonzalez.net] ProcessExited status=OK src=197.35.104.101 sev=medium
+2026-02-11T08:15:16+00:00 | 210.216.124.178 | DiskUsageHigh | port=0 | status=WARN | severity=medium | [db-37.sherman.info] DiskUsageHigh status=WARN src=210.216.124.178 sev=medium
+2025-12-10T06:10:41+00:00 | 3.151.32.250 | LoginSuccess | port=443 | status=OK | severity=medium | [laptop-93.hernandez.org] LoginSuccess status=OK src=3.151.32.250 sev=medium
+2025-12-25T07:26:49+00:00 | 180.213.250.4 | DiskUsageHigh | port=80 | status=WARN | severity=low | [web-41.cross.org] DiskUsageHigh status=WARN src=180.213.250.4 sev=low noise:up26
+2026-03-20T11:49:20+00:00 | 99.181.141.67 | CPUUsageHigh | port=22 | status=WARN | severity=low | [srv-06.romero.net] CPUUsageHigh status=WARN src=99.181.141.67 sev=low
+2026-03-14T11:26:36+00:00 | 195.210.95.53 | ProcessExited | port=443 | status=OK | severity=medium | [desktop-15.sandoval.com] ProcessExited status=OK src=195.210.95.53 sev=medium
+2026-02-02T16:05:44+00:00 | 205.61.69.226 | ServiceRestarted | port=22 | status=OK | severity=low | [laptop-67.dunlap.info] ServiceRestarted status=OK src=205.61.69.226 sev=low
+2025-12-14T23:00:12+00:00 | 215.16.66.56 | ServiceRestarted | port=22 | status=OK | severity=low | [db-07.trujillo.net] ServiceRestarted status=OK src=215.16.66.56 sev=low action=auto-remediation
+2026-03-03T14:24:18+00:00 | 177.127.162.19 | ProcessExited | port=0 | status=OK | severity=medium | [desktop-98.nelson.com] ProcessExited status=OK src=177.127.162.19 sev=medium noise:zn08
+2026-01-17T03:49:24+00:00 | 192.231.28.56 | DiskUsageHigh | port=80 | status=WARN | severity=low | [desktop-83.mcdowell-leach.com] DiskUsageHigh status=WARN src=192.231.28.56 sev=low noise:mu15
+2025-12-31T04:33:38+00:00 | 196.0.35.51 | MemoryPressure | port=22 | status=ERROR | severity=high | [db-27.page.biz] MemoryPressure status=ERROR src=196.0.35.51 sev=high noise:fg10
+2025-12-09T00:11:59+00:00 | 209.159.242.163 | LoginSuccess | port=0 | status=OK | severity=medium | [db-37.dunlap.biz] LoginSuccess status=OK src=209.159.242.163 sev=medium
+2025-12-18T15:25:02+00:00 | 208.131.11.74 | MemoryPressure | port=22 | status=ERROR | severity=high | [srv-70.watson.net] MemoryPressure status=ERROR src=208.131.11.74 sev=high noise:ai31
+2026-03-14T07:25:31+00:00 | 82.158.16.47 | ProcessExited | port=443 | status=OK | severity=low | [web-01.crawford.com] ProcessExited status=OK src=82.158.16.47 sev=low
+2026-02-25T05:51:08+00:00 | 181.82.86.1 | MemoryPressure | port=22 | status=WARN | severity=low | [desktop-55.miller-gibson.com] MemoryPressure status=WARN src=181.82.86.1 sev=low
+2026-01-17T10:46:35+00:00 | 72.176.226.139 | LoginFailed | port=443 | status=WARN | severity=low | [db-84.davis.biz] LoginFailed status=WARN src=72.176.226.139 sev=low
+2026-02-26T08:26:53+00:00 | 43.146.63.12 | MemoryPressure | port=80 | status=ERROR | severity=high | [db-37.dunlap.biz] MemoryPressure status=ERROR src=43.146.63.12 sev=high action=auto-remediation
+2025-12-09T22:36:21+00:00 | 82.209.171.126 | ProcessExited | port=80 | status=OK | severity=medium | [srv-71.lutz.com] ProcessExited status=OK src=82.209.171.126 sev=medium noise:xi52
+2026-03-05T13:20:47+00:00 | 206.201.199.224 | LoginSuccess | port=80 | status=OK | severity=medium | [desktop-98.nelson.com] LoginSuccess status=OK src=206.201.199.224 sev=medium
+2026-01-23T08:58:14+00:00 | 166.49.121.254 | ProcessStarted | port=0 | status=OK | severity=low | [db-84.davis.biz] ProcessStarted status=OK src=166.49.121.254 sev=low noise:wi77
+2025-12-20T12:47:43+00:00 | 219.209.53.81 | LoginSuccess | port=22 | status=WARN | severity=low | [lt-09.scott-lawson.org] LoginSuccess status=WARN src=219.209.53.81 sev=low
+2026-03-08T03:24:06+00:00 | 207.158.99.148 | DiskUsageHigh | port=22 | status=ERROR | severity=high | [web-55.moore.info] DiskUsageHigh status=ERROR src=207.158.99.148 sev=high action=auto-remediation
+2026-01-19T11:48:05+00:00 | 176.45.69.190 | LoginSuccess | port=80 | status=WARN | severity=low | [web-98.gonzalez.net] LoginSuccess status=WARN src=176.45.69.190 sev=low noise:og75
+2026-01-30T18:23:19+00:00 | 222.227.192.121 | ProcessExited | port=443 | status=WARN | severity=high | [lt-81.keller-murillo.com] ProcessExited status=WARN src=222.227.192.121 sev=high noise:ge84
+2025-12-15T18:27:38+00:00 | 205.123.153.143 | ServiceRestarted | port=22 | status=OK | severity=high | [db-01.bell-kaiser.com] ServiceRestarted status=OK src=205.123.153.143 sev=high noise:so71
+2025-12-13T22:53:12+00:00 | 207.35.157.153 | LoginSuccess | port=22 | status=WARN | severity=low | [desktop-95.flores-long.com] LoginSuccess status=WARN src=207.35.157.153 sev=low noise:oe88 action=auto-remediation
+2026-03-05T10:44:31+00:00 | 120.191.245.126 | LoginSuccess | port=443 | status=WARN | severity=low | [db-08.ramirez.com] LoginSuccess status=WARN src=120.191.245.126 sev=low
+2026-01-17T02:17:13+00:00 | 216.172.93.242 | LoginFailed | port=22 | status=DENIED | severity=medium | [db-08.ramirez.com] LoginFailed status=DENIED src=216.172.93.242 sev=medium action=auto-remediation
+2026-01-08T01:07:39+00:00 | 20.225.89.155 | MemoryPressure | port=0 | status=WARN | severity=medium | [lt-93.mcgrath-parks.com] MemoryPressure status=WARN src=20.225.89.155 sev=medium
+2025-12-27T13:20:01+00:00 | 77.13.141.95 | CPUUsageHigh | port=80 | status=WARN | severity=low | [desktop-83.mcdowell-leach.com] CPUUsageHigh status=WARN src=77.13.141.95 sev=low noise:bz90
+2026-01-09T21:59:01+00:00 | 133.135.210.89 | ServiceRestarted | port=80 | status=OK | severity=medium | [srv-06.romero.net] ServiceRestarted status=OK src=133.135.210.89 sev=medium
+2025-12-20T16:35:10+00:00 | 7.35.67.97 | LoginSuccess | port=22 | status=OK | severity=high | [db-37.sherman.info] LoginSuccess status=OK src=7.35.67.97 sev=high
+2026-01-22T22:25:56+00:00 | 173.232.178.145 | LoginSuccess | port=443 | status=OK | severity=high | [lt-81.keller-murillo.com] LoginSuccess status=OK src=173.232.178.145 sev=high
+2026-01-16T01:27:19+00:00 | 120.172.145.166 | ServiceRestarted | port=0 | status=OK | severity=low | [db-20.powers.com] ServiceRestarted status=OK src=120.172.145.166 sev=low
+2026-03-22T22:13:17+00:00 | 201.0.19.224 | LoginFailed | port=80 | status=WARN | severity=medium | [web-56.perez.com] LoginFailed status=WARN src=201.0.19.224 sev=medium
+2025-12-25T09:44:55+00:00 | 40.34.68.224 | ServiceRestarted | port=22 | status=OK | severity=medium | [web-98.gonzalez.net] ServiceRestarted status=OK src=40.34.68.224 sev=medium
+2026-02-09T05:40:32+00:00 | 4.88.234.249 | ProcessStarted | port=0 | status=OK | severity=medium | [desktop-59.cantu.info] ProcessStarted status=OK src=4.88.234.249 sev=medium noise:as47
+2026-02-28T01:42:46+00:00 | 7.141.34.125 | ProcessExited | port=80 | status=OK | severity=low | [srv-06.romero.net] ProcessExited status=OK src=7.141.34.125 sev=low
+2026-01-14T09:08:27+00:00 | 81.28.168.60 | LoginFailed | port=22 | status=DENIED | severity=medium | [srv-86.pratt.com] LoginFailed status=DENIED src=81.28.168.60 sev=medium action=auto-remediation
+2026-01-04T06:49:04+00:00 | 205.8.40.40 | DiskUsageHigh | port=0 | status=WARN | severity=medium | [lt-17.kelly-wood.biz] DiskUsageHigh status=WARN src=205.8.40.40 sev=medium
+2026-01-26T19:57:47+00:00 | 121.79.204.23 | LoginFailed | port=0 | status=WARN | severity=low | [desktop-98.nelson.com] LoginFailed status=WARN src=121.79.204.23 sev=low
+2025-12-02T18:32:32+00:00 | 165.122.59.52 | MemoryPressure | port=80 | status=ERROR | severity=medium | [srv-71.lutz.com] MemoryPressure status=ERROR src=165.122.59.52 sev=medium action=auto-remediation
+2026-03-05T23:43:09+00:00 | 167.31.158.169 | LoginSuccess | port=80 | status=WARN | severity=low | [lt-15.gonzales.com] LoginSuccess status=WARN src=167.31.158.169 sev=low
+2026-03-10T09:18:04+00:00 | 215.137.149.85 | CPUUsageHigh | port=80 | status=WARN | severity=medium | [srv-01.norman-mills.com] CPUUsageHigh status=WARN src=215.137.149.85 sev=medium
+2026-03-16T09:09:31+00:00 | 196.48.184.248 | DiskUsageHigh | port=443 | status=WARN | severity=medium | [lt-82.francis-hall.com] DiskUsageHigh status=WARN src=196.48.184.248 sev=medium
+2025-12-09T17:41:25+00:00 | 95.173.68.16 | MemoryPressure | port=443 | status=WARN | severity=low | [desktop-15.myers.com] MemoryPressure status=WARN src=95.173.68.16 sev=low
+2025-12-23T10:31:08+00:00 | 199.40.135.248 | CPUUsageHigh | port=0 | status=WARN | severity=low | [web-98.gonzalez.net] CPUUsageHigh status=WARN src=199.40.135.248 sev=low
+2026-03-19T12:50:21+00:00 | 187.206.149.12 | ProcessStarted | port=80 | status=OK | severity=low | [laptop-20.day.biz] ProcessStarted status=OK src=187.206.149.12 sev=low
+2026-01-08T18:29:04+00:00 | 165.167.144.213 | ProcessExited | port=22 | status=OK | severity=medium | [db-22.hodge.org] ProcessExited status=OK src=165.167.144.213 sev=medium
+2026-02-13T19:26:24+00:00 | 155.229.223.151 | CPUUsageHigh | port=0 | status=WARN | severity=medium | [lt-15.gonzales.com] CPUUsageHigh status=WARN src=155.229.223.151 sev=medium
+2025-12-31T09:51:26+00:00 | 182.82.206.22 | ServiceRestarted | port=443 | status=OK | severity=medium | [desktop-59.cantu.info] ServiceRestarted status=OK src=182.82.206.22 sev=medium
+2025-12-13T02:39:20+00:00 | 37.22.236.87 | DiskUsageHigh | port=22 | status=ERROR | severity=low | [email-28.edwards.com] DiskUsageHigh status=ERROR src=37.22.236.87 sev=low noise:na67 action=auto-remediation
+2026-01-03T16:50:11+00:00 | 102.94.151.21 | MemoryPressure | port=0 | status=WARN | severity=low | [srv-06.romero.net] MemoryPressure status=WARN src=102.94.151.21 sev=low noise:ak41
+2025-12-31T07:12:26+00:00 | 144.167.87.176 | LoginFailed | port=0 | status=DENIED | severity=high | [desktop-59.cantu.info] LoginFailed status=DENIED src=144.167.87.176 sev=high
+2026-02-18T06:43:05+00:00 | 147.243.91.236 | LoginFailed | port=22 | status=WARN | severity=medium | [email-28.edwards.com] LoginFailed status=WARN src=147.243.91.236 sev=medium
+2026-03-01T18:01:48+00:00 | 187.37.199.185 | LoginFailed | port=443 | status=WARN | severity=low | [laptop-67.dunlap.info] LoginFailed status=WARN src=187.37.199.185 sev=low
+2026-01-03T10:01:04+00:00 | 1.207.142.54 | ProcessExited | port=80 | status=OK | severity=medium | [laptop-77.robles-mills.com] ProcessExited status=OK src=1.207.142.54 sev=medium
+2025-12-23T05:11:41+00:00 | 202.146.104.29 | LoginSuccess | port=22 | status=OK | severity=high | [db-20.powers.com] LoginSuccess status=OK src=202.146.104.29 sev=high
+2026-01-09T22:05:16+00:00 | 206.65.188.91 | ServiceRestarted | port=0 | status=OK | severity=medium | [laptop-77.robles-mills.com] ServiceRestarted status=OK src=206.65.188.91 sev=medium
+2026-01-09T05:58:48+00:00 | 166.33.238.158 | DiskUsageHigh | port=22 | status=ERROR | severity=high | [srv-01.norman-mills.com] DiskUsageHigh status=ERROR src=166.33.238.158 sev=high
+2026-02-15T12:54:03+00:00 | 192.235.188.167 | DiskUsageHigh | port=0 | status=ERROR | severity=high | [lt-15.gonzales.com] DiskUsageHigh status=ERROR src=192.235.188.167 sev=high
+2026-01-25T10:36:57+00:00 | 189.122.144.173 | LoginFailed | port=80 | status=DENIED | severity=low | [lt-30.moore.com] LoginFailed status=DENIED src=189.122.144.173 sev=low noise:ek15 action=auto-remediation
+2026-01-20T17:40:18+00:00 | 70.19.217.229 | ServiceRestarted | port=22 | status=OK | severity=medium | [laptop-67.dunlap.info] ServiceRestarted status=OK src=70.19.217.229 sev=medium noise:wa00 action=auto-remediation
+2026-03-22T23:36:54+00:00 | 209.200.11.205 | LoginFailed | port=0 | status=WARN | severity=low | [laptop-20.day.biz] LoginFailed status=WARN src=209.200.11.205 sev=low
+2025-12-27T05:06:52+00:00 | 147.19.183.10 | MemoryPressure | port=22 | status=ERROR | severity=high | [db-84.davis.biz] MemoryPressure status=ERROR src=147.19.183.10 sev=high noise:gg09 action=auto-remediation
+2026-01-27T12:36:42+00:00 | 77.210.178.253 | ProcessStarted | port=22 | status=OK | severity=medium | [lt-17.kelly-wood.biz] ProcessStarted status=OK src=77.210.178.253 sev=medium
+2026-02-26T19:15:59+00:00 | 203.28.196.174 | LoginFailed | port=22 | status=WARN | severity=medium | [email-28.edwards.com] LoginFailed status=WARN src=203.28.196.174 sev=medium
+2025-12-01T08:24:51+00:00 | 206.183.246.20 | DiskUsageHigh | port=22 | status=WARN | severity=medium | [srv-01.norman-mills.com] DiskUsageHigh status=WARN src=206.183.246.20 sev=medium
+2026-01-12T09:03:50+00:00 | 87.171.31.16 | CPUUsageHigh | port=22 | status=WARN | severity=low | [desktop-83.mcdowell-leach.com] CPUUsageHigh status=WARN src=87.171.31.16 sev=low
+2026-02-28T08:31:07+00:00 | 64.144.68.168 | LoginSuccess | port=443 | status=WARN | severity=low | [db-08.ramirez.com] LoginSuccess status=WARN src=64.144.68.168 sev=low
+2026-02-11T06:06:37+00:00 | 164.193.99.210 | LoginFailed | port=0 | status=DENIED | severity=medium | [web-41.patel.com] LoginFailed status=DENIED src=164.193.99.210 sev=medium action=auto-remediation
+2026-01-07T04:22:42+00:00 | 132.151.131.19 | ProcessExited | port=80 | status=OK | severity=high | [web-98.gonzalez.net] ProcessExited status=OK src=132.151.131.19 sev=high
+2026-02-12T13:37:39+00:00 | 222.209.70.44 | MemoryPressure | port=443 | status=WARN | severity=medium | [lt-30.moore.com] MemoryPressure status=WARN src=222.209.70.44 sev=medium
+2026-01-11T03:36:31+00:00 | 199.75.148.61 | DiskUsageHigh | port=80 | status=WARN | severity=low | [email-45.jenkins-flynn.biz] DiskUsageHigh status=WARN src=199.75.148.61 sev=low
+2026-01-17T16:22:15+00:00 | 202.212.202.128 | LoginSuccess | port=22 | status=OK | severity=medium | [laptop-93.nicholson.com] LoginSuccess status=OK src=202.212.202.128 sev=medium
+2025-12-05T08:18:28+00:00 | 21.86.169.16 | ProcessStarted | port=22 | status=OK | severity=medium | [db-84.davis.biz] ProcessStarted status=OK src=21.86.169.16 sev=medium
+2026-03-06T06:23:09+00:00 | 202.42.200.95 | ProcessExited | port=22 | status=OK | severity=medium | [lt-93.williams-figueroa.biz] ProcessExited status=OK src=202.42.200.95 sev=medium
+2025-12-19T17:51:37+00:00 | 216.1.216.208 | LoginSuccess | port=443 | status=OK | severity=high | [desktop-98.nelson.com] LoginSuccess status=OK src=216.1.216.208 sev=high action=auto-remediation
+2026-01-02T02:05:03+00:00 | 203.199.41.78 | ProcessExited | port=0 | status=OK | severity=medium | [web-55.moore.info] ProcessExited status=OK src=203.199.41.78 sev=medium
+2025-12-25T10:54:29+00:00 | 76.24.0.138 | CPUUsageHigh | port=80 | status=WARN | severity=low | [lt-30.moore.com] CPUUsageHigh status=WARN src=76.24.0.138 sev=low
+2026-03-01T09:57:24+00:00 | 205.197.219.46 | MemoryPressure | port=80 | status=ERROR | severity=medium | [srv-86.pratt.com] MemoryPressure status=ERROR src=205.197.219.46 sev=medium action=auto-remediation
+2026-02-05T11:08:43+00:00 | 201.36.130.14 | ProcessStarted | port=0 | status=OK | severity=medium | [desktop-08.powell.com] ProcessStarted status=OK src=201.36.130.14 sev=medium
+2026-01-28T13:55:18+00:00 | 155.2.74.73 | LoginFailed | port=0 | status=WARN | severity=low | [web-97.barber-johnson.net] LoginFailed status=WARN src=155.2.74.73 sev=low
+2025-12-13T21:00:13+00:00 | 128.66.90.144 | LoginSuccess | port=80 | status=OK | severity=medium | [laptop-93.nicholson.com] LoginSuccess status=OK src=128.66.90.144 sev=medium
+2026-03-06T15:33:16+00:00 | 159.72.83.137 | DiskUsageHigh | port=443 | status=WARN | severity=low | [db-27.page.biz] DiskUsageHigh status=WARN src=159.72.83.137 sev=low
+2026-02-06T16:17:35+00:00 | 18.59.103.232 | ProcessStarted | port=0 | status=OK | severity=medium | [lt-82.francis-hall.com] ProcessStarted status=OK src=18.59.103.232 sev=medium noise:ql67
+2025-12-09T05:05:47+00:00 | 20.201.160.239 | LoginFailed | port=80 | status=WARN | severity=low | [db-84.davis.biz] LoginFailed status=WARN src=20.201.160.239 sev=low
+2026-01-12T16:18:53+00:00 | 198.105.253.242 | MemoryPressure | port=443 | status=WARN | severity=low | [desktop-15.myers.com] MemoryPressure status=WARN src=198.105.253.242 sev=low
+2026-02-14T23:27:29+00:00 | 82.26.150.173 | ProcessExited | port=22 | status=OK | severity=medium | [desktop-98.nelson.com] ProcessExited status=OK src=82.26.150.173 sev=medium action=auto-remediation
+2026-02-12T21:17:12+00:00 | 129.254.247.109 | ProcessExited | port=80 | status=OK | severity=medium | [srv-71.lutz.com] ProcessExited status=OK src=129.254.247.109 sev=medium
+2026-02-04T10:19:53+00:00 | 159.218.162.142 | MemoryPressure | port=0 | status=WARN | severity=low | [db-20.powers.com] MemoryPressure status=WARN src=159.218.162.142 sev=low noise:cw80
+2026-02-13T16:43:41+00:00 | 134.51.8.82 | ProcessExited | port=0 | status=OK | severity=medium | [email-28.edwards.com] ProcessExited status=OK src=134.51.8.82 sev=medium action=auto-remediation
+2026-03-20T12:09:25+00:00 | 65.104.202.39 | ServiceRestarted | port=80 | status=OK | severity=medium | [lt-81.keller-murillo.com] ServiceRestarted status=OK src=65.104.202.39 sev=medium
+2026-02-17T22:18:44+00:00 | 164.178.82.195 | CPUUsageHigh | port=0 | status=WARN | severity=medium | [db-01.bell-kaiser.com] CPUUsageHigh status=WARN src=164.178.82.195 sev=medium
+2026-02-10T22:25:56+00:00 | 153.177.57.215 | ProcessStarted | port=80 | status=WARN | severity=high | [web-99.ramirez.com] ProcessStarted status=WARN src=153.177.57.215 sev=high noise:qu89
+2026-01-03T18:32:17+00:00 | 200.35.227.151 | ServiceRestarted | port=0 | status=OK | severity=medium | [laptop-93.nicholson.com] ServiceRestarted status=OK src=200.35.227.151 sev=medium
+2026-01-30T21:40:04+00:00 | 183.59.158.152 | ServiceRestarted | port=443 | status=WARN | severity=high | [lt-93.williams-figueroa.biz] ServiceRestarted status=WARN src=183.59.158.152 sev=high noise:zd25
+2025-12-13T09:27:30+00:00 | 137.221.134.237 | LoginSuccess | port=22 | status=WARN | severity=low | [desktop-59.cantu.info] LoginSuccess status=WARN src=137.221.134.237 sev=low
+2026-01-31T11:33:28+00:00 | 167.204.214.122 | LoginFailed | port=22 | status=WARN | severity=medium | [lt-09.scott-lawson.org] LoginFailed status=WARN src=167.204.214.122 sev=medium
+2025-12-20T18:20:00+00:00 | 149.244.188.205 | MemoryPressure | port=80 | status=ERROR | severity=high | [desktop-95.flores-long.com] MemoryPressure status=ERROR src=149.244.188.205 sev=high noise:hs51
+2026-02-22T13:28:35+00:00 | 159.247.225.137 | ProcessStarted | port=22 | status=WARN | severity=high | [email-62.copeland-rivera.biz] ProcessStarted status=WARN src=159.247.225.137 sev=high noise:oa11 action=auto-remediation
+2025-12-22T18:26:54+00:00 | 223.233.217.174 | ProcessStarted | port=0 | status=OK | severity=low | [desktop-15.myers.com] ProcessStarted status=OK src=223.233.217.174 sev=low
+2026-02-07T12:25:01+00:00 | 71.45.98.81 | CPUUsageHigh | port=80 | status=WARN | severity=low | [db-20.powers.com] CPUUsageHigh status=WARN src=71.45.98.81 sev=low
+2026-03-22T23:14:15+00:00 | 167.93.192.159 | LoginFailed | port=443 | status=DENIED | severity=high | [web-01.lindsey-johnson.com] LoginFailed status=DENIED src=167.93.192.159 sev=high noise:wo53
+2026-03-04T03:45:45+00:00 | 193.124.44.235 | ServiceRestarted | port=443 | status=OK | severity=high | [email-62.copeland-rivera.biz] ServiceRestarted status=OK src=193.124.44.235 sev=high
+2025-12-11T03:11:18+00:00 | 110.61.28.148 | MemoryPressure | port=80 | status=WARN | severity=medium | [lt-09.scott-lawson.org] MemoryPressure status=WARN src=110.61.28.148 sev=medium
+2026-02-16T10:29:21+00:00 | 214.229.234.130 | ServiceRestarted | port=80 | status=OK | severity=low | [laptop-93.hernandez.org] ServiceRestarted status=OK src=214.229.234.130 sev=low noise:jx32
+2025-12-16T06:11:46+00:00 | 211.125.92.88 | MemoryPressure | port=80 | status=ERROR | severity=high | [desktop-08.powell.com] MemoryPressure status=ERROR src=211.125.92.88 sev=high
+2025-12-20T18:55:20+00:00 | 147.69.213.141 | LoginSuccess | port=443 | status=WARN | severity=low | [web-97.barber-johnson.net] LoginSuccess status=WARN src=147.69.213.141 sev=low
+2026-01-22T15:43:50+00:00 | 144.116.71.187 | ProcessExited | port=22 | status=WARN | severity=high | [lt-82.francis-hall.com] ProcessExited status=WARN src=144.116.71.187 sev=high
+2026-03-02T01:55:11+00:00 | 125.179.46.147 | ProcessStarted | port=443 | status=OK | severity=high | [db-01.bell-kaiser.com] ProcessStarted status=OK src=125.179.46.147 sev=high
+2026-03-08T05:29:36+00:00 | 199.211.117.94 | MemoryPressure | port=443 | status=WARN | severity=medium | [web-01.crawford.com] MemoryPressure status=WARN src=199.211.117.94 sev=medium
+2026-03-19T03:13:24+00:00 | 147.61.17.101 | MemoryPressure | port=443 | status=WARN | severity=medium | [desktop-59.cantu.info] MemoryPressure status=WARN src=147.61.17.101 sev=medium noise:vy21
+2026-03-16T20:06:14+00:00 | 201.197.150.238 | LoginSuccess | port=22 | status=WARN | severity=low | [web-49.jennings.net] LoginSuccess status=WARN src=201.197.150.238 sev=low
+2026-02-26T17:06:23+00:00 | 178.225.174.53 | CPUUsageHigh | port=0 | status=ERROR | severity=low | [web-41.cross.org] CPUUsageHigh status=ERROR src=178.225.174.53 sev=low noise:um08 action=auto-remediation
+2026-02-22T12:27:59+00:00 | 5.1.138.38 | LoginSuccess | port=22 | status=OK | severity=medium | [srv-86.pratt.com] LoginSuccess status=OK src=5.1.138.38 sev=medium
+2026-03-09T00:43:11+00:00 | 220.26.93.5 | ServiceRestarted | port=22 | status=OK | severity=medium | [desktop-59.cantu.info] ServiceRestarted status=OK src=220.26.93.5 sev=medium noise:cq32
+2026-02-05T19:25:04+00:00 | 128.253.198.114 | ProcessStarted | port=80 | status=OK | severity=medium | [web-55.moore.info] ProcessStarted status=OK src=128.253.198.114 sev=medium
+2026-03-11T11:14:28+00:00 | 101.22.25.140 | LoginFailed | port=443 | status=DENIED | severity=low | [laptop-67.dunlap.info] LoginFailed status=DENIED src=101.22.25.140 sev=low action=auto-remediation
+2026-01-16T06:38:40+00:00 | 216.149.52.153 | ProcessExited | port=443 | status=WARN | severity=high | [lt-86.obrien.com] ProcessExited status=WARN src=216.149.52.153 sev=high
+2025-12-31T15:13:53+00:00 | 207.184.192.134 | CPUUsageHigh | port=80 | status=WARN | severity=low | [lt-82.francis-hall.com] CPUUsageHigh status=WARN src=207.184.192.134 sev=low
+2025-12-19T23:15:37+00:00 | 195.51.93.131 | LoginFailed | port=443 | status=DENIED | severity=low | [srv-70.watson.net] LoginFailed status=DENIED src=195.51.93.131 sev=low action=auto-remediation
+2025-12-19T03:06:37+00:00 | 186.44.210.35 | ProcessStarted | port=22 | status=OK | severity=medium | [web-98.gonzalez.net] ProcessStarted status=OK src=186.44.210.35 sev=medium
+2026-02-26T11:40:43+00:00 | 193.83.33.125 | ProcessExited | port=80 | status=OK | severity=medium | [srv-01.norman-mills.com] ProcessExited status=OK src=193.83.33.125 sev=medium action=auto-remediation
+2025-12-09T10:34:14+00:00 | 61.67.6.22 | DiskUsageHigh | port=22 | status=WARN | severity=low | [web-41.cross.org] DiskUsageHigh status=WARN src=61.67.6.22 sev=low
+2026-02-17T09:18:40+00:00 | 203.207.79.23 | LoginSuccess | port=80 | status=OK | severity=medium | [laptop-77.robles-mills.com] LoginSuccess status=OK src=203.207.79.23 sev=medium noise:cq24
+2026-01-08T05:59:24+00:00 | 97.20.106.253 | LoginSuccess | port=0 | status=OK | severity=medium | [web-97.barber-johnson.net] LoginSuccess status=OK src=97.20.106.253 sev=medium
+2026-01-19T03:08:13+00:00 | 79.140.186.123 | LoginFailed | port=22 | status=WARN | severity=medium | [web-41.cross.org] LoginFailed status=WARN src=79.140.186.123 sev=medium noise:un25
+2025-12-05T04:24:11+00:00 | 221.187.66.73 | ProcessStarted | port=0 | status=WARN | severity=high | [web-94.harris.org] ProcessStarted status=WARN src=221.187.66.73 sev=high noise:wi22
+2026-01-12T05:39:05+00:00 | 191.97.45.59 | ProcessStarted | port=80 | status=OK | severity=high | [lt-09.scott-lawson.org] ProcessStarted status=OK src=191.97.45.59 sev=high
+2026-03-19T10:10:50+00:00 | 121.200.43.82 | LoginSuccess | port=80 | status=OK | severity=medium | [desktop-15.myers.com] LoginSuccess status=OK src=121.200.43.82 sev=medium
+2026-01-15T23:54:26+00:00 | 200.78.50.215 | ProcessExited | port=0 | status=OK | severity=high | [srv-86.pratt.com] ProcessExited status=OK src=200.78.50.215 sev=high
+2026-01-07T21:37:12+00:00 | 3.142.24.26 | LoginSuccess | port=22 | status=OK | severity=high | [desktop-53.schneider.com] LoginSuccess status=OK src=3.142.24.26 sev=high noise:rv39
+2026-03-10T05:58:32+00:00 | 176.10.121.119 | ProcessStarted | port=443 | status=OK | severity=high | [email-62.copeland-rivera.biz] ProcessStarted status=OK src=176.10.121.119 sev=high noise:ne56
+2026-01-23T23:57:49+00:00 | 91.67.153.132 | LoginSuccess | port=80 | status=OK | severity=high | [web-55.moore.info] LoginSuccess status=OK src=91.67.153.132 sev=high action=auto-remediation
+2026-01-27T21:28:59+00:00 | 211.131.127.42 | LoginFailed | port=443 | status=DENIED | severity=medium | [web-98.gonzalez.net] LoginFailed status=DENIED src=211.131.127.42 sev=medium action=auto-remediation
+2026-02-02T09:24:52+00:00 | 93.104.167.57 | MemoryPressure | port=443 | status=ERROR | severity=low | [db-20.powers.com] MemoryPressure status=ERROR src=93.104.167.57 sev=low action=auto-remediation
+2026-01-20T19:11:25+00:00 | 5.17.134.214 | CPUUsageHigh | port=80 | status=WARN | severity=low | [lt-08.singh.com] CPUUsageHigh status=WARN src=5.17.134.214 sev=low
+2026-03-18T00:18:13+00:00 | 106.154.74.207 | LoginSuccess | port=0 | status=OK | severity=medium | [web-01.crawford.com] LoginSuccess status=OK src=106.154.74.207 sev=medium noise:ak83
+2026-02-06T22:26:35+00:00 | 177.120.210.166 | DiskUsageHigh | port=0 | status=WARN | severity=low | [db-37.sherman.info] DiskUsageHigh status=WARN src=177.120.210.166 sev=low
+2025-12-08T09:54:16+00:00 | 185.255.113.203 | LoginFailed | port=22 | status=DENIED | severity=high | [lt-82.francis-hall.com] LoginFailed status=DENIED src=185.255.113.203 sev=high
+2026-02-23T11:04:13+00:00 | 168.12.60.51 | DiskUsageHigh | port=80 | status=ERROR | severity=medium | [desktop-55.miller-gibson.com] DiskUsageHigh status=ERROR src=168.12.60.51 sev=medium action=auto-remediation
+2026-01-16T04:57:54+00:00 | 150.236.88.50 | LoginSuccess | port=22 | status=OK | severity=medium | [email-34.morales-mack.com] LoginSuccess status=OK src=150.236.88.50 sev=medium
+2026-01-15T03:30:34+00:00 | 150.173.92.175 | LoginFailed | port=80 | status=WARN | severity=low | [desktop-48.nelson.com] LoginFailed status=WARN src=150.173.92.175 sev=low noise:nq33
+2026-03-15T14:25:00+00:00 | 128.196.21.156 | ServiceRestarted | port=80 | status=OK | severity=medium | [db-20.powers.com] ServiceRestarted status=OK src=128.196.21.156 sev=medium
+2026-02-11T12:48:33+00:00 | 164.238.106.95 | ProcessStarted | port=80 | status=OK | severity=low | [lt-93.mcgrath-parks.com] ProcessStarted status=OK src=164.238.106.95 sev=low
+2026-01-09T08:41:47+00:00 | 9.18.5.94 | CPUUsageHigh | port=0 | status=WARN | severity=medium | [desktop-15.myers.com] CPUUsageHigh status=WARN src=9.18.5.94 sev=medium
+2026-02-04T17:10:30+00:00 | 151.193.13.96 | LoginSuccess | port=22 | status=OK | severity=medium | [web-55.moore.info] LoginSuccess status=OK src=151.193.13.96 sev=medium
+2025-12-01T16:45:25+00:00 | 174.80.5.195 | ServiceRestarted | port=22 | status=WARN | severity=high | [web-56.perez.com] ServiceRestarted status=WARN src=174.80.5.195 sev=high action=auto-remediation
+2026-02-04T02:29:33+00:00 | 202.147.196.239 | ProcessExited | port=22 | status=OK | severity=high | [lt-82.francis-hall.com] ProcessExited status=OK src=202.147.196.239 sev=high
+2026-03-21T13:39:26+00:00 | 200.244.227.235 | ProcessStarted | port=22 | status=OK | severity=low | [email-28.edwards.com] ProcessStarted status=OK src=200.244.227.235 sev=low noise:vk80
+2026-01-06T23:41:44+00:00 | 161.13.207.205 | ServiceRestarted | port=443 | status=OK | severity=medium | [desktop-98.nelson.com] ServiceRestarted status=OK src=161.13.207.205 sev=medium action=auto-remediation
+2025-12-16T12:39:59+00:00 | 128.240.26.55 | CPUUsageHigh | port=80 | status=ERROR | severity=high | [laptop-93.nicholson.com] CPUUsageHigh status=ERROR src=128.240.26.55 sev=high noise:fe30
+2025-12-26T23:08:26+00:00 | 217.220.166.44 | LoginFailed | port=0 | status=WARN | severity=medium | [web-41.patel.com] LoginFailed status=WARN src=217.220.166.44 sev=medium
+2026-02-17T15:30:22+00:00 | 55.3.169.221 | LoginFailed | port=22 | status=DENIED | severity=medium | [web-41.cross.org] LoginFailed status=DENIED src=55.3.169.221 sev=medium action=auto-remediation
+2026-01-22T05:16:01+00:00 | 155.97.176.158 | ProcessExited | port=0 | status=OK | severity=low | [laptop-20.day.biz] ProcessExited status=OK src=155.97.176.158 sev=low
+2026-02-19T01:48:42+00:00 | 192.242.239.20 | LoginSuccess | port=0 | status=OK | severity=medium | [web-94.harris.org] LoginSuccess status=OK src=192.242.239.20 sev=medium
+2026-01-21T20:26:50+00:00 | 62.134.14.37 | LoginFailed | port=80 | status=WARN | severity=medium | [web-98.gonzalez.net] LoginFailed status=WARN src=62.134.14.37 sev=medium noise:mf35
+2026-02-24T20:13:56+00:00 | 171.11.244.113 | LoginFailed | port=0 | status=WARN | severity=low | [srv-60.robinson-keller.com] LoginFailed status=WARN src=171.11.244.113 sev=low noise:tx93
+2026-01-13T12:32:42+00:00 | 130.38.202.103 | LoginFailed | port=22 | status=WARN | severity=medium | [web-99.ramirez.com] LoginFailed status=WARN src=130.38.202.103 sev=medium noise:an33
+2026-03-04T15:52:59+00:00 | 212.251.88.129 | ServiceRestarted | port=80 | status=OK | severity=low | [web-41.cross.org] ServiceRestarted status=OK src=212.251.88.129 sev=low noise:bj54
+2026-01-11T14:43:05+00:00 | 33.34.120.22 | ServiceRestarted | port=443 | status=OK | severity=medium | [lt-82.francis-hall.com] ServiceRestarted status=OK src=33.34.120.22 sev=medium noise:fu04
+2026-01-15T06:20:03+00:00 | 172.212.253.128 | ProcessStarted | port=80 | status=OK | severity=medium | [lt-17.kelly-wood.biz] ProcessStarted status=OK src=172.212.253.128 sev=medium
+2026-03-13T06:46:13+00:00 | 203.238.86.150 | ProcessStarted | port=22 | status=OK | severity=medium | [db-01.bell-kaiser.com] ProcessStarted status=OK src=203.238.86.150 sev=medium
+2026-02-10T06:03:27+00:00 | 174.34.28.214 | DiskUsageHigh | port=80 | status=WARN | severity=medium | [desktop-55.miller-gibson.com] DiskUsageHigh status=WARN src=174.34.28.214 sev=medium
+2026-03-21T12:04:46+00:00 | 174.150.135.124 | MemoryPressure | port=0 | status=ERROR | severity=high | [desktop-15.myers.com] MemoryPressure status=ERROR src=174.150.135.124 sev=high noise:ug05
+2026-03-17T11:21:48+00:00 | 143.47.247.205 | ProcessStarted | port=22 | status=OK | severity=medium | [db-22.hodge.org] ProcessStarted status=OK src=143.47.247.205 sev=medium
+2025-12-02T02:00:55+00:00 | 205.230.148.99 | LoginFailed | port=22 | status=WARN | severity=low | [srv-86.pratt.com] LoginFailed status=WARN src=205.230.148.99 sev=low
+2025-12-02T17:50:29+00:00 | 104.72.224.70 | ServiceRestarted | port=22 | status=OK | severity=low | [web-15.white.com] ServiceRestarted status=OK src=104.72.224.70 sev=low
+2026-01-18T07:44:31+00:00 | 162.168.223.65 | ProcessStarted | port=22 | status=OK | severity=medium | [web-94.harris.org] ProcessStarted status=OK src=162.168.223.65 sev=medium action=auto-remediation
+2026-01-14T11:35:54+00:00 | 26.182.204.115 | ProcessStarted | port=80 | status=OK | severity=medium | [web-01.crawford.com] ProcessStarted status=OK src=26.182.204.115 sev=medium
+2025-12-22T01:39:19+00:00 | 170.224.172.174 | MemoryPressure | port=80 | status=ERROR | severity=low | [lt-17.kelly-wood.biz] MemoryPressure status=ERROR src=170.224.172.174 sev=low action=auto-remediation
+2026-01-08T01:55:50+00:00 | 209.237.33.36 | DiskUsageHigh | port=0 | status=WARN | severity=low | [db-37.dunlap.biz] DiskUsageHigh status=WARN src=209.237.33.36 sev=low noise:nf65
+2026-03-06T02:17:01+00:00 | 126.140.140.90 | DiskUsageHigh | port=22 | status=WARN | severity=low | [web-55.moore.info] DiskUsageHigh status=WARN src=126.140.140.90 sev=low noise:vy84
+2026-01-21T17:13:11+00:00 | 215.179.143.235 | ServiceRestarted | port=0 | status=OK | severity=medium | [desktop-48.nelson.com] ServiceRestarted status=OK src=215.179.143.235 sev=medium noise:ee41 action=auto-remediation
+2025-12-13T20:24:02+00:00 | 75.124.40.221 | LoginSuccess | port=443 | status=OK | severity=medium | [lt-26.patel.com] LoginSuccess status=OK src=75.124.40.221 sev=medium noise:br65
+2025-12-13T02:26:26+00:00 | 172.84.90.181 | LoginFailed | port=80 | status=DENIED | severity=medium | [lt-17.kelly-wood.biz] LoginFailed status=DENIED src=172.84.90.181 sev=medium action=auto-remediation
+2026-03-19T13:22:28+00:00 | 179.197.58.190 | ServiceRestarted | port=0 | status=OK | severity=medium | [lt-17.kelly-wood.biz] ServiceRestarted status=OK src=179.197.58.190 sev=medium
+2026-01-26T10:41:53+00:00 | 161.221.233.195 | CPUUsageHigh | port=443 | status=WARN | severity=medium | [laptop-77.robles-mills.com] CPUUsageHigh status=WARN src=161.221.233.195 sev=medium
+2026-01-30T13:25:20+00:00 | 81.126.115.36 | MemoryPressure | port=0 | status=WARN | severity=medium | [lt-08.singh.com] MemoryPressure status=WARN src=81.126.115.36 sev=medium
+2026-03-20T10:25:06+00:00 | 161.5.218.19 | ServiceRestarted | port=22 | status=OK | severity=medium | [desktop-83.mcdowell-leach.com] ServiceRestarted status=OK src=161.5.218.19 sev=medium noise:sp23
+2026-02-18T09:32:40+00:00 | 133.130.192.152 | CPUUsageHigh | port=80 | status=WARN | severity=low | [laptop-20.day.biz] CPUUsageHigh status=WARN src=133.130.192.152 sev=low
+2026-01-31T06:29:57+00:00 | 206.216.52.97 | ProcessExited | port=0 | status=OK | severity=medium | [email-34.morales-mack.com] ProcessExited status=OK src=206.216.52.97 sev=medium
+2026-01-14T04:20:27+00:00 | 192.175.131.152 | LoginFailed | port=80 | status=WARN | severity=medium | [db-84.davis.biz] LoginFailed status=WARN src=192.175.131.152 sev=medium
+2025-12-06T03:31:45+00:00 | 204.84.183.226 | LoginSuccess | port=22 | status=OK | severity=medium | [db-22.hodge.org] LoginSuccess status=OK src=204.84.183.226 sev=medium noise:uw60 action=auto-remediation
+2025-12-09T11:50:30+00:00 | 222.54.62.40 | LoginFailed | port=80 | status=WARN | severity=medium | [lt-93.mcgrath-parks.com] LoginFailed status=WARN src=222.54.62.40 sev=medium
+2025-12-12T11:06:37+00:00 | 22.205.80.46 | ServiceRestarted | port=22 | status=OK | severity=low | [web-41.patel.com] ServiceRestarted status=OK src=22.205.80.46 sev=low noise:gw88 action=auto-remediation
+2026-03-10T02:10:08+00:00 | 198.99.215.209 | ServiceRestarted | port=80 | status=OK | severity=high | [lt-09.scott-lawson.org] ServiceRestarted status=OK src=198.99.215.209 sev=high noise:ig62
+2026-02-07T23:12:18+00:00 | 132.221.108.204 | CPUUsageHigh | port=80 | status=WARN | severity=medium | [email-45.jenkins-flynn.biz] CPUUsageHigh status=WARN src=132.221.108.204 sev=medium
+2025-12-12T11:54:20+00:00 | 156.38.120.42 | CPUUsageHigh | port=0 | status=ERROR | severity=medium | [lt-86.obrien.com] CPUUsageHigh status=ERROR src=156.38.120.42 sev=medium noise:nb07 action=auto-remediation
+2026-01-14T21:16:48+00:00 | 202.135.206.117 | MemoryPressure | port=80 | status=WARN | severity=low | [lt-15.gonzales.com] MemoryPressure status=WARN src=202.135.206.117 sev=low
+2026-03-12T19:23:25+00:00 | 179.121.128.161 | ServiceRestarted | port=80 | status=OK | severity=low | [db-08.ramirez.com] ServiceRestarted status=OK src=179.121.128.161 sev=low
+2026-02-19T04:52:53+00:00 | 212.16.136.167 | MemoryPressure | port=22 | status=ERROR | severity=medium | [web-98.gonzalez.net] MemoryPressure status=ERROR src=212.16.136.167 sev=medium noise:wc43 action=auto-remediation
+2026-03-21T02:04:29+00:00 | 37.115.230.175 | LoginFailed | port=443 | status=DENIED | severity=medium | [desktop-15.myers.com] LoginFailed status=DENIED src=37.115.230.175 sev=medium action=auto-remediation
+2025-12-21T09:00:46+00:00 | 122.168.218.180 | MemoryPressure | port=443 | status=WARN | severity=medium | [laptop-93.nicholson.com] MemoryPressure status=WARN src=122.168.218.180 sev=medium
+2026-02-17T21:13:25+00:00 | 208.44.242.96 | CPUUsageHigh | port=80 | status=WARN | severity=low | [laptop-93.nicholson.com] CPUUsageHigh status=WARN src=208.44.242.96 sev=low
+2026-01-31T06:15:25+00:00 | 192.236.183.238 | ProcessStarted | port=22 | status=OK | severity=low | [lt-82.francis-hall.com] ProcessStarted status=OK src=192.236.183.238 sev=low
+2026-01-22T01:35:12+00:00 | 211.95.182.239 | MemoryPressure | port=443 | status=WARN | severity=medium | [lt-93.williams-figueroa.biz] MemoryPressure status=WARN src=211.95.182.239 sev=medium
+2026-02-26T04:24:20+00:00 | 17.105.193.2 | ProcessExited | port=0 | status=OK | severity=high | [lt-30.moore.com] ProcessExited status=OK src=17.105.193.2 sev=high noise:mb62
+2026-03-12T23:56:21+00:00 | 186.232.175.76 | MemoryPressure | port=0 | status=WARN | severity=medium | [lt-08.singh.com] MemoryPressure status=WARN src=186.232.175.76 sev=medium noise:up96
+2026-02-02T20:56:20+00:00 | 92.85.42.113 | LoginFailed | port=443 | status=WARN | severity=medium | [lt-30.moore.com] LoginFailed status=WARN src=92.85.42.113 sev=medium noise:rz94
+2025-12-30T01:14:34+00:00 | 161.152.163.136 | ServiceRestarted | port=0 | status=OK | severity=medium | [laptop-77.robles-mills.com] ServiceRestarted status=OK src=161.152.163.136 sev=medium noise:mu47
+2026-01-03T23:08:41+00:00 | 223.238.188.58 | DiskUsageHigh | port=80 | status=ERROR | severity=high | [web-41.patel.com] DiskUsageHigh status=ERROR src=223.238.188.58 sev=high action=auto-remediation
+2026-01-28T09:40:52+00:00 | 81.43.66.52 | CPUUsageHigh | port=0 | status=ERROR | severity=medium | [desktop-55.miller-gibson.com] CPUUsageHigh status=ERROR src=81.43.66.52 sev=medium action=auto-remediation
+2026-02-28T19:55:02+00:00 | 203.108.151.31 | DiskUsageHigh | port=80 | status=ERROR | severity=high | [srv-70.watson.net] DiskUsageHigh status=ERROR src=203.108.151.31 sev=high
+2026-03-02T03:17:37+00:00 | 215.175.77.230 | ProcessStarted | port=80 | status=OK | severity=low | [laptop-32.beard.com] ProcessStarted status=OK src=215.175.77.230 sev=low
+2026-02-12T18:09:23+00:00 | 211.27.211.243 | LoginSuccess | port=22 | status=WARN | severity=low | [web-41.cross.org] LoginSuccess status=WARN src=211.27.211.243 sev=low
+2026-02-27T20:13:14+00:00 | 220.158.255.81 | ServiceRestarted | port=443 | status=OK | severity=medium | [laptop-67.dunlap.info] ServiceRestarted status=OK src=220.158.255.81 sev=medium
+2026-01-03T08:52:25+00:00 | 215.204.109.93 | MemoryPressure | port=0 | status=WARN | severity=low | [laptop-32.beard.com] MemoryPressure status=WARN src=215.204.109.93 sev=low
+2026-03-03T12:05:47+00:00 | 98.79.249.199 | ServiceRestarted | port=80 | status=OK | severity=low | [lt-26.patel.com] ServiceRestarted status=OK src=98.79.249.199 sev=low
+2026-01-17T10:43:41+00:00 | 151.231.238.56 | LoginSuccess | port=443 | status=WARN | severity=low | [web-98.gonzalez.net] LoginSuccess status=WARN src=151.231.238.56 sev=low
+2026-03-20T23:13:36+00:00 | 160.240.1.13 | LoginFailed | port=22 | status=WARN | severity=low | [email-28.edwards.com] LoginFailed status=WARN src=160.240.1.13 sev=low
+2026-03-11T02:24:11+00:00 | 84.44.42.143 | ProcessExited | port=80 | status=OK | severity=high | [lt-26.patel.com] ProcessExited status=OK src=84.44.42.143 sev=high
+2026-01-30T21:47:04+00:00 | 27.103.227.207 | ServiceRestarted | port=0 | status=OK | severity=low | [desktop-15.myers.com] ServiceRestarted status=OK src=27.103.227.207 sev=low
+2025-12-15T23:56:17+00:00 | 207.87.225.96 | ServiceRestarted | port=22 | status=OK | severity=medium | [lt-26.patel.com] ServiceRestarted status=OK src=207.87.225.96 sev=medium
+2026-02-06T07:37:21+00:00 | 1.21.66.152 | DiskUsageHigh | port=443 | status=WARN | severity=low | [desktop-59.cantu.info] DiskUsageHigh status=WARN src=1.21.66.152 sev=low
+2026-02-23T00:07:48+00:00 | 175.109.58.121 | ServiceRestarted | port=80 | status=OK | severity=low | [lt-08.singh.com] ServiceRestarted status=OK src=175.109.58.121 sev=low
+2026-01-17T08:33:23+00:00 | 217.103.53.135 | DiskUsageHigh | port=22 | status=ERROR | severity=high | [desktop-83.mcdowell-leach.com] DiskUsageHigh status=ERROR src=217.103.53.135 sev=high
+2025-12-12T08:23:20+00:00 | 96.42.0.21 | ProcessStarted | port=80 | status=WARN | severity=high | [laptop-67.dunlap.info] ProcessStarted status=WARN src=96.42.0.21 sev=high noise:ga84
+2026-01-18T07:48:18+00:00 | 159.92.13.21 | MemoryPressure | port=443 | status=WARN | severity=low | [laptop-20.day.biz] MemoryPressure status=WARN src=159.92.13.21 sev=low noise:in97
+2026-03-02T01:00:18+00:00 | 138.146.43.233 | ServiceRestarted | port=0 | status=OK | severity=medium | [web-41.cross.org] ServiceRestarted status=OK src=138.146.43.233 sev=medium
+2026-03-19T06:14:12+00:00 | 15.185.176.246 | CPUUsageHigh | port=443 | status=WARN | severity=medium | [desktop-59.cantu.info] CPUUsageHigh status=WARN src=15.185.176.246 sev=medium noise:pf88
+2026-01-16T17:55:59+00:00 | 174.78.236.37 | MemoryPressure | port=22 | status=WARN | severity=medium | [web-99.davenport.com] MemoryPressure status=WARN src=174.78.236.37 sev=medium
+2026-01-28T23:33:04+00:00 | 198.177.232.42 | ServiceRestarted | port=22 | status=OK | severity=low | [srv-71.lutz.com] ServiceRestarted status=OK src=198.177.232.42 sev=low
+2025-12-18T03:34:34+00:00 | 217.151.231.23 | DiskUsageHigh | port=443 | status=WARN | severity=low | [laptop-20.day.biz] DiskUsageHigh status=WARN src=217.151.231.23 sev=low
+2026-01-22T02:05:22+00:00 | 82.220.137.212 | DiskUsageHigh | port=80 | status=WARN | severity=medium | [lt-86.obrien.com] DiskUsageHigh status=WARN src=82.220.137.212 sev=medium noise:nz59
+2026-01-23T04:40:12+00:00 | 213.64.106.252 | CPUUsageHigh | port=443 | status=WARN | severity=medium | [laptop-32.beard.com] CPUUsageHigh status=WARN src=213.64.106.252 sev=medium
+2026-01-24T17:14:01+00:00 | 202.155.54.100 | ServiceRestarted | port=0 | status=OK | severity=low | [srv-60.robinson-keller.com] ServiceRestarted status=OK src=202.155.54.100 sev=low noise:uq29
+2025-12-26T21:55:27+00:00 | 151.39.116.241 | DiskUsageHigh | port=0 | status=WARN | severity=medium | [laptop-20.day.biz] DiskUsageHigh status=WARN src=151.39.116.241 sev=medium
+2026-01-27T00:46:30+00:00 | 68.94.125.117 | MemoryPressure | port=80 | status=WARN | severity=low | [web-01.lindsey-johnson.com] MemoryPressure status=WARN src=68.94.125.117 sev=low
+2026-01-13T16:08:07+00:00 | 103.117.169.26 | ServiceRestarted | port=80 | status=OK | severity=medium | [web-41.patel.com] ServiceRestarted status=OK src=103.117.169.26 sev=medium noise:wl24
+2025-12-21T23:21:55+00:00 | 53.100.136.5 | ProcessStarted | port=0 | status=OK | severity=medium | [srv-71.lutz.com] ProcessStarted status=OK src=53.100.136.5 sev=medium action=auto-remediation
+2025-12-25T01:35:21+00:00 | 178.71.59.149 | CPUUsageHigh | port=443 | status=WARN | severity=low | [web-55.moore.info] CPUUsageHigh status=WARN src=178.71.59.149 sev=low
+2026-01-26T09:36:10+00:00 | 202.159.72.240 | LoginFailed | port=80 | status=WARN | severity=low | [laptop-77.robles-mills.com] LoginFailed status=WARN src=202.159.72.240 sev=low noise:uz41
+2026-02-26T08:11:28+00:00 | 42.91.153.122 | ProcessExited | port=0 | status=OK | severity=medium | [web-55.moore.info] ProcessExited status=OK src=42.91.153.122 sev=medium noise:sc48
+2026-02-27T02:52:03+00:00 | 197.167.220.93 | ProcessStarted | port=80 | status=OK | severity=medium | [desktop-48.nelson.com] ProcessStarted status=OK src=197.167.220.93 sev=medium noise:yi08
+2025-12-25T04:19:10+00:00 | 159.215.236.228 | ServiceRestarted | port=0 | status=OK | severity=medium | [web-97.barber-johnson.net] ServiceRestarted status=OK src=159.215.236.228 sev=medium noise:bu17
+2026-02-10T04:51:51+00:00 | 181.86.7.186 | ServiceRestarted | port=0 | status=OK | severity=medium | [web-49.jennings.net] ServiceRestarted status=OK src=181.86.7.186 sev=medium
+2026-03-21T12:25:53+00:00 | 201.70.152.125 | CPUUsageHigh | port=0 | status=ERROR | severity=high | [db-37.dunlap.biz] CPUUsageHigh status=ERROR src=201.70.152.125 sev=high
+2026-03-11T04:36:30+00:00 | 184.35.56.25 | DiskUsageHigh | port=80 | status=WARN | severity=medium | [web-99.ramirez.com] DiskUsageHigh status=WARN src=184.35.56.25 sev=medium
+2026-03-06T20:17:26+00:00 | 208.156.29.5 | ProcessStarted | port=0 | status=OK | severity=low | [email-62.copeland-rivera.biz] ProcessStarted status=OK src=208.156.29.5 sev=low noise:qd40
+2026-03-11T08:59:10+00:00 | 112.195.252.232 | CPUUsageHigh | port=443 | status=ERROR | severity=medium | [srv-60.robinson-keller.com] CPUUsageHigh status=ERROR src=112.195.252.232 sev=medium noise:hi71 action=auto-remediation
+2026-02-14T07:30:45+00:00 | 210.191.51.232 | ServiceRestarted | port=0 | status=OK | severity=low | [desktop-59.cantu.info] ServiceRestarted status=OK src=210.191.51.232 sev=low
+2026-02-27T17:22:39+00:00 | 19.75.66.249 | LoginFailed | port=0 | status=WARN | severity=medium | [db-01.bell-kaiser.com] LoginFailed status=WARN src=19.75.66.249 sev=medium
+2026-03-06T09:41:24+00:00 | 142.88.182.53 | ProcessStarted | port=22 | status=OK | severity=low | [web-98.gonzalez.net] ProcessStarted status=OK src=142.88.182.53 sev=low
+2026-01-24T15:48:32+00:00 | 14.5.173.54 | DiskUsageHigh | port=80 | status=WARN | severity=medium | [db-84.davis.biz] DiskUsageHigh status=WARN src=14.5.173.54 sev=medium
+2026-02-11T20:50:22+00:00 | 124.57.21.190 | ServiceRestarted | port=80 | status=OK | severity=medium | [laptop-32.beard.com] ServiceRestarted status=OK src=124.57.21.190 sev=medium
+2026-03-07T21:50:29+00:00 | 182.100.99.21 | ProcessExited | port=80 | status=OK | severity=low | [web-01.crawford.com] ProcessExited status=OK src=182.100.99.21 sev=low noise:ks83
+2025-12-29T16:26:09+00:00 | 6.160.159.115 | ProcessStarted | port=0 | status=OK | severity=low | [laptop-32.beard.com] ProcessStarted status=OK src=6.160.159.115 sev=low action=auto-remediation
+2026-01-14T17:13:30+00:00 | 150.91.227.25 | ProcessStarted | port=443 | status=WARN | severity=high | [db-07.trujillo.net] ProcessStarted status=WARN src=150.91.227.25 sev=high
+2026-02-16T23:13:23+00:00 | 200.177.34.108 | DiskUsageHigh | port=0 | status=WARN | severity=medium | [db-84.davis.biz] DiskUsageHigh status=WARN src=200.177.34.108 sev=medium
+2026-02-18T18:13:35+00:00 | 210.143.29.63 | ProcessStarted | port=22 | status=WARN | severity=high | [db-20.powers.com] ProcessStarted status=WARN src=210.143.29.63 sev=high noise:xn23 action=auto-remediation
+2026-02-12T06:47:10+00:00 | 177.218.124.46 | MemoryPressure | port=22 | status=WARN | severity=low | [web-41.cross.org] MemoryPressure status=WARN src=177.218.124.46 sev=low
+2026-03-13T00:58:43+00:00 | 219.191.45.69 | DiskUsageHigh | port=80 | status=WARN | severity=low | [db-27.page.biz] DiskUsageHigh status=WARN src=219.191.45.69 sev=low noise:aj78
+2026-03-19T12:51:25+00:00 | 2.132.136.24 | ProcessExited | port=0 | status=OK | severity=medium | [db-01.bell-kaiser.com] ProcessExited status=OK src=2.132.136.24 sev=medium
+2026-01-01T13:41:40+00:00 | 189.170.100.165 | DiskUsageHigh | port=0 | status=ERROR | severity=low | [desktop-15.myers.com] DiskUsageHigh status=ERROR src=189.170.100.165 sev=low action=auto-remediation
+2026-02-04T00:58:46+00:00 | 112.162.10.122 | ProcessExited | port=22 | status=OK | severity=medium | [desktop-55.miller-gibson.com] ProcessExited status=OK src=112.162.10.122 sev=medium
+2026-03-05T11:56:19+00:00 | 2.197.20.118 | ProcessStarted | port=443 | status=OK | severity=low | [lt-08.singh.com] ProcessStarted status=OK src=2.197.20.118 sev=low
+2026-02-26T04:32:32+00:00 | 134.184.121.102 | DiskUsageHigh | port=80 | status=WARN | severity=low | [web-01.lindsey-johnson.com] DiskUsageHigh status=WARN src=134.184.121.102 sev=low
+2026-01-25T09:15:44+00:00 | 178.244.120.15 | ProcessExited | port=22 | status=OK | severity=medium | [srv-70.watson.net] ProcessExited status=OK src=178.244.120.15 sev=medium
+2026-02-22T07:45:18+00:00 | 123.3.153.200 | ProcessStarted | port=22 | status=WARN | severity=high | [srv-86.pratt.com] ProcessStarted status=WARN src=123.3.153.200 sev=high noise:vc76
+2026-01-29T04:36:06+00:00 | 70.146.60.3 | LoginFailed | port=80 | status=DENIED | severity=low | [web-98.gonzalez.net] LoginFailed status=DENIED src=70.146.60.3 sev=low action=auto-remediation
+2026-01-04T22:31:08+00:00 | 217.110.158.107 | LoginSuccess | port=22 | status=WARN | severity=low | [email-28.edwards.com] LoginSuccess status=WARN src=217.110.158.107 sev=low noise:sd45
+2026-03-13T23:13:44+00:00 | 104.105.111.171 | LoginFailed | port=0 | status=WARN | severity=medium | [web-97.barber-johnson.net] LoginFailed status=WARN src=104.105.111.171 sev=medium
+2026-03-22T13:47:02+00:00 | 191.31.109.42 | MemoryPressure | port=443 | status=ERROR | severity=high | [db-07.trujillo.net] MemoryPressure status=ERROR src=191.31.109.42 sev=high
+2026-01-10T09:50:43+00:00 | 137.126.23.232 | LoginSuccess | port=80 | status=WARN | severity=low | [desktop-59.cantu.info] LoginSuccess status=WARN src=137.126.23.232 sev=low
+2026-01-31T09:00:40+00:00 | 210.51.15.57 | ProcessStarted | port=0 | status=WARN | severity=high | [desktop-83.mcdowell-leach.com] ProcessStarted status=WARN src=210.51.15.57 sev=high
+2026-02-02T01:17:42+00:00 | 116.73.43.140 | LoginSuccess | port=0 | status=WARN | severity=low | [desktop-95.flores-long.com] LoginSuccess status=WARN src=116.73.43.140 sev=low
+2026-03-21T20:10:17+00:00 | 16.33.147.189 | LoginSuccess | port=80 | status=OK | severity=medium | [desktop-53.schneider.com] LoginSuccess status=OK src=16.33.147.189 sev=medium noise:vr94
+2025-12-25T19:43:34+00:00 | 206.154.220.3 | ProcessStarted | port=443 | status=OK | severity=medium | [desktop-08.powell.com] ProcessStarted status=OK src=206.154.220.3 sev=medium noise:cf46 action=auto-remediation
+2025-12-19T08:31:06+00:00 | 203.174.24.78 | ProcessStarted | port=80 | status=OK | severity=medium | [laptop-77.robles-mills.com] ProcessStarted status=OK src=203.174.24.78 sev=medium
+2025-12-20T10:07:59+00:00 | 171.29.125.55 | ServiceRestarted | port=443 | status=OK | severity=low | [db-22.hodge.org] ServiceRestarted status=OK src=171.29.125.55 sev=low
+2026-02-03T06:48:21+00:00 | 202.5.6.69 | MemoryPressure | port=80 | status=WARN | severity=medium | [lt-26.patel.com] MemoryPressure status=WARN src=202.5.6.69 sev=medium noise:ab64
+2026-02-17T12:38:34+00:00 | 65.102.39.62 | CPUUsageHigh | port=80 | status=WARN | severity=low | [lt-30.moore.com] CPUUsageHigh status=WARN src=65.102.39.62 sev=low
+2026-01-25T05:39:28+00:00 | 92.235.166.232 | DiskUsageHigh | port=22 | status=WARN | severity=medium | [web-94.harris.org] DiskUsageHigh status=WARN src=92.235.166.232 sev=medium
+2025-12-31T13:40:24+00:00 | 15.171.210.242 | CPUUsageHigh | port=80 | status=WARN | severity=low | [web-98.gonzalez.net] CPUUsageHigh status=WARN src=15.171.210.242 sev=low
+2025-12-31T07:04:21+00:00 | 170.203.81.6 | ProcessStarted | port=443 | status=OK | severity=medium | [srv-06.romero.net] ProcessStarted status=OK src=170.203.81.6 sev=medium
+2026-01-21T02:33:16+00:00 | 73.62.178.136 | MemoryPressure | port=80 | status=ERROR | severity=high | [laptop-32.beard.com] MemoryPressure status=ERROR src=73.62.178.136 sev=high
+2026-02-17T05:04:10+00:00 | 187.24.8.135 | ProcessStarted | port=80 | status=OK | severity=medium | [db-07.trujillo.net] ProcessStarted status=OK src=187.24.8.135 sev=medium
+2026-02-03T19:52:03+00:00 | 81.234.191.199 | MemoryPressure | port=22 | status=ERROR | severity=medium | [srv-01.norman-mills.com] MemoryPressure status=ERROR src=81.234.191.199 sev=medium action=auto-remediation
+2026-03-06T10:53:41+00:00 | 57.236.37.37 | LoginFailed | port=0 | status=DENIED | severity=high | [desktop-08.powell.com] LoginFailed status=DENIED src=57.236.37.37 sev=high
+2026-03-13T22:20:59+00:00 | 204.45.222.169 | ProcessExited | port=22 | status=OK | severity=medium | [web-49.jennings.net] ProcessExited status=OK src=204.45.222.169 sev=medium action=auto-remediation
+2025-12-22T11:49:09+00:00 | 59.183.5.239 | DiskUsageHigh | port=22 | status=WARN | severity=low | [desktop-83.mcdowell-leach.com] DiskUsageHigh status=WARN src=59.183.5.239 sev=low
+2026-01-13T19:48:15+00:00 | 177.105.197.214 | CPUUsageHigh | port=443 | status=ERROR | severity=high | [db-08.ramirez.com] CPUUsageHigh status=ERROR src=177.105.197.214 sev=high
+2026-03-15T16:35:40+00:00 | 215.133.183.5 | LoginSuccess | port=80 | status=OK | severity=medium | [web-01.lindsey-johnson.com] LoginSuccess status=OK src=215.133.183.5 sev=medium
+2025-12-11T09:55:27+00:00 | 142.211.244.222 | DiskUsageHigh | port=443 | status=ERROR | severity=medium | [srv-01.norman-mills.com] DiskUsageHigh status=ERROR src=142.211.244.222 sev=medium action=auto-remediation
+2026-01-10T02:33:21+00:00 | 208.113.233.162 | CPUUsageHigh | port=22 | status=WARN | severity=medium | [desktop-98.nelson.com] CPUUsageHigh status=WARN src=208.113.233.162 sev=medium
+2026-01-29T06:27:34+00:00 | 11.10.237.206 | ProcessStarted | port=0 | status=WARN | severity=high | [web-01.crawford.com] ProcessStarted status=WARN src=11.10.237.206 sev=high
+2026-01-24T17:31:10+00:00 | 181.87.126.75 | DiskUsageHigh | port=443 | status=ERROR | severity=high | [email-62.copeland-rivera.biz] DiskUsageHigh status=ERROR src=181.87.126.75 sev=high
+2026-03-13T03:45:07+00:00 | 172.207.37.250 | ProcessStarted | port=0 | status=OK | severity=medium | [srv-71.lutz.com] ProcessStarted status=OK src=172.207.37.250 sev=medium
+2026-02-15T21:30:29+00:00 | 140.243.251.48 | CPUUsageHigh | port=22 | status=ERROR | severity=high | [desktop-55.miller-gibson.com] CPUUsageHigh status=ERROR src=140.243.251.48 sev=high
+2026-02-07T22:13:41+00:00 | 43.73.111.33 | ProcessExited | port=0 | status=OK | severity=medium | [lt-81.keller-murillo.com] ProcessExited status=OK src=43.73.111.33 sev=medium
+2025-12-09T11:27:35+00:00 | 218.216.14.204 | MemoryPressure | port=80 | status=ERROR | severity=high | [web-49.jennings.net] MemoryPressure status=ERROR src=218.216.14.204 sev=high noise:be79 action=auto-remediation
+2026-01-11T20:23:44+00:00 | 218.65.198.38 | DiskUsageHigh | port=22 | status=WARN | severity=medium | [lt-15.gonzales.com] DiskUsageHigh status=WARN src=218.65.198.38 sev=medium
+2025-12-11T22:01:39+00:00 | 206.167.252.206 | CPUUsageHigh | port=22 | status=WARN | severity=medium | [srv-06.romero.net] CPUUsageHigh status=WARN src=206.167.252.206 sev=medium
+2026-01-05T12:42:14+00:00 | 223.73.218.19 | ServiceRestarted | port=443 | status=OK | severity=low | [laptop-67.dunlap.info] ServiceRestarted status=OK src=223.73.218.19 sev=low
+2026-01-20T19:41:02+00:00 | 202.210.89.105 | LoginFailed | port=443 | status=WARN | severity=low | [lt-86.obrien.com] LoginFailed status=WARN src=202.210.89.105 sev=low
+2026-02-18T01:02:41+00:00 | 3.235.160.192 | LoginFailed | port=80 | status=DENIED | severity=high | [laptop-77.robles-mills.com] LoginFailed status=DENIED src=3.235.160.192 sev=high noise:vp80
+2026-03-17T20:34:10+00:00 | 192.44.180.49 | LoginFailed | port=0 | status=WARN | severity=low | [laptop-32.beard.com] LoginFailed status=WARN src=192.44.180.49 sev=low noise:xw95
+2026-03-06T09:21:23+00:00 | 92.255.125.141 | ServiceRestarted | port=0 | status=OK | severity=medium | [lt-93.williams-figueroa.biz] ServiceRestarted status=OK src=92.255.125.141 sev=medium action=auto-remediation
+2025-12-21T03:11:02+00:00 | 101.237.79.177 | ProcessExited | port=443 | status=OK | severity=low | [laptop-93.hernandez.org] ProcessExited status=OK src=101.237.79.177 sev=low action=auto-remediation
+2025-12-29T11:25:44+00:00 | 205.129.182.244 | LoginSuccess | port=443 | status=OK | severity=medium | [desktop-55.miller-gibson.com] LoginSuccess status=OK src=205.129.182.244 sev=medium noise:tz06 action=auto-remediation
+2025-12-05T23:59:15+00:00 | 187.76.222.135 | CPUUsageHigh | port=22 | status=WARN | severity=medium | [db-22.hodge.org] CPUUsageHigh status=WARN src=187.76.222.135 sev=medium noise:al09
+2026-02-10T00:03:56+00:00 | 148.170.135.1 | LoginFailed | port=0 | status=WARN | severity=medium | [web-15.white.com] LoginFailed status=WARN src=148.170.135.1 sev=medium
+2026-02-11T00:19:31+00:00 | 79.159.24.231 | LoginSuccess | port=0 | status=OK | severity=medium | [lt-81.keller-murillo.com] LoginSuccess status=OK src=79.159.24.231 sev=medium
+2026-03-18T21:33:47+00:00 | 153.43.189.183 | DiskUsageHigh | port=0 | status=WARN | severity=medium | [web-97.barber-johnson.net] DiskUsageHigh status=WARN src=153.43.189.183 sev=medium
+2026-01-28T15:34:41+00:00 | 60.182.22.78 | ServiceRestarted | port=80 | status=WARN | severity=high | [laptop-93.hernandez.org] ServiceRestarted status=WARN src=60.182.22.78 sev=high
+2026-02-09T14:24:13+00:00 | 138.150.112.199 | CPUUsageHigh | port=22 | status=WARN | severity=medium | [desktop-15.myers.com] CPUUsageHigh status=WARN src=138.150.112.199 sev=medium noise:su75
+2025-12-23T22:12:35+00:00 | 201.220.171.180 | CPUUsageHigh | port=443 | status=ERROR | severity=high | [lt-31.lane-sanchez.com] CPUUsageHigh status=ERROR src=201.220.171.180 sev=high
+2026-03-06T20:02:21+00:00 | 159.71.43.221 | ServiceRestarted | port=80 | status=OK | severity=medium | [email-28.edwards.com] ServiceRestarted status=OK src=159.71.43.221 sev=medium noise:ij35 action=auto-remediation
+2026-02-14T12:02:10+00:00 | 182.163.67.249 | ProcessExited | port=22 | status=OK | severity=low | [desktop-98.nelson.com] ProcessExited status=OK src=182.163.67.249 sev=low
+2026-01-04T06:22:45+00:00 | 217.16.155.74 | DiskUsageHigh | port=443 | status=ERROR | severity=high | [web-49.jennings.net] DiskUsageHigh status=ERROR src=217.16.155.74 sev=high noise:zc13
+2026-02-20T16:18:55+00:00 | 213.42.171.43 | MemoryPressure | port=0 | status=WARN | severity=low | [laptop-32.beard.com] MemoryPressure status=WARN src=213.42.171.43 sev=low
+2026-01-07T04:00:07+00:00 | 172.185.208.158 | MemoryPressure | port=0 | status=WARN | severity=medium | [web-56.perez.com] MemoryPressure status=WARN src=172.185.208.158 sev=medium
+2025-12-14T05:12:31+00:00 | 194.139.254.204 | DiskUsageHigh | port=80 | status=WARN | severity=medium | [web-41.patel.com] DiskUsageHigh status=WARN src=194.139.254.204 sev=medium noise:xd29
+2026-01-31T00:48:55+00:00 | 136.1.75.60 | DiskUsageHigh | port=443 | status=WARN | severity=medium | [laptop-20.day.biz] DiskUsageHigh status=WARN src=136.1.75.60 sev=medium noise:mt16
+2026-02-25T06:53:13+00:00 | 157.3.177.166 | ServiceRestarted | port=80 | status=OK | severity=medium | [lt-86.obrien.com] ServiceRestarted status=OK src=157.3.177.166 sev=medium action=auto-remediation
+2026-03-12T06:05:51+00:00 | 216.156.213.194 | LoginSuccess | port=0 | status=OK | severity=high | [lt-15.gonzales.com] LoginSuccess status=OK src=216.156.213.194 sev=high
+2026-02-12T09:29:18+00:00 | 140.18.205.7 | MemoryPressure | port=0 | status=WARN | severity=low | [lt-30.moore.com] MemoryPressure status=WARN src=140.18.205.7 sev=low
+2026-02-21T12:48:10+00:00 | 7.219.86.110 | CPUUsageHigh | port=0 | status=ERROR | severity=low | [lt-26.patel.com] CPUUsageHigh status=ERROR src=7.219.86.110 sev=low action=auto-remediation
+2025-12-17T20:41:27+00:00 | 143.4.187.13 | MemoryPressure | port=443 | status=ERROR | severity=high | [web-94.harris.org] MemoryPressure status=ERROR src=143.4.187.13 sev=high
+2026-01-03T23:23:41+00:00 | 24.102.8.171 | ServiceRestarted | port=443 | status=OK | severity=medium | [desktop-98.nelson.com] ServiceRestarted status=OK src=24.102.8.171 sev=medium
+2025-12-09T17:50:29+00:00 | 216.222.177.48 | DiskUsageHigh | port=22 | status=ERROR | severity=high | [db-37.dunlap.biz] DiskUsageHigh status=ERROR src=216.222.177.48 sev=high
+2026-02-25T11:04:51+00:00 | 50.60.231.193 | LoginFailed | port=443 | status=WARN | severity=medium | [srv-01.norman-mills.com] LoginFailed status=WARN src=50.60.231.193 sev=medium noise:cm33
+2025-12-11T20:47:39+00:00 | 192.85.56.215 | ServiceRestarted | port=22 | status=WARN | severity=high | [desktop-15.myers.com] ServiceRestarted status=WARN src=192.85.56.215 sev=high action=auto-remediation
+2026-03-17T09:13:39+00:00 | 143.46.207.191 | LoginFailed | port=0 | status=WARN | severity=low | [desktop-15.myers.com] LoginFailed status=WARN src=143.46.207.191 sev=low
+2025-12-12T14:10:57+00:00 | 161.167.233.232 | CPUUsageHigh | port=22 | status=ERROR | severity=high | [lt-81.keller-murillo.com] CPUUsageHigh status=ERROR src=161.167.233.232 sev=high
+2026-01-23T13:34:41+00:00 | 212.255.184.38 | CPUUsageHigh | port=80 | status=ERROR | severity=high | [email-28.edwards.com] CPUUsageHigh status=ERROR src=212.255.184.38 sev=high
+2026-03-14T09:02:50+00:00 | 192.185.154.33 | ServiceRestarted | port=443 | status=OK | severity=medium | [web-01.crawford.com] ServiceRestarted status=OK src=192.185.154.33 sev=medium noise:jr53
+2026-01-09T12:18:30+00:00 | 192.188.80.130 | DiskUsageHigh | port=443 | status=ERROR | severity=low | [desktop-53.schneider.com] DiskUsageHigh status=ERROR src=192.188.80.130 sev=low noise:vb60 action=auto-remediation
+2026-03-18T19:10:18+00:00 | 56.217.208.240 | MemoryPressure | port=80 | status=WARN | severity=medium | [db-20.powers.com] MemoryPressure status=WARN src=56.217.208.240 sev=medium
+2025-12-22T21:17:39+00:00 | 166.101.37.224 | LoginSuccess | port=80 | status=OK | severity=medium | [lt-31.lane-sanchez.com] LoginSuccess status=OK src=166.101.37.224 sev=medium
+2026-03-08T02:23:32+00:00 | 192.46.154.88 | ProcessExited | port=0 | status=OK | severity=low | [lt-93.williams-figueroa.biz] ProcessExited status=OK src=192.46.154.88 sev=low
+2026-03-22T05:49:01+00:00 | 197.102.196.211 | LoginFailed | port=443 | status=DENIED | severity=low | [srv-71.lutz.com] LoginFailed status=DENIED src=197.102.196.211 sev=low noise:ec68 action=auto-remediation
+2026-01-01T09:12:01+00:00 | 102.146.208.254 | LoginFailed | port=22 | status=DENIED | severity=high | [lt-93.mcgrath-parks.com] LoginFailed status=DENIED src=102.146.208.254 sev=high
+2025-12-21T05:07:15+00:00 | 89.67.233.179 | LoginFailed | port=0 | status=WARN | severity=medium | [srv-71.lutz.com] LoginFailed status=WARN src=89.67.233.179 sev=medium
+2026-02-01T06:16:44+00:00 | 219.66.152.225 | CPUUsageHigh | port=443 | status=WARN | severity=low | [db-07.trujillo.net] CPUUsageHigh status=WARN src=219.66.152.225 sev=low noise:ju99
+2026-01-14T19:45:24+00:00 | 182.109.106.87 | DiskUsageHigh | port=80 | status=ERROR | severity=low | [desktop-98.nelson.com] DiskUsageHigh status=ERROR src=182.109.106.87 sev=low action=auto-remediation
+2025-12-04T15:47:13+00:00 | 113.29.196.225 | DiskUsageHigh | port=443 | status=WARN | severity=medium | [db-07.trujillo.net] DiskUsageHigh status=WARN src=113.29.196.225 sev=medium
+2026-02-15T04:14:51+00:00 | 132.165.106.136 | DiskUsageHigh | port=80 | status=ERROR | severity=high | [desktop-08.powell.com] DiskUsageHigh status=ERROR src=132.165.106.136 sev=high
+2026-01-08T12:07:00+00:00 | 220.141.182.222 | LoginFailed | port=0 | status=WARN | severity=medium | [db-37.sherman.info] LoginFailed status=WARN src=220.141.182.222 sev=medium noise:sj60
+2026-02-14T10:18:56+00:00 | 34.22.168.252 | DiskUsageHigh | port=443 | status=WARN | severity=medium | [lt-93.mcgrath-parks.com] DiskUsageHigh status=WARN src=34.22.168.252 sev=medium
+2025-12-30T14:48:54+00:00 | 179.122.6.141 | ProcessStarted | port=22 | status=OK | severity=low | [laptop-20.day.biz] ProcessStarted status=OK src=179.122.6.141 sev=low
+2026-01-07T10:53:00+00:00 | 220.0.154.103 | ProcessExited | port=0 | status=OK | severity=medium | [desktop-15.sandoval.com] ProcessExited status=OK src=220.0.154.103 sev=medium noise:vh95
+2026-02-19T17:56:57+00:00 | 209.225.17.82 | LoginFailed | port=0 | status=DENIED | severity=high | [email-45.jenkins-flynn.biz] LoginFailed status=DENIED src=209.225.17.82 sev=high
+2026-03-20T04:56:38+00:00 | 148.182.15.233 | LoginFailed | port=22 | status=WARN | severity=low | [lt-86.obrien.com] LoginFailed status=WARN src=148.182.15.233 sev=low
+2026-02-10T04:48:52+00:00 | 142.219.217.99 | LoginSuccess | port=80 | status=OK | severity=medium | [db-37.dunlap.biz] LoginSuccess status=OK src=142.219.217.99 sev=medium
+2026-03-19T13:27:28+00:00 | 12.96.106.111 | LoginSuccess | port=22 | status=WARN | severity=low | [desktop-95.flores-long.com] LoginSuccess status=WARN src=12.96.106.111 sev=low
+2026-02-14T06:12:32+00:00 | 70.73.82.248 | LoginFailed | port=0 | status=WARN | severity=medium | [laptop-93.nicholson.com] LoginFailed status=WARN src=70.73.82.248 sev=medium
+2026-01-26T16:59:23+00:00 | 22.192.237.103 | CPUUsageHigh | port=22 | status=ERROR | severity=high | [desktop-48.nelson.com] CPUUsageHigh status=ERROR src=22.192.237.103 sev=high
+2026-03-14T14:09:07+00:00 | 207.224.143.105 | MemoryPressure | port=80 | status=ERROR | severity=high | [lt-08.singh.com] MemoryPressure status=ERROR src=207.224.143.105 sev=high
+2026-02-08T23:32:48+00:00 | 202.51.160.146 | LoginSuccess | port=80 | status=OK | severity=high | [web-01.crawford.com] LoginSuccess status=OK src=202.51.160.146 sev=high
+2026-03-05T19:01:20+00:00 | 113.6.201.250 | LoginFailed | port=80 | status=DENIED | severity=high | [lt-08.singh.com] LoginFailed status=DENIED src=113.6.201.250 sev=high action=auto-remediation
+2026-01-12T16:15:40+00:00 | 147.107.51.6 | LoginSuccess | port=0 | status=WARN | severity=low | [laptop-67.dunlap.info] LoginSuccess status=WARN src=147.107.51.6 sev=low noise:sn96
+2025-12-01T20:40:45+00:00 | 15.126.61.100 | ProcessStarted | port=443 | status=OK | severity=medium | [desktop-48.nelson.com] ProcessStarted status=OK src=15.126.61.100 sev=medium noise:ol01
+2025-12-24T17:45:54+00:00 | 197.53.51.22 | ProcessStarted | port=443 | status=OK | severity=low | [web-99.davenport.com] ProcessStarted status=OK src=197.53.51.22 sev=low noise:mf06
+2026-03-18T20:02:48+00:00 | 217.16.198.193 | ProcessExited | port=22 | status=OK | severity=low | [db-27.page.biz] ProcessExited status=OK src=217.16.198.193 sev=low
+2026-01-24T22:37:08+00:00 | 174.130.84.43 | CPUUsageHigh | port=443 | status=WARN | severity=medium | [lt-31.lane-sanchez.com] CPUUsageHigh status=WARN src=174.130.84.43 sev=medium
+2026-02-01T06:32:22+00:00 | 19.63.128.235 | ProcessExited | port=0 | status=OK | severity=medium | [desktop-95.flores-long.com] ProcessExited status=OK src=19.63.128.235 sev=medium
+2026-03-03T16:27:12+00:00 | 47.214.247.150 | MemoryPressure | port=443 | status=WARN | severity=medium | [lt-30.moore.com] MemoryPressure status=WARN src=47.214.247.150 sev=medium
+2025-12-03T06:50:29+00:00 | 59.222.111.173 | CPUUsageHigh | port=0 | status=WARN | severity=low | [web-49.jennings.net] CPUUsageHigh status=WARN src=59.222.111.173 sev=low
+2026-03-08T06:29:27+00:00 | 194.103.95.253 | ProcessStarted | port=0 | status=OK | severity=high | [web-49.jennings.net] ProcessStarted status=OK src=194.103.95.253 sev=high
+2025-12-18T06:43:09+00:00 | 223.179.121.55 | MemoryPressure | port=0 | status=WARN | severity=low | [desktop-83.mcdowell-leach.com] MemoryPressure status=WARN src=223.179.121.55 sev=low
+2025-12-04T15:56:21+00:00 | 210.176.138.78 | ServiceRestarted | port=22 | status=OK | severity=low | [email-62.copeland-rivera.biz] ServiceRestarted status=OK src=210.176.138.78 sev=low noise:xz32
+2026-01-26T09:02:33+00:00 | 51.32.5.74 | LoginSuccess | port=80 | status=WARN | severity=low | [laptop-77.robles-mills.com] LoginSuccess status=WARN src=51.32.5.74 sev=low
+2025-12-10T05:38:36+00:00 | 160.90.27.222 | LoginSuccess | port=0 | status=OK | severity=medium | [db-22.hodge.org] LoginSuccess status=OK src=160.90.27.222 sev=medium noise:cp36 action=auto-remediation
+2026-02-13T18:31:45+00:00 | 26.147.67.252 | MemoryPressure | port=22 | status=WARN | severity=low | [web-49.jennings.net] MemoryPressure status=WARN src=26.147.67.252 sev=low
+2026-02-10T21:31:00+00:00 | 210.170.129.121 | ProcessExited | port=443 | status=OK | severity=low | [srv-71.lutz.com] ProcessExited status=OK src=210.170.129.121 sev=low action=auto-remediation
+2026-02-06T05:57:33+00:00 | 186.185.34.69 | LoginSuccess | port=80 | status=OK | severity=medium | [web-01.lindsey-johnson.com] LoginSuccess status=OK src=186.185.34.69 sev=medium
+2026-03-03T07:54:33+00:00 | 144.122.33.168 | ProcessStarted | port=22 | status=OK | severity=medium | [lt-86.obrien.com] ProcessStarted status=OK src=144.122.33.168 sev=medium noise:nk51
+2025-12-10T05:16:30+00:00 | 220.183.245.87 | ProcessStarted | port=443 | status=OK | severity=low | [desktop-48.nelson.com] ProcessStarted status=OK src=220.183.245.87 sev=low
+2026-01-05T23:50:25+00:00 | 49.30.112.182 | ServiceRestarted | port=443 | status=OK | severity=medium | [desktop-48.nelson.com] ServiceRestarted status=OK src=49.30.112.182 sev=medium
+2026-02-16T22:27:09+00:00 | 190.164.150.143 | LoginFailed | port=0 | status=DENIED | severity=low | [srv-06.romero.net] LoginFailed status=DENIED src=190.164.150.143 sev=low action=auto-remediation
+2026-03-15T02:30:30+00:00 | 193.227.176.232 | CPUUsageHigh | port=22 | status=ERROR | severity=high | [srv-01.norman-mills.com] CPUUsageHigh status=ERROR src=193.227.176.232 sev=high
+2025-12-30T10:23:55+00:00 | 72.49.240.233 | LoginFailed | port=22 | status=WARN | severity=low | [web-56.perez.com] LoginFailed status=WARN src=72.49.240.233 sev=low
+2026-03-10T20:43:00+00:00 | 205.157.180.180 | ProcessExited | port=80 | status=OK | severity=medium | [db-37.sherman.info] ProcessExited status=OK src=205.157.180.180 sev=medium
+2026-02-09T02:50:44+00:00 | 101.80.61.226 | ProcessStarted | port=80 | status=OK | severity=medium | [web-01.lindsey-johnson.com] ProcessStarted status=OK src=101.80.61.226 sev=medium noise:cu77
+2026-02-03T03:08:10+00:00 | 72.180.119.141 | CPUUsageHigh | port=443 | status=ERROR | severity=medium | [laptop-32.beard.com] CPUUsageHigh status=ERROR src=72.180.119.141 sev=medium noise:dh67 action=auto-remediation
+2026-02-09T06:52:05+00:00 | 51.169.241.96 | CPUUsageHigh | port=22 | status=ERROR | severity=high | [db-37.sherman.info] CPUUsageHigh status=ERROR src=51.169.241.96 sev=high noise:ci09 action=auto-remediation
+2026-03-17T15:29:45+00:00 | 207.175.166.137 | MemoryPressure | port=22 | status=ERROR | severity=high | [desktop-48.nelson.com] MemoryPressure status=ERROR src=207.175.166.137 sev=high
+2026-02-21T01:40:12+00:00 | 81.26.66.94 | LoginSuccess | port=443 | status=OK | severity=medium | [web-15.white.com] LoginSuccess status=OK src=81.26.66.94 sev=medium
+2026-01-26T21:39:00+00:00 | 88.61.63.128 | LoginFailed | port=443 | status=WARN | severity=medium | [web-56.perez.com] LoginFailed status=WARN src=88.61.63.128 sev=medium
+2025-12-31T01:13:48+00:00 | 63.22.250.248 | ProcessStarted | port=443 | status=OK | severity=medium | [lt-93.mcgrath-parks.com] ProcessStarted status=OK src=63.22.250.248 sev=medium
+2026-02-11T14:00:29+00:00 | 197.76.174.54 | ServiceRestarted | port=22 | status=OK | severity=low | [web-41.cross.org] ServiceRestarted status=OK src=197.76.174.54 sev=low
+2026-01-10T10:15:27+00:00 | 14.254.200.177 | LoginSuccess | port=443 | status=WARN | severity=low | [lt-26.patel.com] LoginSuccess status=WARN src=14.254.200.177 sev=low
+2026-01-20T14:25:30+00:00 | 120.225.45.75 | MemoryPressure | port=443 | status=WARN | severity=low | [lt-26.patel.com] MemoryPressure status=WARN src=120.225.45.75 sev=low
+2025-12-26T02:30:57+00:00 | 152.101.229.220 | ProcessExited | port=80 | status=OK | severity=medium | [srv-70.watson.net] ProcessExited status=OK src=152.101.229.220 sev=medium
+2026-03-06T08:03:07+00:00 | 106.18.151.77 | LoginFailed | port=443 | status=DENIED | severity=medium | [srv-86.pratt.com] LoginFailed status=DENIED src=106.18.151.77 sev=medium noise:ay35 action=auto-remediation
+2026-01-11T02:02:05+00:00 | 34.223.155.192 | LoginFailed | port=0 | status=WARN | severity=low | [lt-17.kelly-wood.biz] LoginFailed status=WARN src=34.223.155.192 sev=low noise:vv67
+2026-01-25T06:23:07+00:00 | 198.247.208.173 | ProcessStarted | port=0 | status=OK | severity=low | [web-56.perez.com] ProcessStarted status=OK src=198.247.208.173 sev=low
+2026-01-03T15:58:03+00:00 | 159.43.63.182 | LoginSuccess | port=80 | status=OK | severity=medium | [lt-93.williams-figueroa.biz] LoginSuccess status=OK src=159.43.63.182 sev=medium
+2026-02-09T07:35:28+00:00 | 174.76.3.56 | ProcessExited | port=0 | status=OK | severity=medium | [email-62.copeland-rivera.biz] ProcessExited status=OK src=174.76.3.56 sev=medium action=auto-remediation
+2025-12-16T07:54:12+00:00 | 96.240.199.182 | ProcessExited | port=443 | status=OK | severity=medium | [srv-71.lutz.com] ProcessExited status=OK src=96.240.199.182 sev=medium
+2026-01-24T19:59:52+00:00 | 144.33.237.158 | DiskUsageHigh | port=0 | status=WARN | severity=low | [srv-70.watson.net] DiskUsageHigh status=WARN src=144.33.237.158 sev=low
+2026-03-17T12:50:00+00:00 | 222.5.3.163 | CPUUsageHigh | port=22 | status=ERROR | severity=low | [web-49.jennings.net] CPUUsageHigh status=ERROR src=222.5.3.163 sev=low noise:xk32 action=auto-remediation
+2026-03-22T05:15:16+00:00 | 32.155.192.155 | ProcessExited | port=22 | status=OK | severity=medium | [srv-06.romero.net] ProcessExited status=OK src=32.155.192.155 sev=medium
+2026-03-03T19:27:28+00:00 | 38.110.127.8 | CPUUsageHigh | port=80 | status=WARN | severity=low | [web-56.perez.com] CPUUsageHigh status=WARN src=38.110.127.8 sev=low noise:te71
+2026-03-12T11:22:55+00:00 | 115.182.63.148 | CPUUsageHigh | port=80 | status=WARN | severity=low | [srv-60.robinson-keller.com] CPUUsageHigh status=WARN src=115.182.63.148 sev=low noise:bw14
+2026-02-09T12:10:17+00:00 | 213.153.51.78 | MemoryPressure | port=80 | status=ERROR | severity=low | [laptop-20.day.biz] MemoryPressure status=ERROR src=213.153.51.78 sev=low noise:np54 action=auto-remediation
+2025-12-11T15:27:24+00:00 | 212.60.208.221 | ServiceRestarted | port=443 | status=WARN | severity=high | [web-15.white.com] ServiceRestarted status=WARN src=212.60.208.221 sev=high
+2026-01-18T07:48:06+00:00 | 37.198.203.162 | CPUUsageHigh | port=22 | status=ERROR | severity=low | [web-01.lindsey-johnson.com] CPUUsageHigh status=ERROR src=37.198.203.162 sev=low action=auto-remediation
+2025-12-22T10:23:00+00:00 | 185.171.170.176 | ProcessExited | port=22 | status=OK | severity=medium | [db-27.page.biz] ProcessExited status=OK src=185.171.170.176 sev=medium
+2026-03-04T18:24:02+00:00 | 144.225.234.237 | ProcessStarted | port=0 | status=OK | severity=medium | [lt-93.williams-figueroa.biz] ProcessStarted status=OK src=144.225.234.237 sev=medium action=auto-remediation
+2026-01-21T15:48:08+00:00 | 171.34.50.72 | ProcessStarted | port=443 | status=OK | severity=medium | [web-97.barber-johnson.net] ProcessStarted status=OK src=171.34.50.72 sev=medium
+2025-12-30T06:39:38+00:00 | 219.46.0.179 | CPUUsageHigh | port=0 | status=WARN | severity=medium | [db-20.powers.com] CPUUsageHigh status=WARN src=219.46.0.179 sev=medium
+2026-02-19T13:38:33+00:00 | 162.199.133.149 | MemoryPressure | port=80 | status=WARN | severity=medium | [laptop-77.robles-mills.com] MemoryPressure status=WARN src=162.199.133.149 sev=medium
+2026-03-13T05:18:11+00:00 | 51.67.75.110 | ProcessStarted | port=443 | status=OK | severity=medium | [db-27.page.biz] ProcessStarted status=OK src=51.67.75.110 sev=medium
+2026-02-14T15:00:35+00:00 | 197.15.143.67 | ProcessExited | port=80 | status=OK | severity=low | [lt-31.lane-sanchez.com] ProcessExited status=OK src=197.15.143.67 sev=low
+2026-01-15T10:38:36+00:00 | 197.15.253.129 | MemoryPressure | port=443 | status=ERROR | severity=high | [db-27.page.biz] MemoryPressure status=ERROR src=197.15.253.129 sev=high
+2026-03-19T11:01:16+00:00 | 25.92.22.29 | MemoryPressure | port=22 | status=ERROR | severity=low | [email-34.morales-mack.com] MemoryPressure status=ERROR src=25.92.22.29 sev=low noise:qh30 action=auto-remediation
+2026-01-04T03:27:48+00:00 | 45.51.3.233 | ProcessExited | port=22 | status=OK | severity=low | [email-28.edwards.com] ProcessExited status=OK src=45.51.3.233 sev=low
+2026-01-21T18:55:28+00:00 | 158.31.186.229 | ProcessStarted | port=80 | status=OK | severity=medium | [lt-26.patel.com] ProcessStarted status=OK src=158.31.186.229 sev=medium
+2025-12-19T01:51:51+00:00 | 138.146.123.58 | CPUUsageHigh | port=443 | status=ERROR | severity=high | [desktop-15.sandoval.com] CPUUsageHigh status=ERROR src=138.146.123.58 sev=high
+2026-01-11T11:46:17+00:00 | 52.114.83.147 | LoginSuccess | port=0 | status=OK | severity=medium | [web-01.crawford.com] LoginSuccess status=OK src=52.114.83.147 sev=medium action=auto-remediation
+2026-01-21T02:18:30+00:00 | 215.151.105.34 | ProcessStarted | port=443 | status=OK | severity=low | [lt-81.keller-murillo.com] ProcessStarted status=OK src=215.151.105.34 sev=low
+2026-03-17T14:59:36+00:00 | 45.149.12.125 | ProcessExited | port=80 | status=OK | severity=medium | [srv-86.pratt.com] ProcessExited status=OK src=45.149.12.125 sev=medium
+2026-02-03T07:07:14+00:00 | 12.5.84.149 | MemoryPressure | port=0 | status=WARN | severity=medium | [web-01.crawford.com] MemoryPressure status=WARN src=12.5.84.149 sev=medium
+2026-03-16T01:53:47+00:00 | 116.75.8.115 | ProcessExited | port=0 | status=OK | severity=low | [db-22.hodge.org] ProcessExited status=OK src=116.75.8.115 sev=low noise:fz45 action=auto-remediation
+2026-02-07T16:10:12+00:00 | 204.197.138.247 | DiskUsageHigh | port=0 | status=ERROR | severity=medium | [web-55.moore.info] DiskUsageHigh status=ERROR src=204.197.138.247 sev=medium action=auto-remediation
+2026-02-13T04:37:45+00:00 | 222.93.136.189 | MemoryPressure | port=80 | status=ERROR | severity=high | [desktop-55.miller-gibson.com] MemoryPressure status=ERROR src=222.93.136.189 sev=high
+2026-03-09T21:43:54+00:00 | 45.171.177.246 | DiskUsageHigh | port=80 | status=WARN | severity=medium | [web-15.white.com] DiskUsageHigh status=WARN src=45.171.177.246 sev=medium
+2026-02-14T01:34:39+00:00 | 113.157.152.77 | MemoryPressure | port=22 | status=WARN | severity=low | [lt-30.moore.com] MemoryPressure status=WARN src=113.157.152.77 sev=low
+2026-01-21T02:00:58+00:00 | 114.65.115.132 | CPUUsageHigh | port=80 | status=WARN | severity=medium | [web-94.harris.org] CPUUsageHigh status=WARN src=114.65.115.132 sev=medium
+2026-02-14T16:10:48+00:00 | 183.127.32.200 | CPUUsageHigh | port=22 | status=ERROR | severity=high | [desktop-08.powell.com] CPUUsageHigh status=ERROR src=183.127.32.200 sev=high
+2026-02-23T15:42:45+00:00 | 44.226.216.187 | ProcessStarted | port=0 | status=OK | severity=medium | [laptop-67.dunlap.info] ProcessStarted status=OK src=44.226.216.187 sev=medium action=auto-remediation
+2025-12-25T01:47:56+00:00 | 200.50.21.149 | ProcessExited | port=443 | status=OK | severity=medium | [db-20.powers.com] ProcessExited status=OK src=200.50.21.149 sev=medium
+2025-12-07T06:40:29+00:00 | 221.183.179.124 | ServiceRestarted | port=0 | status=OK | severity=medium | [desktop-08.powell.com] ServiceRestarted status=OK src=221.183.179.124 sev=medium
+2025-12-23T04:33:23+00:00 | 39.205.177.148 | ServiceRestarted | port=443 | status=OK | severity=medium | [srv-01.norman-mills.com] ServiceRestarted status=OK src=39.205.177.148 sev=medium
+2026-03-12T06:47:00+00:00 | 180.153.161.42 | CPUUsageHigh | port=80 | status=ERROR | severity=medium | [desktop-08.powell.com] CPUUsageHigh status=ERROR src=180.153.161.42 sev=medium action=auto-remediation
+2026-03-13T00:19:35+00:00 | 95.116.213.53 | LoginFailed | port=443 | status=DENIED | severity=medium | [laptop-93.nicholson.com] LoginFailed status=DENIED src=95.116.213.53 sev=medium action=auto-remediation
+2025-12-08T11:17:53+00:00 | 198.62.178.141 | LoginFailed | port=443 | status=WARN | severity=medium | [db-07.trujillo.net] LoginFailed status=WARN src=198.62.178.141 sev=medium noise:oc78
+2026-01-04T13:14:36+00:00 | 197.51.38.16 | MemoryPressure | port=0 | status=ERROR | severity=low | [desktop-53.schneider.com] MemoryPressure status=ERROR src=197.51.38.16 sev=low action=auto-remediation
+2026-03-12T12:28:22+00:00 | 9.149.138.14 | CPUUsageHigh | port=80 | status=WARN | severity=medium | [desktop-15.myers.com] CPUUsageHigh status=WARN src=9.149.138.14 sev=medium noise:ri28
+2026-03-15T06:50:36+00:00 | 49.97.232.45 | LoginSuccess | port=80 | status=OK | severity=medium | [web-98.gonzalez.net] LoginSuccess status=OK src=49.97.232.45 sev=medium
+2026-03-07T21:14:43+00:00 | 222.54.206.124 | CPUUsageHigh | port=80 | status=WARN | severity=medium | [laptop-67.dunlap.info] CPUUsageHigh status=WARN src=222.54.206.124 sev=medium
+2025-12-12T15:17:40+00:00 | 39.246.94.165 | MemoryPressure | port=22 | status=WARN | severity=low | [desktop-08.powell.com] MemoryPressure status=WARN src=39.246.94.165 sev=low
+2025-12-29T22:36:59+00:00 | 207.138.216.30 | CPUUsageHigh | port=22 | status=WARN | severity=medium | [web-01.crawford.com] CPUUsageHigh status=WARN src=207.138.216.30 sev=medium noise:gx01
+2025-12-05T01:07:50+00:00 | 198.210.165.22 | CPUUsageHigh | port=0 | status=WARN | severity=medium | [lt-17.kelly-wood.biz] CPUUsageHigh status=WARN src=198.210.165.22 sev=medium
+2026-02-28T13:55:28+00:00 | 175.128.208.161 | LoginSuccess | port=22 | status=WARN | severity=low | [srv-06.romero.net] LoginSuccess status=WARN src=175.128.208.161 sev=low
+2026-01-04T09:10:46+00:00 | 205.28.249.144 | DiskUsageHigh | port=0 | status=WARN | severity=medium | [srv-70.watson.net] DiskUsageHigh status=WARN src=205.28.249.144 sev=medium
+2025-12-25T15:20:25+00:00 | 184.95.214.126 | ServiceRestarted | port=22 | status=OK | severity=medium | [db-08.ramirez.com] ServiceRestarted status=OK src=184.95.214.126 sev=medium
+2026-02-24T10:07:52+00:00 | 175.122.220.244 | DiskUsageHigh | port=80 | status=ERROR | severity=high | [lt-17.kelly-wood.biz] DiskUsageHigh status=ERROR src=175.122.220.244 sev=high
+2026-02-15T07:02:18+00:00 | 214.15.97.38 | ProcessStarted | port=80 | status=OK | severity=high | [web-01.crawford.com] ProcessStarted status=OK src=214.15.97.38 sev=high noise:zg31 action=auto-remediation
+2025-12-16T06:21:47+00:00 | 133.44.248.82 | DiskUsageHigh | port=0 | status=WARN | severity=low | [desktop-98.nelson.com] DiskUsageHigh status=WARN src=133.44.248.82 sev=low
+2026-01-27T03:39:33+00:00 | 180.50.205.40 | CPUUsageHigh | port=80 | status=ERROR | severity=high | [email-34.morales-mack.com] CPUUsageHigh status=ERROR src=180.50.205.40 sev=high
+2026-03-21T01:37:35+00:00 | 190.114.166.215 | DiskUsageHigh | port=22 | status=ERROR | severity=low | [desktop-08.powell.com] DiskUsageHigh status=ERROR src=190.114.166.215 sev=low action=auto-remediation
+2026-01-24T06:38:54+00:00 | 157.115.22.205 | ProcessStarted | port=22 | status=OK | severity=medium | [lt-93.williams-figueroa.biz] ProcessStarted status=OK src=157.115.22.205 sev=medium
+2026-02-20T22:30:49+00:00 | 146.203.193.172 | LoginSuccess | port=443 | status=OK | severity=medium | [desktop-98.nelson.com] LoginSuccess status=OK src=146.203.193.172 sev=medium
+2026-01-24T10:27:05+00:00 | 219.147.230.42 | ServiceRestarted | port=80 | status=WARN | severity=high | [desktop-48.nelson.com] ServiceRestarted status=WARN src=219.147.230.42 sev=high
+2026-01-21T21:34:57+00:00 | 204.117.233.99 | MemoryPressure | port=22 | status=WARN | severity=medium | [email-34.morales-mack.com] MemoryPressure status=WARN src=204.117.233.99 sev=medium
+2025-12-11T08:53:25+00:00 | 29.115.72.26 | MemoryPressure | port=22 | status=WARN | severity=low | [lt-31.lane-sanchez.com] MemoryPressure status=WARN src=29.115.72.26 sev=low
+2026-01-29T07:28:47+00:00 | 216.197.40.75 | LoginFailed | port=0 | status=WARN | severity=medium | [web-97.barber-johnson.net] LoginFailed status=WARN src=216.197.40.75 sev=medium
+2026-01-23T04:43:59+00:00 | 14.132.163.252 | DiskUsageHigh | port=22 | status=ERROR | severity=high | [db-20.powers.com] DiskUsageHigh status=ERROR src=14.132.163.252 sev=high
+2026-03-16T10:33:46+00:00 | 146.221.231.242 | MemoryPressure | port=80 | status=ERROR | severity=high | [web-97.barber-johnson.net] MemoryPressure status=ERROR src=146.221.231.242 sev=high
+2025-12-26T00:15:00+00:00 | 19.169.111.120 | DiskUsageHigh | port=22 | status=WARN | severity=low | [lt-93.williams-figueroa.biz] DiskUsageHigh status=WARN src=19.169.111.120 sev=low
+2025-12-07T16:37:41+00:00 | 197.51.175.162 | ProcessStarted | port=22 | status=OK | severity=low | [web-49.jennings.net] ProcessStarted status=OK src=197.51.175.162 sev=low
+2026-03-15T01:08:40+00:00 | 187.232.111.191 | DiskUsageHigh | port=80 | status=ERROR | severity=high | [web-99.ramirez.com] DiskUsageHigh status=ERROR src=187.232.111.191 sev=high action=auto-remediation
+2026-03-01T07:12:46+00:00 | 50.186.118.148 | ServiceRestarted | port=443 | status=OK | severity=low | [desktop-95.flores-long.com] ServiceRestarted status=OK src=50.186.118.148 sev=low noise:sh54
+2026-02-15T16:10:49+00:00 | 223.83.66.223 | MemoryPressure | port=443 | status=WARN | severity=low | [desktop-98.nelson.com] MemoryPressure status=WARN src=223.83.66.223 sev=low noise:ek36
+2026-01-16T06:55:10+00:00 | 209.112.118.53 | LoginFailed | port=22 | status=WARN | severity=low | [db-07.trujillo.net] LoginFailed status=WARN src=209.112.118.53 sev=low
+2026-01-05T12:47:49+00:00 | 56.122.159.24 | MemoryPressure | port=0 | status=WARN | severity=medium | [srv-06.romero.net] MemoryPressure status=WARN src=56.122.159.24 sev=medium
+2026-01-25T11:55:44+00:00 | 70.134.112.229 | LoginSuccess | port=22 | status=OK | severity=medium | [email-62.copeland-rivera.biz] LoginSuccess status=OK src=70.134.112.229 sev=medium noise:zj34
+2025-12-23T06:31:29+00:00 | 195.37.125.72 | CPUUsageHigh | port=0 | status=ERROR | severity=high | [web-41.patel.com] CPUUsageHigh status=ERROR src=195.37.125.72 sev=high action=auto-remediation
+2026-03-16T20:19:28+00:00 | 115.6.33.226 | LoginSuccess | port=443 | status=OK | severity=medium | [srv-60.robinson-keller.com] LoginSuccess status=OK src=115.6.33.226 sev=medium
+2026-01-08T12:37:59+00:00 | 168.66.186.32 | DiskUsageHigh | port=80 | status=ERROR | severity=high | [desktop-15.myers.com] DiskUsageHigh status=ERROR src=168.66.186.32 sev=high noise:zs74
+2026-02-15T12:45:33+00:00 | 208.160.229.58 | ProcessExited | port=0 | status=OK | severity=low | [srv-60.robinson-keller.com] ProcessExited status=OK src=208.160.229.58 sev=low
+2026-01-17T15:47:41+00:00 | 40.223.158.161 | ServiceRestarted | port=443 | status=OK | severity=medium | [laptop-20.day.biz] ServiceRestarted status=OK src=40.223.158.161 sev=medium
+2026-02-22T10:56:06+00:00 | 217.143.69.53 | ProcessExited | port=443 | status=OK | severity=medium | [laptop-20.day.biz] ProcessExited status=OK src=217.143.69.53 sev=medium
+2026-01-07T12:15:27+00:00 | 137.253.54.222 | ProcessStarted | port=80 | status=OK | severity=low | [lt-86.obrien.com] ProcessStarted status=OK src=137.253.54.222 sev=low
+2026-02-24T18:24:58+00:00 | 167.61.66.111 | MemoryPressure | port=443 | status=WARN | severity=medium | [web-56.perez.com] MemoryPressure status=WARN src=167.61.66.111 sev=medium
+2026-03-06T18:10:10+00:00 | 154.6.246.41 | ServiceRestarted | port=80 | status=OK | severity=medium | [desktop-98.nelson.com] ServiceRestarted status=OK src=154.6.246.41 sev=medium
+2026-02-26T08:17:30+00:00 | 36.25.221.164 | LoginFailed | port=443 | status=WARN | severity=medium | [lt-86.obrien.com] LoginFailed status=WARN src=36.25.221.164 sev=medium noise:mp83
+2026-03-13T12:02:30+00:00 | 153.163.167.68 | CPUUsageHigh | port=80 | status=ERROR | severity=high | [db-20.powers.com] CPUUsageHigh status=ERROR src=153.163.167.68 sev=high action=auto-remediation
+2026-01-14T12:45:40+00:00 | 205.58.211.51 | LoginSuccess | port=22 | status=OK | severity=medium | [db-27.page.biz] LoginSuccess status=OK src=205.58.211.51 sev=medium
+2026-01-16T05:03:27+00:00 | 56.134.47.102 | CPUUsageHigh | port=443 | status=WARN | severity=medium | [web-55.moore.info] CPUUsageHigh status=WARN src=56.134.47.102 sev=medium
+2026-01-18T00:35:09+00:00 | 165.215.11.235 | MemoryPressure | port=80 | status=ERROR | severity=low | [laptop-93.nicholson.com] MemoryPressure status=ERROR src=165.215.11.235 sev=low noise:ln60 action=auto-remediation
+2026-01-17T15:04:12+00:00 | 191.18.37.0 | LoginFailed | port=80 | status=WARN | severity=medium | [web-01.lindsey-johnson.com] LoginFailed status=WARN src=191.18.37.0 sev=medium
+2026-01-19T09:08:37+00:00 | 218.37.95.210 | LoginFailed | port=443 | status=DENIED | severity=high | [srv-71.lutz.com] LoginFailed status=DENIED src=218.37.95.210 sev=high action=auto-remediation
+2026-01-07T11:26:11+00:00 | 185.46.19.75 | LoginSuccess | port=22 | status=OK | severity=medium | [lt-93.mcgrath-parks.com] LoginSuccess status=OK src=185.46.19.75 sev=medium
+2026-02-14T16:25:05+00:00 | 42.227.91.102 | LoginSuccess | port=80 | status=OK | severity=high | [desktop-48.nelson.com] LoginSuccess status=OK src=42.227.91.102 sev=high
+2026-03-05T12:41:23+00:00 | 48.121.111.126 | CPUUsageHigh | port=80 | status=ERROR | severity=high | [db-27.page.biz] CPUUsageHigh status=ERROR src=48.121.111.126 sev=high
+2026-01-23T08:56:26+00:00 | 73.254.236.198 | ProcessStarted | port=80 | status=OK | severity=medium | [lt-30.moore.com] ProcessStarted status=OK src=73.254.236.198 sev=medium
+2026-02-20T21:46:09+00:00 | 16.197.92.59 | ServiceRestarted | port=0 | status=OK | severity=high | [laptop-32.beard.com] ServiceRestarted status=OK src=16.197.92.59 sev=high
+2026-03-13T23:06:05+00:00 | 176.36.55.37 | LoginSuccess | port=443 | status=OK | severity=high | [lt-26.patel.com] LoginSuccess status=OK src=176.36.55.37 sev=high
+2026-03-08T23:34:42+00:00 | 153.245.246.249 | ProcessStarted | port=22 | status=OK | severity=low | [srv-71.lutz.com] ProcessStarted status=OK src=153.245.246.249 sev=low noise:se29
+2025-12-25T17:02:44+00:00 | 129.150.108.68 | ServiceRestarted | port=0 | status=OK | severity=medium | [srv-70.watson.net] ServiceRestarted status=OK src=129.150.108.68 sev=medium
+2026-02-25T22:11:42+00:00 | 82.76.125.254 | CPUUsageHigh | port=0 | status=WARN | severity=low | [lt-93.williams-figueroa.biz] CPUUsageHigh status=WARN src=82.76.125.254 sev=low
+2026-01-02T14:17:55+00:00 | 129.187.123.160 | ProcessStarted | port=80 | status=OK | severity=low | [srv-01.norman-mills.com] ProcessStarted status=OK src=129.187.123.160 sev=low noise:gl83
+2026-01-05T07:14:13+00:00 | 209.66.18.101 | ProcessStarted | port=443 | status=OK | severity=medium | [lt-17.kelly-wood.biz] ProcessStarted status=OK src=209.66.18.101 sev=medium
+2026-02-20T03:19:37+00:00 | 139.26.77.33 | LoginSuccess | port=22 | status=OK | severity=medium | [db-37.sherman.info] LoginSuccess status=OK src=139.26.77.33 sev=medium action=auto-remediation
+2026-01-19T10:00:03+00:00 | 204.217.135.218 | ProcessStarted | port=80 | status=OK | severity=medium | [lt-93.williams-figueroa.biz] ProcessStarted status=OK src=204.217.135.218 sev=medium noise:uz59 action=auto-remediation
+2026-03-08T15:29:11+00:00 | 219.153.242.70 | MemoryPressure | port=22 | status=WARN | severity=medium | [srv-60.robinson-keller.com] MemoryPressure status=WARN src=219.153.242.70 sev=medium
+2026-03-13T19:19:57+00:00 | 214.71.213.24 | ProcessStarted | port=443 | status=OK | severity=low | [email-34.morales-mack.com] ProcessStarted status=OK src=214.71.213.24 sev=low
+2025-12-04T14:18:55+00:00 | 36.144.46.38 | CPUUsageHigh | port=0 | status=WARN | severity=low | [db-22.hodge.org] CPUUsageHigh status=WARN src=36.144.46.38 sev=low
+2026-03-08T03:08:55+00:00 | 87.186.229.153 | ProcessStarted | port=22 | status=OK | severity=medium | [lt-09.scott-lawson.org] ProcessStarted status=OK src=87.186.229.153 sev=medium action=auto-remediation
+2025-12-27T07:51:11+00:00 | 198.13.128.89 | ProcessStarted | port=22 | status=OK | severity=medium | [email-34.morales-mack.com] ProcessStarted status=OK src=198.13.128.89 sev=medium
+2026-01-08T14:42:14+00:00 | 174.42.1.187 | MemoryPressure | port=80 | status=WARN | severity=medium | [laptop-93.nicholson.com] MemoryPressure status=WARN src=174.42.1.187 sev=medium
+2025-12-09T11:00:21+00:00 | 16.57.143.19 | ProcessExited | port=443 | status=OK | severity=low | [db-27.page.biz] ProcessExited status=OK src=16.57.143.19 sev=low
+2026-02-28T14:49:27+00:00 | 198.222.185.91 | ServiceRestarted | port=22 | status=OK | severity=medium | [desktop-15.myers.com] ServiceRestarted status=OK src=198.222.185.91 sev=medium
+2026-02-06T02:33:57+00:00 | 16.139.90.17 | ProcessStarted | port=80 | status=OK | severity=low | [email-34.morales-mack.com] ProcessStarted status=OK src=16.139.90.17 sev=low
+2026-03-16T05:42:33+00:00 | 196.117.138.173 | CPUUsageHigh | port=443 | status=WARN | severity=medium | [web-01.crawford.com] CPUUsageHigh status=WARN src=196.117.138.173 sev=medium noise:ij87
+2025-12-01T01:18:25+00:00 | 196.236.20.204 | ProcessStarted | port=0 | status=OK | severity=high | [desktop-59.cantu.info] ProcessStarted status=OK src=196.236.20.204 sev=high
+2025-12-18T23:28:55+00:00 | 70.1.95.6 | ServiceRestarted | port=443 | status=OK | severity=medium | [web-49.jennings.net] ServiceRestarted status=OK src=70.1.95.6 sev=medium
+2026-01-07T01:20:44+00:00 | 117.14.141.46 | ProcessStarted | port=443 | status=OK | severity=low | [desktop-15.myers.com] ProcessStarted status=OK src=117.14.141.46 sev=low noise:cg97
+2026-01-13T20:38:35+00:00 | 23.153.255.207 | LoginSuccess | port=22 | status=OK | severity=medium | [email-45.jenkins-flynn.biz] LoginSuccess status=OK src=23.153.255.207 sev=medium
+2026-03-18T12:53:51+00:00 | 68.223.127.185 | CPUUsageHigh | port=22 | status=WARN | severity=low | [desktop-59.cantu.info] CPUUsageHigh status=WARN src=68.223.127.185 sev=low noise:fx34
+2025-12-30T12:41:58+00:00 | 133.242.48.250 | LoginSuccess | port=443 | status=WARN | severity=low | [srv-01.norman-mills.com] LoginSuccess status=WARN src=133.242.48.250 sev=low noise:oj59
+2026-01-23T09:11:32+00:00 | 34.245.59.181 | DiskUsageHigh | port=22 | status=WARN | severity=low | [db-27.page.biz] DiskUsageHigh status=WARN src=34.245.59.181 sev=low
+2025-12-08T13:32:09+00:00 | 196.89.98.169 | DiskUsageHigh | port=80 | status=ERROR | severity=high | [laptop-93.hernandez.org] DiskUsageHigh status=ERROR src=196.89.98.169 sev=high
+2026-03-03T15:27:56+00:00 | 206.205.122.214 | LoginSuccess | port=80 | status=WARN | severity=low | [web-41.patel.com] LoginSuccess status=WARN src=206.205.122.214 sev=low action=auto-remediation
+2026-03-21T10:25:27+00:00 | 222.176.51.115 | ProcessStarted | port=0 | status=OK | severity=medium | [desktop-15.sandoval.com] ProcessStarted status=OK src=222.176.51.115 sev=medium
+2025-12-21T11:12:29+00:00 | 195.46.111.129 | ProcessExited | port=80 | status=OK | severity=medium | [srv-60.robinson-keller.com] ProcessExited status=OK src=195.46.111.129 sev=medium noise:tt42
+2026-01-22T08:11:23+00:00 | 192.116.221.186 | LoginSuccess | port=0 | status=OK | severity=medium | [email-62.copeland-rivera.biz] LoginSuccess status=OK src=192.116.221.186 sev=medium
+2026-03-06T18:16:57+00:00 | 194.81.117.84 | ProcessExited | port=0 | status=OK | severity=medium | [web-99.ramirez.com] ProcessExited status=OK src=194.81.117.84 sev=medium noise:bb15
+2025-12-16T03:10:12+00:00 | 52.46.20.98 | DiskUsageHigh | port=80 | status=ERROR | severity=medium | [srv-60.robinson-keller.com] DiskUsageHigh status=ERROR src=52.46.20.98 sev=medium action=auto-remediation
+2026-02-04T07:34:41+00:00 | 23.116.181.74 | ProcessExited | port=22 | status=WARN | severity=high | [lt-81.keller-murillo.com] ProcessExited status=WARN src=23.116.181.74 sev=high
+2026-02-23T05:38:03+00:00 | 173.150.220.208 | ProcessExited | port=80 | status=OK | severity=low | [web-01.lindsey-johnson.com] ProcessExited status=OK src=173.150.220.208 sev=low noise:md71
+2026-01-13T21:40:29+00:00 | 46.120.13.204 | DiskUsageHigh | port=443 | status=WARN | severity=low | [lt-17.kelly-wood.biz] DiskUsageHigh status=WARN src=46.120.13.204 sev=low
+2026-02-19T14:44:50+00:00 | 35.45.254.64 | DiskUsageHigh | port=80 | status=WARN | severity=low | [srv-86.pratt.com] DiskUsageHigh status=WARN src=35.45.254.64 sev=low
+2026-01-31T13:01:50+00:00 | 49.253.51.80 | DiskUsageHigh | port=0 | status=WARN | severity=low | [desktop-83.mcdowell-leach.com] DiskUsageHigh status=WARN src=49.253.51.80 sev=low
+2026-02-04T18:44:14+00:00 | 101.143.179.203 | MemoryPressure | port=443 | status=ERROR | severity=medium | [desktop-95.flores-long.com] MemoryPressure status=ERROR src=101.143.179.203 sev=medium action=auto-remediation
+2026-02-02T13:19:38+00:00 | 166.1.254.180 | LoginFailed | port=80 | status=WARN | severity=low | [desktop-08.powell.com] LoginFailed status=WARN src=166.1.254.180 sev=low
+2025-12-16T09:27:13+00:00 | 68.182.250.43 | ProcessStarted | port=0 | status=OK | severity=medium | [desktop-15.myers.com] ProcessStarted status=OK src=68.182.250.43 sev=medium
+2026-02-09T16:00:09+00:00 | 196.209.110.63 | CPUUsageHigh | port=80 | status=WARN | severity=medium | [desktop-95.flores-long.com] CPUUsageHigh status=WARN src=196.209.110.63 sev=medium
+2026-01-05T14:52:10+00:00 | 212.132.183.30 | DiskUsageHigh | port=0 | status=WARN | severity=low | [web-56.perez.com] DiskUsageHigh status=WARN src=212.132.183.30 sev=low noise:hb11
+2025-12-14T21:25:41+00:00 | 181.223.5.165 | LoginFailed | port=0 | status=WARN | severity=medium | [db-01.bell-kaiser.com] LoginFailed status=WARN src=181.223.5.165 sev=medium
+2026-03-17T09:14:44+00:00 | 177.217.42.210 | ProcessStarted | port=443 | status=WARN | severity=high | [srv-70.watson.net] ProcessStarted status=WARN src=177.217.42.210 sev=high
+2026-01-13T07:36:08+00:00 | 100.145.251.228 | LoginSuccess | port=80 | status=OK | severity=medium | [laptop-93.hernandez.org] LoginSuccess status=OK src=100.145.251.228 sev=medium
+2026-03-09T22:35:00+00:00 | 221.74.172.43 | DiskUsageHigh | port=0 | status=ERROR | severity=medium | [lt-09.scott-lawson.org] DiskUsageHigh status=ERROR src=221.74.172.43 sev=medium action=auto-remediation
+2026-03-01T00:04:21+00:00 | 109.113.235.32 | CPUUsageHigh | port=443 | status=WARN | severity=low | [lt-09.scott-lawson.org] CPUUsageHigh status=WARN src=109.113.235.32 sev=low
+2025-12-28T18:54:20+00:00 | 162.96.53.26 | MemoryPressure | port=22 | status=WARN | severity=medium | [lt-81.keller-murillo.com] MemoryPressure status=WARN src=162.96.53.26 sev=medium
+2026-02-05T02:24:26+00:00 | 211.252.150.54 | MemoryPressure | port=0 | status=WARN | severity=medium | [db-20.powers.com] MemoryPressure status=WARN src=211.252.150.54 sev=medium noise:lp84
+2025-12-12T01:09:27+00:00 | 201.0.22.148 | ServiceRestarted | port=0 | status=OK | severity=high | [web-94.harris.org] ServiceRestarted status=OK src=201.0.22.148 sev=high
+2026-03-01T09:50:46+00:00 | 194.85.144.78 | ProcessStarted | port=80 | status=OK | severity=medium | [web-56.perez.com] ProcessStarted status=OK src=194.85.144.78 sev=medium noise:pb44 action=auto-remediation
+2025-12-06T04:46:26+00:00 | 170.195.53.37 | LoginSuccess | port=22 | status=OK | severity=medium | [laptop-93.hernandez.org] LoginSuccess status=OK src=170.195.53.37 sev=medium
+2026-02-08T03:14:31+00:00 | 147.123.111.25 | ProcessExited | port=22 | status=OK | severity=low | [web-56.perez.com] ProcessExited status=OK src=147.123.111.25 sev=low
+2026-03-22T03:15:36+00:00 | 84.21.87.164 | LoginSuccess | port=443 | status=WARN | severity=low | [lt-82.francis-hall.com] LoginSuccess status=WARN src=84.21.87.164 sev=low
+2026-02-17T22:02:15+00:00 | 198.43.218.151 | MemoryPressure | port=80 | status=WARN | severity=medium | [lt-15.gonzales.com] MemoryPressure status=WARN src=198.43.218.151 sev=medium
+2025-12-30T20:56:53+00:00 | 199.150.103.95 | CPUUsageHigh | port=443 | status=WARN | severity=low | [web-94.harris.org] CPUUsageHigh status=WARN src=199.150.103.95 sev=low
+2026-03-16T14:30:14+00:00 | 215.224.92.14 | DiskUsageHigh | port=80 | status=WARN | severity=low | [email-45.jenkins-flynn.biz] DiskUsageHigh status=WARN src=215.224.92.14 sev=low noise:kc83
+2025-12-15T22:26:29+00:00 | 104.81.1.41 | DiskUsageHigh | port=443 | status=ERROR | severity=medium | [lt-93.mcgrath-parks.com] DiskUsageHigh status=ERROR src=104.81.1.41 sev=medium noise:bn34 action=auto-remediation
+2026-01-05T04:20:33+00:00 | 56.212.245.51 | ProcessExited | port=22 | status=OK | severity=medium | [laptop-93.hernandez.org] ProcessExited status=OK src=56.212.245.51 sev=medium action=auto-remediation
+2026-01-08T22:05:45+00:00 | 193.152.4.65 | LoginSuccess | port=443 | status=OK | severity=medium | [desktop-59.cantu.info] LoginSuccess status=OK src=193.152.4.65 sev=medium
+2026-02-10T17:57:02+00:00 | 210.55.161.220 | MemoryPressure | port=0 | status=ERROR | severity=high | [desktop-08.powell.com] MemoryPressure status=ERROR src=210.55.161.220 sev=high
+2026-01-05T02:16:20+00:00 | 93.76.155.132 | ProcessExited | port=443 | status=OK | severity=low | [web-41.cross.org] ProcessExited status=OK src=93.76.155.132 sev=low
+2026-02-25T08:38:48+00:00 | 160.98.115.112 | ProcessStarted | port=22 | status=OK | severity=high | [db-20.powers.com] ProcessStarted status=OK src=160.98.115.112 sev=high
+2026-01-17T03:13:04+00:00 | 128.32.131.194 | CPUUsageHigh | port=443 | status=WARN | severity=medium | [srv-70.watson.net] CPUUsageHigh status=WARN src=128.32.131.194 sev=medium noise:xg46
+2026-03-18T03:36:28+00:00 | 204.0.24.244 | LoginFailed | port=443 | status=DENIED | severity=low | [laptop-93.hernandez.org] LoginFailed status=DENIED src=204.0.24.244 sev=low action=auto-remediation
+2026-02-11T11:41:02+00:00 | 160.240.80.247 | ProcessExited | port=80 | status=WARN | severity=high | [lt-31.lane-sanchez.com] ProcessExited status=WARN src=160.240.80.247 sev=high action=auto-remediation
+2025-12-07T02:39:00+00:00 | 119.9.156.118 | ProcessExited | port=0 | status=OK | severity=medium | [desktop-59.cantu.info] ProcessExited status=OK src=119.9.156.118 sev=medium action=auto-remediation
+2026-02-12T04:01:59+00:00 | 175.229.75.44 | DiskUsageHigh | port=0 | status=WARN | severity=medium | [web-49.jennings.net] DiskUsageHigh status=WARN src=175.229.75.44 sev=medium
+2026-01-11T12:09:17+00:00 | 187.12.14.126 | ServiceRestarted | port=22 | status=OK | severity=medium | [web-99.davenport.com] ServiceRestarted status=OK src=187.12.14.126 sev=medium noise:si22
+2026-01-15T13:29:55+00:00 | 154.209.32.232 | MemoryPressure | port=80 | status=WARN | severity=medium | [desktop-53.schneider.com] MemoryPressure status=WARN src=154.209.32.232 sev=medium
+2026-02-02T11:03:49+00:00 | 47.210.105.221 | ProcessStarted | port=0 | status=OK | severity=medium | [web-01.crawford.com] ProcessStarted status=OK src=47.210.105.221 sev=medium
+2025-12-02T01:55:31+00:00 | 218.116.51.252 | LoginSuccess | port=0 | status=OK | severity=high | [srv-86.pratt.com] LoginSuccess status=OK src=218.116.51.252 sev=high
+2026-03-08T00:17:04+00:00 | 194.181.102.76 | LoginFailed | port=0 | status=DENIED | severity=high | [lt-93.williams-figueroa.biz] LoginFailed status=DENIED src=194.181.102.76 sev=high
+2026-02-18T05:14:25+00:00 | 155.161.128.118 | LoginFailed | port=80 | status=DENIED | severity=medium | [desktop-53.schneider.com] LoginFailed status=DENIED src=155.161.128.118 sev=medium action=auto-remediation
+2026-01-29T00:03:48+00:00 | 160.204.110.166 | ServiceRestarted | port=80 | status=OK | severity=low | [web-98.gonzalez.net] ServiceRestarted status=OK src=160.204.110.166 sev=low action=auto-remediation
+2026-01-26T00:12:52+00:00 | 205.177.208.76 | DiskUsageHigh | port=443 | status=ERROR | severity=high | [db-37.sherman.info] DiskUsageHigh status=ERROR src=205.177.208.76 sev=high
+2026-01-24T09:43:33+00:00 | 198.226.188.10 | CPUUsageHigh | port=22 | status=WARN | severity=low | [desktop-48.nelson.com] CPUUsageHigh status=WARN src=198.226.188.10 sev=low
+2026-03-03T10:46:36+00:00 | 216.188.163.197 | CPUUsageHigh | port=80 | status=ERROR | severity=high | [web-56.perez.com] CPUUsageHigh status=ERROR src=216.188.163.197 sev=high
+2026-01-08T21:59:27+00:00 | 176.239.123.183 | ServiceRestarted | port=0 | status=OK | severity=low | [db-08.ramirez.com] ServiceRestarted status=OK src=176.239.123.183 sev=low action=auto-remediation
+2026-02-19T08:48:21+00:00 | 193.144.168.6 | DiskUsageHigh | port=22 | status=WARN | severity=low | [web-94.harris.org] DiskUsageHigh status=WARN src=193.144.168.6 sev=low
+2026-02-07T00:38:49+00:00 | 164.170.139.12 | ServiceRestarted | port=80 | status=OK | severity=low | [laptop-67.dunlap.info] ServiceRestarted status=OK src=164.170.139.12 sev=low
+2026-03-06T09:23:06+00:00 | 205.198.42.143 | LoginFailed | port=443 | status=DENIED | severity=medium | [web-01.lindsey-johnson.com] LoginFailed status=DENIED src=205.198.42.143 sev=medium noise:ll43 action=auto-remediation
+2026-03-07T06:12:18+00:00 | 141.149.120.159 | ProcessExited | port=443 | status=OK | severity=medium | [web-99.ramirez.com] ProcessExited status=OK src=141.149.120.159 sev=medium

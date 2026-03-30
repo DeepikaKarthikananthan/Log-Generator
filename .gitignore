@@ -1,0 +1,11 @@
+# Ignore dependencies
+node_modules/
+frontend/node_modules/
+
+# Ignore build folders
+dist/
+frontend/dist/
+
+# Ignore environment variables and logs
+.env
+*.log
